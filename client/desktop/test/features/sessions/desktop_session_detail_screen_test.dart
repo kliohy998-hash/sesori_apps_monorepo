@@ -590,6 +590,7 @@ void main() {
               }) {
                 final sideChat = SideChatCubit(
                   repository: sideChats,
+                  drafts: inMemoryComposerDraftRepository(),
                   productAnalyticsService: MockProductAnalyticsService(),
                   sessionId: sessionId,
                   pluginId: pluginId,

@@ -31,6 +31,7 @@ final _newestChat = SideChat(
 void main() {
   late MockSideChatRepository repository;
   late MockProductAnalyticsService analytics;
+  late ComposerDraftRepository drafts;
   late Completer<ApiResponse<AskSideQuestionResponse>> answer;
 
   setUpAll(() {
@@ -43,6 +44,7 @@ void main() {
   setUp(() {
     repository = MockSideChatRepository();
     analytics = MockProductAnalyticsService();
+    drafts = inMemoryComposerDraftRepository();
     when(
       () => analytics.logEvent(
         event: any(named: "event"),
@@ -66,6 +68,7 @@ void main() {
     answer = Completer();
     final cubit = SideChatCubit(
       repository: repository,
+      drafts: drafts,
       productAnalyticsService: analytics,
       sessionId: "session-1",
       pluginId: "claude",
@@ -112,6 +115,21 @@ void main() {
     await tester.tap(find.byKey(SideChatView.sendButtonKey));
     await tester.pump(const Duration(milliseconds: 400));
   }
+
+  testWidgets("a typed question is there again after closing, until it is sent", (tester) async {
+    String field() => tester.widget<EditableText>(find.byType(EditableText)).controller.text;
+
+    await pumpView(tester);
+    await tester.enterText(find.byKey(SideChatView.questionFieldKey), "Where is");
+    await tester.pumpWidget(const SizedBox.shrink());
+    await pumpView(tester);
+    expect(field(), "Where is");
+
+    await ask(tester, "Where is the cache?");
+    await tester.pumpWidget(const SizedBox.shrink());
+    await pumpView(tester);
+    expect(field(), isEmpty);
+  });
 
   testWidgets("a new chat thinks, then shows the answer", (tester) async {
     await pumpView(tester);

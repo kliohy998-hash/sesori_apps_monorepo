@@ -139,6 +139,7 @@ void _openSideChat({
   pluginId: pluginId,
   createCubit: () => SideChatCubit(
     repository: getIt<SideChatRepository>(),
+    drafts: getIt<ComposerDraftRepository>(),
     productAnalyticsService: getIt<ProductAnalyticsService>(),
     sessionId: sessionId,
     pluginId: pluginId,

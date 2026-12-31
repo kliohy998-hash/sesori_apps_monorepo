@@ -8,6 +8,7 @@ import "package:sesori_shared/sesori_shared.dart";
 import "../../foundation/models/product_analytics/product_analytics_event.dart";
 import "../../foundation/models/side_question_availability.dart";
 import "../../logging/logging.dart";
+import "../../repositories/composer_draft_repository.dart";
 import "../../repositories/models/analytics_delivery_result.dart";
 import "../../repositories/side_chat_repository.dart";
 import "../../services/product_analytics_service.dart";
@@ -23,6 +24,7 @@ import "side_chat_state.dart";
 /// answer.
 class SideChatCubit({
   required final SideChatRepository _repository,
+  required final ComposerDraftRepository _drafts,
   required final ProductAnalyticsService _productAnalyticsService,
   required final String _sessionId,
   required final String _pluginId,
@@ -51,6 +53,12 @@ class SideChatCubit({
     }
     unawaited(_load());
   }
+
+  /// What the question field held when it was last closed.
+  String get unsentQuestion => _drafts.readSideQuestion(sessionId: _sessionId);
+
+  void keepUnsentQuestion({required String text}) =>
+      unawaited(_drafts.saveSideQuestion(sessionId: _sessionId, text: text));
 
   /// Whether new questions can be asked. An archived session's side chats
   /// are read-only.
@@ -120,7 +128,15 @@ class SideChatCubit({
       question: question,
     );
     _reportOutcome(response: response);
-    if (isClosed) return;
+    if (isClosed) {
+      // No field is left to take the question back, so the next one does.
+      final answered = switch (response) {
+        SuccessResponse(data: AskSideQuestionAnswered()) => true,
+        SuccessResponse(data: AskSideQuestionRefused() || AskSideQuestionUnknown()) || ErrorResponse() => false,
+      };
+      if (!answered && unsentQuestion.isEmpty) keepUnsentQuestion(text: question);
+      return;
+    }
 
     final waiting = state;
     if (waiting is! SideChatReady) return;

@@ -39,6 +39,7 @@ class ComposerDraftRepository({
     _events = _connectionService.events.listen((event) {
       if (event.data case SesoriSessionDeleted(:final info)) {
         unawaited(clearForSession(sessionId: info.id));
+        unawaited(_storage.clear(key: _sideQuestionKey(sessionId: info.id)));
         unawaited(_queuedMessages.write(sessionId: info.id, messages: const []));
       }
     });
@@ -68,6 +69,24 @@ class ComposerDraftRepository({
         );
 
   Future<bool> clearForSession({required String sessionId}) => _storage.clear(key: sessionId);
+
+  static String _sideQuestionKey({required String sessionId}) => "side-chat:$sessionId";
+
+  /// The question typed in [sessionId]'s side chat and not asked yet.
+  String readSideQuestion({required String sessionId}) =>
+      _storage.read(key: _sideQuestionKey(sessionId: sessionId))?.text ?? "";
+
+  /// An answer can fail after the user signed out, whose words are gone then.
+  Future<void> saveSideQuestion({required String sessionId, required String text}) async {
+    if (_authSession.currentState is AuthUnauthenticated) return;
+    final key = _sideQuestionKey(sessionId: sessionId);
+    await (text.trim().isEmpty
+        ? _storage.clear(key: key)
+        : _storage.write(
+            key: key,
+            draft: StoredComposerDraft(text: text, voiceSpans: const []),
+          ));
+  }
 
   /// The messages of [sessionId] its computer does not have, oldest first.
   List<RestoredSubmission> readQueued({required String sessionId}) => [

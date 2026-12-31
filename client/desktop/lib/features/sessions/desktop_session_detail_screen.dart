@@ -115,6 +115,7 @@ class const DesktopSessionDetailScreen({
                     required initialQuestion,
                   }) => SideChatCubit(
                     repository: getIt<SideChatRepository>(),
+                    drafts: getIt<ComposerDraftRepository>(),
                     productAnalyticsService: getIt<ProductAnalyticsService>(),
                     sessionId: sessionId,
                     pluginId: pluginId,
