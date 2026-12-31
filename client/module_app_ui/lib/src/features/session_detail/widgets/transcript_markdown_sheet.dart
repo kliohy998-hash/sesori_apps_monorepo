@@ -47,13 +47,15 @@ class const TranscriptSheetMarkdown({
   @override
   Widget build(BuildContext context) {
     final prego = context.prego;
+    Widget buildImage(Uri uri, String? title, String? alt) =>
+        MarkdownMessageImage(uri: uri, semanticLabel: alt, isStreaming: false);
     return MarkdownBody(
       data: markdown,
       selectable: false,
       blockSyntaxes: sessionMarkdownBlockSyntaxes,
-      imageBuilder: (uri, title, alt) => MarkdownMessageImage(uri: uri, semanticLabel: alt, isStreaming: false),
+      imageBuilder: buildImage,
       onTapLink: onTapLink,
-      builders: {"a": ChatLinkMarkdownBuilder(onTapLink: onTapLink)},
+      builders: {"a": ChatLinkMarkdownBuilder(onTapLink: onTapLink, imageBuilder: buildImage)},
       styleSheet: buildSessionMarkdownStyleSheet(
         prego: prego,
         paragraphStyle: prego.textTheme.textSm.regular.copyWith(color: prego.colors.textSecondary),

@@ -233,6 +233,8 @@ class const UserMessageBubbleContent({
   Widget build(BuildContext context) {
     final markdown = this.markdown;
     final onTapLink = buildSessionDetailMarkdownLinkTapHandler(context: context);
+    Widget buildImage(Uri uri, String? title, String? alt) =>
+        buildUserPromptMarkdownImage(context: context, uri: uri, semanticLabel: alt);
     return Column(
       crossAxisAlignment: alignment,
       mainAxisSize: MainAxisSize.min,
@@ -246,8 +248,7 @@ class const UserMessageBubbleContent({
               selectable: false,
               softLineBreak: true,
               onTapLink: onTapLink,
-              imageBuilder: (uri, title, alt) =>
-                  buildUserPromptMarkdownImage(context: context, uri: uri, semanticLabel: alt),
+              imageBuilder: buildImage,
               styleSheet: buildChatMessageMarkdownStyleSheet(prego: context.prego),
               blockSyntaxes: sessionMarkdownBlockSyntaxes,
               inlineSyntaxes: sessionMarkdownInlineSyntaxes,
@@ -255,6 +256,7 @@ class const UserMessageBubbleContent({
                 highlightEnabled: true,
                 copyTooltip: context.loc.sessionDetailCopy,
                 onTapLink: onTapLink,
+                imageBuilder: buildImage,
               ),
             ),
           ),

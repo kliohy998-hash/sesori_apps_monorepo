@@ -182,7 +182,7 @@ class _ReasoningModalState() extends State<ReasoningModal> {
                     data: data.text,
                     selectable: false,
                     onTapLink: onTapLink,
-                    builders: {"a": ChatLinkMarkdownBuilder(onTapLink: onTapLink)},
+                    builders: {"a": ChatLinkMarkdownBuilder(onTapLink: onTapLink, imageBuilder: null)},
                     styleSheet: buildSessionMarkdownStyleSheet(
                       prego: prego,
                       paragraphStyle: prego.textTheme.textSm.regular.copyWith(
