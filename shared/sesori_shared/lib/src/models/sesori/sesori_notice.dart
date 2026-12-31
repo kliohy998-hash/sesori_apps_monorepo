@@ -122,6 +122,18 @@ sealed class SesoriNotice with _$SesoriNotice {
     required List<SesoriWorkItemRef> items,
   }) = SesoriNoticeAgentStalled;
 
+  /// The one-off task [name], in the session [sessionId] of the project
+  /// [projectId] on the harness [harnessName], ended. [preview] is Markdown:
+  /// the start of its answer, or, when it is not [done], why.
+  const factory oneOffTaskEnded({
+    required String sessionId,
+    required String projectId,
+    required String name,
+    required String harnessName,
+    required bool done,
+    required String preview,
+  }) = SesoriNoticeOneOffTaskEnded;
+
   /// A kind this build does not know, shown as its summary line only.
   const factory unknown() = SesoriNoticeUnknown;
 

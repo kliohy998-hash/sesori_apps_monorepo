@@ -288,6 +288,20 @@ Widget? sesoriNoticeRow({
         ),
       },
     ),
+    final SesoriNoticeOneOffTaskEnded task => card(
+      icon: TablerRegular.subtask,
+      title: switch (task.done) {
+        true => loc.sesoriOneOffTaskDone(task.name, task.harnessName),
+        false => loc.sesoriOneOffTaskNotFinished(task.name, task.harnessName),
+      },
+      body: task.preview,
+      onTap: () => SessionDetailPresentationScope.read(context).openSession(
+        projectId: task.projectId,
+        sessionId: task.sessionId,
+        sessionTitle: task.name,
+        readOnly: false,
+      ),
+    ),
     SesoriNoticeAgentMessage() ||
     SesoriNoticeWorkChanged() ||
     SesoriNoticeContinueWork() ||
