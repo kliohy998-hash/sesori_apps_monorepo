@@ -743,7 +743,8 @@ class PluginRuntime({
     switch (authentication.operation) {
       case PluginAuthenticationDeviceCodeOperation() || PluginAuthenticationPastedCodeOperation():
         return _wrongKindContinuation;
-      case PluginAuthenticationBrowserOperation(:final submitRedirect):
+      case PluginAuthenticationBrowserOperation(:final submitRedirect) ||
+          PluginAuthenticationBrowserOrPastedCodeOperation(:final submitRedirect):
         return await _submitContinuation(
           authentication: authentication,
           submit: () => submitRedirect(redirectUri: redirectUri),
@@ -761,7 +762,8 @@ class PluginRuntime({
     switch (authentication.operation) {
       case PluginAuthenticationDeviceCodeOperation() || PluginAuthenticationBrowserOperation():
         return _wrongKindContinuation;
-      case PluginAuthenticationPastedCodeOperation(:final submitCode):
+      case PluginAuthenticationPastedCodeOperation(:final submitCode) ||
+          PluginAuthenticationBrowserOrPastedCodeOperation(:final submitCode):
         return await _submitContinuation(
           authentication: authentication,
           submit: () => submitCode(code: code),
