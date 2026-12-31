@@ -525,7 +525,7 @@ void main() {
         store: const _UnusedHostJsonStore(),
         aborted: _AbortOnThirdCheck(),
       );
-      expect(operation, isA<PluginAuthenticationDeviceCodeOperation>());
+      expect(operation, isA<PluginAuthenticationBrowserOperation>());
       await expectLater(
         operation.events.toList(),
         throwsA(isA<PluginStartAbortedException>()),
