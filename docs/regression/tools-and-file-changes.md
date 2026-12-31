@@ -358,6 +358,9 @@ sub-agent parts.
   An Oh My Pi `bash` step shows its command, and what it printed once; a failed
   one shows its output and exit code, a refused one OMP's reason, live and after
   a bridge restart. Sesori's own tools run through `bash` keep their own row.
+  A Copilot shell step shows its command and output without Copilot's closing
+  `shellId` line. One that exits with an error shows as failed with its output
+  and exit code, a refused one with Copilot's reason, live and after a restart.
   See `docs/HARNESS_CAPABILITIES.md` for unverified command-source gaps.
 - Backend vocabulary stays in the owning plugin. Attachments use client-safe
   sources: local paths never cross, unsafe URLs degrade to metadata.
