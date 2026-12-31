@@ -33,7 +33,10 @@ void main() {
     late DesktopExitOrchestrator exitOrchestrator;
     late BridgeControlCubit cubit;
 
+    late _UnusedSparkleUpdateEngine sparkleEngine;
+
     setUp(() {
+      sparkleEngine = _UnusedSparkleUpdateEngine();
       processService = _FakeBridgeProcessService();
       statusTracker = BridgeStatusTracker(bridgeIdStorage: MemoryBridgeIdStorage());
       systemTray = _FakeSystemTray();
@@ -60,7 +63,7 @@ void main() {
             bundleSource: bundleSource,
             applicationSupportDirectory: _LogDirectory(root: Directory.systemTemp),
           ),
-          sparkleEngine: _UnusedSparkleUpdateEngine(),
+          sparkleEngine: sparkleEngine,
         ),
         instanceRepository: _RecordingDesktopInstanceRepository(),
       );
@@ -671,6 +674,17 @@ void main() {
       expect(processService.startCalls, 1);
     });
 
+    test("the app menu's Check for Updates… shows the window and checks", () async {
+      await cubit.initialize();
+      bundleSource.installed = _installedUpdate;
+
+      sparkleEngine.menuChecks.add(null);
+      await pumpEventQueue();
+
+      expect(windowHost.showCalls, 1);
+      expect(updateService.currentState, isA<DesktopUpdateReady>());
+    });
+
     test("a second-launch focus request restores and focuses the window", () async {
       await cubit.initialize();
 
@@ -963,7 +977,7 @@ void main() {
       );
 
       bundleSource.installed = _installedUpdate;
-      await updateService.check();
+      await updateService.check(userStarted: true);
       await pumpEventQueue();
 
       expect(
@@ -980,7 +994,7 @@ void main() {
       final Completer<void> stopGate = Completer<void>();
       processService.stopGate = stopGate;
       bundleSource.installed = _installedUpdate;
-      await updateService.check();
+      await updateService.check(userStarted: true);
       await cubit.initialize();
 
       systemTray.emit(command: SystemTrayCommand.restartToUpdate);
@@ -1005,7 +1019,7 @@ void main() {
       final Completer<void> stopGate = Completer<void>();
       processService.stopGate = stopGate;
       bundleSource.installed = _installedUpdate;
-      await updateService.check();
+      await updateService.check(userStarted: true);
       await cubit.initialize();
 
       final restarting = cubit.restartToUpdate();
@@ -1028,7 +1042,7 @@ void main() {
         desiredState: BridgeProcessDesiredState.on,
       );
       bundleSource.installed = _installedUpdate;
-      await updateService.check();
+      await updateService.check(userStarted: true);
       await cubit.initialize();
 
       logoutTracker.markInProgress();
@@ -1050,7 +1064,7 @@ void main() {
       );
       relaunchApi.error = const ProcessException("/usr/bin/sesori-desktop", <String>[]);
       bundleSource.installed = _installedUpdate;
-      await updateService.check();
+      await updateService.check(userStarted: true);
       await cubit.initialize();
 
       await cubit.restartToUpdate();
@@ -1441,8 +1455,16 @@ class _FakeDesktopApplicationTerminator() implements DesktopApplicationTerminato
   }
 }
 
-/// Linux packages never reach Sparkle.
+/// Linux packages never reach Sparkle; only its menu request is played here.
 class _UnusedSparkleUpdateEngine() implements SparkleUpdateEngine {
+  final StreamController<void> menuChecks = StreamController<void>.broadcast(sync: true);
+
+  @override
+  Stream<void> get checkRequests => menuChecks.stream;
+
+  @override
+  Stream<SparkleUpdateStage?> get stages => const Stream<SparkleUpdateStage?>.empty();
+
   @override
   Stream<SparkleDownloadedUpdate> get downloadedUpdates => const Stream<SparkleDownloadedUpdate>.empty();
 
@@ -1450,14 +1472,13 @@ class _UnusedSparkleUpdateEngine() implements SparkleUpdateEngine {
   Stream<void> get restartRequests => const Stream<void>.empty();
 
   @override
-  Future<void> start({required Uri feedUri, required bool automaticChecks, required bool showsBuildNumber}) =>
-      throw UnimplementedError();
+  Future<void> start({required Uri feedUri, required bool automaticChecks}) => throw UnimplementedError();
 
   @override
   Future<void> setAutomaticChecks({required bool enabled}) => throw UnimplementedError();
 
   @override
-  Future<void> checkNow() => throw UnimplementedError();
+  Future<void> checkNow({required bool userStarted}) => throw UnimplementedError();
 
   @override
   Future<void> installAndRelaunch() => throw UnimplementedError();

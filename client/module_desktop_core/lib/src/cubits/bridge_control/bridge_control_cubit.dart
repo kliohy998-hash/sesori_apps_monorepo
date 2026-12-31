@@ -117,6 +117,7 @@ class BridgeControlCubit._create({
   StreamSubscription<void>? _focusRequestSubscription;
   StreamSubscription<DesktopUpdateState>? _updateSubscription;
   StreamSubscription<void>? _restartRequestSubscription;
+  StreamSubscription<void>? _checkRequestSubscription;
   SystemTrayAvailability _trayAvailability = SystemTrayAvailability.initializing;
   BridgeControlActivity _activity = BridgeControlActivity.idle;
   DesktopLogoutStatus _logoutStatus = DesktopLogoutStatus.idle;
@@ -136,6 +137,12 @@ class BridgeControlCubit._create({
     _logoutSubscription = _logoutTracker.statuses.listen(_onLogoutStatus);
     _focusRequestSubscription = _instanceService.focusRequests.listen((_) => unawaited(showWindow()));
     _updateSubscription = _updateService.states.listen((_) => _rebuildMenu());
+    // The shell opens Settings on the update row, which joins this check. It
+    // starts here because a signed-out window has no Settings.
+    _checkRequestSubscription = _updateService.checkRequests.listen((_) {
+      unawaited(showWindow());
+      unawaited(_updateService.check(userStarted: true));
+    });
     _restartRequestSubscription = _updateService.restartRequests.listen((_) {
       if (_controlsLocked) {
         // Neither the runner's menu nor a remote client can see the lock, so a
@@ -597,6 +604,7 @@ class BridgeControlCubit._create({
   Future<void> close() async {
     await _updateSubscription?.cancel();
     await _restartRequestSubscription?.cancel();
+    await _checkRequestSubscription?.cancel();
     await _focusRequestSubscription?.cancel();
     await _logoutSubscription?.cancel();
     await _windowSubscription?.cancel();
