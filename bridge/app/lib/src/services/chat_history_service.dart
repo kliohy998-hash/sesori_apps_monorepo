@@ -1528,6 +1528,7 @@ class ChatHistoryService({
           syncedAt: DateTime.now().millisecondsSinceEpoch,
           interruptedAfterMessageId: interruptedAfterMessageId,
           isTurnOver: isTurnOver,
+          replayRenamesMessages: await _replayRenamesMessages(sessionId: sessionId),
         );
         await _reanchorInterruption(sessionId: sessionId, replacementIds: replacementIds);
         final promptDefaults = shouldReconcilePromptDefaults
@@ -1549,6 +1550,13 @@ class ChatHistoryService({
         }
       },
     );
+  }
+
+  /// Whether [sessionId]'s harness replays its messages under other ids than
+  /// it streams them, so their ids can't tell a removed message.
+  Future<bool> _replayRenamesMessages({required String sessionId}) async {
+    final stored = await _sessionRepository.getStoredSession(sessionId: sessionId);
+    return stored != null && !_sessionRepository.replaysHistoryDuringTurn(pluginId: stored.pluginId);
   }
 
   /// Throws [PluginSessionHistoryBusyException], as a backend that cannot
