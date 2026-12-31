@@ -35,7 +35,7 @@ class OpenCodeV2Plugin._({
   required String? password,
   required void Function() onConnected,
   required void Function() onDisconnected,
-}) implements OpenCodeManagedApi, McpManagementPluginApi, McpAuthenticationPluginApi {
+}) implements OpenCodeManagedApi, FinishedTurnPluginApi, McpManagementPluginApi, McpAuthenticationPluginApi {
   static final _id = Harness.opencode.name;
   static const _parser = V2EventParser();
   final _eventBuffer = BufferedUntilFirstListener<BridgeSseEvent>();
@@ -237,6 +237,9 @@ class OpenCodeV2Plugin._({
   Future<List<PluginSession>> getChildSessions(String sessionId) => _service.getChildSessions(sessionId: sessionId);
   @override
   Future<Map<String, PluginSessionStatus>> getSessionStatuses() => _service.getSessionStatuses();
+  @override
+  Future<DateTime?> newestTurnFinishedAt({required String sessionId}) =>
+      _service.newestTurnFinishedAt(sessionId: sessionId);
   @override
   Future<List<PluginMessageWithParts>> getSessionMessages(String sessionId) =>
       _service.getMessages(sessionId: sessionId);

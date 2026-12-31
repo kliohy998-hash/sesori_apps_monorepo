@@ -908,6 +908,9 @@ class FakeSessionRepository({
       (await getSessionStatuses()).statuses;
 
   @override
+  Future<DateTime?> newestTurnFinishedAt({required String sessionId}) async => null;
+
+  @override
   Future<SessionStatusResponse> getSessionStatuses() async {
     final statuses = await _plugin.getSessionStatuses();
     return SessionStatusResponse(
