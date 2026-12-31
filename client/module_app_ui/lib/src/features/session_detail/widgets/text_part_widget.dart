@@ -30,8 +30,7 @@ class const TextPartWidget({
     if (text.isEmpty) return const SizedBox.shrink();
 
     final onTapLink = this.onTapLink ?? buildSessionDetailMarkdownLinkTapHandler(context: context);
-    Widget buildImage(Uri uri, String? title, String? alt) =>
-        MarkdownMessageImage(uri: uri, semanticLabel: alt, isStreaming: isStreaming);
+    final buildImage = markdownMessageImageBuilder(isStreaming: isStreaming);
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: 4),
       child: MarkdownBody(
@@ -57,6 +56,10 @@ class const TextPartWidget({
 }
 
 const _maxDecodedImageDimension = 2048;
+
+/// Draws the pictures in a session's Markdown.
+MarkdownImageBuilder markdownMessageImageBuilder({required bool isStreaming}) =>
+    (uri, _, alt) => MarkdownMessageImage(uri: uri, semanticLabel: alt, isStreaming: isStreaming);
 
 class const MarkdownMessageImage({
   super.key,

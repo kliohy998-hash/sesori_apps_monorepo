@@ -47,8 +47,7 @@ class const TranscriptSheetMarkdown({
   @override
   Widget build(BuildContext context) {
     final prego = context.prego;
-    Widget buildImage(Uri uri, String? title, String? alt) =>
-        MarkdownMessageImage(uri: uri, semanticLabel: alt, isStreaming: false);
+    final buildImage = markdownMessageImageBuilder(isStreaming: false);
     return MarkdownBody(
       data: markdown,
       selectable: false,

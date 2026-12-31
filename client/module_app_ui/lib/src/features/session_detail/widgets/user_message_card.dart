@@ -233,8 +233,7 @@ class const UserMessageBubbleContent({
   Widget build(BuildContext context) {
     final markdown = this.markdown;
     final onTapLink = buildSessionDetailMarkdownLinkTapHandler(context: context);
-    Widget buildImage(Uri uri, String? title, String? alt) =>
-        buildUserPromptMarkdownImage(context: context, uri: uri, semanticLabel: alt);
+    final buildImage = _promptImageBuilder(context: context);
     return Column(
       crossAxisAlignment: alignment,
       mainAxisSize: MainAxisSize.min,
@@ -264,3 +263,6 @@ class const UserMessageBubbleContent({
     );
   }
 }
+
+MarkdownImageBuilder _promptImageBuilder({required BuildContext context}) =>
+    (uri, _, alt) => buildUserPromptMarkdownImage(context: context, uri: uri, semanticLabel: alt);
