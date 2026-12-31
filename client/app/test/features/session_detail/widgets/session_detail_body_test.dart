@@ -369,6 +369,8 @@ void main() {
     registerFallbackValue(ComposerDraft.typed(text: ""));
     registerFallbackValue(ComposerInputMode.typed);
     registerFallbackValue(AnalyticsVoiceFinish.sent);
+    registerFallbackValue(_question);
+    registerFallbackValue((accountId: null, bridgeId: null, question: _question));
     registerFallbackValue(AnalyticsVoiceMode.afterRecording);
     registerFallbackValue(SessionAbortSubAgentPolicy.stop);
     registerFallbackValue(
@@ -395,6 +397,11 @@ void main() {
     await GetIt.instance.reset();
     cubit = MockSessionDetailCubit();
     voiceTranscriptionService = MockVoiceTranscriptionService();
+    when(() => cubit.questionDraftKey(question: any(named: "question"))).thenReturn((
+      accountId: null,
+      bridgeId: null,
+      question: _question,
+    ));
 
     final state = _loadedState(pendingQuestions: const [], pendingPermissions: const []);
     when(() => cubit.state).thenReturn(state);
@@ -4493,7 +4500,7 @@ void main() {
 
     final kept = verify(
       () => cubit.keepQuestionDrafts(
-        requestId: "question-1",
+        key: (accountId: null, bridgeId: null, question: _question),
         drafts: captureAny(named: "drafts"),
       ),
     ).captured.single;
