@@ -1113,6 +1113,9 @@ class FakeAuthSession({required AuthState initialState}) implements AuthSession 
   Future<void> confirmReplacedAccountCleared() async => _replacedAccountClearedCount++;
 
   @override
+  Future<void> clearDeletedAccount({required String userId}) async {}
+
+  @override
   Future<bool> restoreSession() async => false;
 
   @override
