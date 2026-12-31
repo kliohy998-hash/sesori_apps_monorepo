@@ -189,7 +189,8 @@ final class ClaudeSessionService({
   /// By prompt id, from [takePromptHold] until the [enqueueTurn] that follows it.
   final Map<String, PluginPromptHold> _promptHolds = {};
   final StreamController<ClaudeTurnDispatched> _dispatches = StreamController.broadcast(sync: true);
-  final StreamController<({String sessionId, Object cause})> _turnFailures = StreamController.broadcast(sync: true);
+  final StreamController<({String sessionId, Object cause, bool isSynthetic})> _turnFailures =
+      StreamController.broadcast(sync: true);
   final PluginWorkStateController _workState = PluginWorkStateController(initial: PluginWorkState.idle);
   final PendingOperations _inFlightTeardowns = PendingOperations();
   final Map<String, Future<void>> _teardownsBySession = {};
@@ -203,7 +204,7 @@ final class ClaudeSessionService({
   /// Turns that failed with no result to show why, and the cause: a CLI that
   /// never started or exited mid-turn, or a refused launch. A first turn whose
   /// caller still waits for acceptance gets the error instead.
-  Stream<({String sessionId, Object cause})> get turnFailures => _turnFailures.stream;
+  Stream<({String sessionId, Object cause, bool isSynthetic})> get turnFailures => _turnFailures.stream;
   Stream<PluginWorkState> get workState => _workState.stream;
   PluginWorkState get currentWorkState => _workState.current;
 
@@ -793,6 +794,7 @@ final class ClaudeSessionService({
         generation: generation,
         mode: mode,
         outcome: dispatch.outcome,
+        isSynthetic: isSynthetic,
       ).whenComplete(() => state.settlements.remove(settlement));
       state.settlements.add(settlement);
       unawaited(settlement);
@@ -804,6 +806,7 @@ final class ClaudeSessionService({
         mode: mode,
         error: error,
         stack: stack,
+        isSynthetic: isSynthetic,
       );
     }
   }
@@ -832,6 +835,7 @@ final class ClaudeSessionService({
     required int generation,
     required _TurnMode mode,
     required Future<ClaudeTurnOutcome> outcome,
+    required bool isSynthetic,
   }) async {
     try {
       final settled = await outcome;
@@ -848,6 +852,7 @@ final class ClaudeSessionService({
         mode: mode,
         error: error,
         stack: stack,
+        isSynthetic: isSynthetic,
       );
     }
   }
@@ -859,6 +864,7 @@ final class ClaudeSessionService({
     required _TurnMode mode,
     required Object error,
     required StackTrace stack,
+    required bool isSynthetic,
   }) {
     // A first turn not yet accepted hands the error to its caller instead.
     final callerTakesError = switch (mode) {
@@ -871,7 +877,7 @@ final class ClaudeSessionService({
     _settleQueuedEntry(sessionId: sessionId, state: state, mode: mode);
     if (!cancelled && _isCurrent(sessionId: sessionId, state: state, generation: generation)) {
       Log.w("[claude] queued turn failed for $sessionId", error, stack);
-      if (!callerTakesError) _turnFailures.add((sessionId: sessionId, cause: error));
+      if (!callerTakesError) _turnFailures.add((sessionId: sessionId, cause: error, isSynthetic: isSynthetic));
       _finish(sessionId: sessionId, state: state, outcome: const ClaudeTurnFailed());
     } else {
       _finish(sessionId: sessionId, state: state, outcome: null);
@@ -1182,7 +1188,7 @@ final class ClaudeSessionService({
     if (!identical(_turns[sessionId], state)) return;
     if (outcome is ClaudeTurnExited && !identical(outcome, state.reportedExit)) {
       state.reportedExit = outcome;
-      _turnFailures.add((sessionId: sessionId, cause: outcome));
+      _turnFailures.add((sessionId: sessionId, cause: outcome, isSynthetic: false));
     }
     if (outcome is ClaudeTurnFailed || outcome is ClaudeTurnExited) _emit(BridgeSseSessionError(sessionID: sessionId));
     _settleIdle(sessionId: sessionId, state: state, wasBusy: true);
