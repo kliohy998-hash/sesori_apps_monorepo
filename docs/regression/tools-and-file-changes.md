@@ -358,6 +358,8 @@ sub-agent parts.
   An Oh My Pi `bash` step shows its command, and what it printed once; a failed
   one shows its output and exit code, a refused one OMP's reason, live and after
   a bridge restart. Sesori's own tools run through `bash` keep their own row.
+  A DeepSeek shell step shows its command and output, and a refused one
+  DeepSeek's reason as plain text, live and after a bridge restart.
   See `docs/HARNESS_CAPABILITIES.md` for unverified command-source gaps.
 - Backend vocabulary stays in the owning plugin. Attachments use client-safe
   sources: local paths never cross, unsafe URLs degrade to metadata.
