@@ -256,14 +256,10 @@ void main() {
     expect("${notice.summary} ${notice.guidance}", isNot(contains("FAKE-")));
   });
 
-  test("the approval To-do names the secret but its push does not", () async {
+  test("the approval To-do names the secret", () async {
     await service.run(caller: _receiver, secretId: "sec-1", command: "deploy", allowForMinutes: null, reason: null);
 
-    final title = inbox.titles.single;
-    final pushTitle = inbox.pushTitles.single;
-    expect(title, contains("API key"));
-    expect(pushTitle, SecretRunService.approvalPushTitle);
-    expect(pushTitle, isNot(contains("API key")));
+    expect(inbox.titles.single, contains("API key"));
   });
 
   test("a denied run does not run and the session is told", () async {
@@ -776,7 +772,6 @@ void main() {
               ),
             ),
       );
-      expect(inbox.pushTitles.single, isNot(contains("shop")));
     });
 
     for (final (minutes, reason, refusal) in [
@@ -1134,7 +1129,6 @@ void main() {
       final runId = inbox.filed.single.id;
       expect(result, isA<SesoriToolSuccess>().having((r) => r.text, "text", contains("run $runId")));
       expect(inbox.titles.single, "Save a command's output as the secret “Prod token”");
-      expect(inbox.pushTitles.single, SecretRunService.saveApprovalPushTitle);
       expect(inbox.filedText, contains("sops -d --extract"));
       expect(inbox.filedText, contains("/work/tree"));
       expect(inbox.filedText, contains("secretSave"));
@@ -1752,7 +1746,6 @@ class _FakeInbox() implements InboxService {
   List<Todo> open = [];
   String filedText = "";
   final List<String> titles = [];
-  final List<String> pushTitles = [];
   final List<SesoriInboxApproval> approvals = [];
 
   /// Runs as an approval is announced, as the user can answer it then.
@@ -1778,8 +1771,7 @@ class _FakeInbox() implements InboxService {
   }
 
   @override
-  Future<void> announceApproval({required Todo todo, required String pushTitle}) async {
-    pushTitles.add(pushTitle);
+  Future<void> announceApproval({required Todo todo}) async {
     announced(todo.id);
   }
 

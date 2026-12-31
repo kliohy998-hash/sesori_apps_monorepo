@@ -244,7 +244,7 @@ class AddedMcpSetupService({
       _servers.cancelSetup(todoId: id);
       _failedTries.remove(id);
     }
-    unawaited(_inbox.announceApproval(todo: todo, pushTitle: todo.title));
+    unawaited(_inbox.announceApproval(todo: todo));
     return todo;
   }
 
