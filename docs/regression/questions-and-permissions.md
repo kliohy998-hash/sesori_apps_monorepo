@@ -101,8 +101,10 @@ reaches the backend so the turn continues.
 - A Codex request for more access says what it wants (the internet, reading or
   writing), lists every folder and file, and says how long Allow and Always approve
   last: until the answer ends, and for that chat until it has been idle for a while
-  or Codex restarts. When Codex asked for nothing the card says "Codex didn't say
-  which access it wants". Failure signal: an internal method name on the card.
+  or Codex restarts. A command that asks for more access shows the same below its
+  working directory, without how long: it holds for that command only. When Codex
+  asked for nothing the card says "Codex didn't say which access it wants". Failure
+  signal: an internal method name on the card.
 - MCP typed form requests use one shared overlay on both shells. Numeric typing
   remains raw until submission; optional omission stays distinct from false, zero
   and empty text. Validation retains drafts and focus, while closing sends no reply.
