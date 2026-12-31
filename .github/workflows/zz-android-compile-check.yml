@@ -1,0 +1,23 @@
+name: Android compile check (temporary branch)
+on:
+  push:
+    branches: [check/android-compile]
+permissions:
+  contents: read
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup-flutter
+      - uses: ./.github/actions/prefetch-sqlite3-native
+        with:
+          workspace: client
+          platform: android
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '25'
+      - working-directory: client/app
+        run: flutter build apk --release --target-platform android-arm64
