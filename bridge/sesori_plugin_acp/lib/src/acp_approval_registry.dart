@@ -325,30 +325,19 @@ class AcpApprovalRegistry({
       tool: _str(toolCall["kind"]) ?? "tool",
       description: subject == null
           ? "permission requested"
-          : markdownCodeBlock(
-              text: _withPaths(toolCall: toolCall, title: subject),
+          : acpPermissionText(
+              title: subject,
+              kind: _str(toolCall["kind"]),
+              // Only an ACP diff has a path in its content.
+              paths: [..._paths(toolCall["locations"]), ..._paths(toolCall["content"])],
             ),
     );
   }
 
-  /// [title], and below it the files and folders of [toolCall] that it doesn't
-  /// name in full. None for a command, where a line below would read as part of
-  /// it. Later lines of a path are indented, so they can't pass for another one.
-  String _withPaths({required Map<String, dynamic> toolCall, required String title}) {
-    if (toolCall["kind"] == "execute") return title;
-    Set<String> pathsOf(Object? entries) => {
-      if (entries is List)
-        for (final entry in entries) ?_str(_asMap(entry)?["path"]),
-    };
-    var text = title;
-    // Only an ACP diff has a path in its content.
-    for (final path in {...pathsOf(toolCall["locations"]), ...pathsOf(toolCall["content"])}) {
-      final shown = path.replaceAll("\n", "\n  ");
-      final whole = RegExp("(?<![^\\s`'\"(])${RegExp.escape(path)}(?![^\\s`'\"),:])");
-      text = whole.hasMatch(title) ? text.replaceAll(path, shown) : "$text\n$shown";
-    }
-    return text;
-  }
+  Iterable<String> _paths(Object? entries) => [
+    if (entries is List)
+      for (final entry in entries) ?_str(_asMap(entry)?["path"]),
+  ];
 
   static String? _str(Object? value) => value is String && value.isNotEmpty ? value : null;
 
@@ -359,6 +348,21 @@ class AcpApprovalRegistry({
     if (value is Map) return value.cast<String, dynamic>();
     return null;
   }
+}
+
+/// The text of an ACP approval: [title], and below it the [paths] of the files
+/// and folders it doesn't name in full. None for a command, where a line below
+/// would read as part of it. Later lines of a path are indented, so they can't
+/// pass for another one.
+String acpPermissionText({required String title, required String? kind, required Iterable<String> paths}) {
+  if (kind == "execute") return markdownCodeBlock(text: title);
+  var text = title;
+  for (final path in paths.toSet()) {
+    final shown = path.replaceAll("\n", "\n  ");
+    final whole = RegExp("(?<![^\\s`'\"(])${RegExp.escape(path)}(?![^\\s`'\"),:])");
+    text = whole.hasMatch(title) ? text.replaceAll(path, shown) : "$text\n$shown";
+  }
+  return markdownCodeBlock(text: text);
 }
 
 List<Map<String, dynamic>> _optionsFrom(Map<String, dynamic> params) {
