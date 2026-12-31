@@ -12,6 +12,7 @@ import "../capabilities/server_connection/connection_service.dart";
 import "../capabilities/server_connection/models/sse_event.dart";
 import "../foundation/models/composer/composer_attachment.dart";
 import "../foundation/models/composer/composer_draft.dart";
+import "../foundation/models/composer/question_draft.dart";
 import "../foundation/models/composer/queued_session_submission.dart";
 import "../foundation/models/composer/restored_submission.dart";
 
@@ -28,11 +29,16 @@ class ComposerDraftRepository({
   late final StreamSubscription<AuthState> _authStates;
   late final StreamSubscription<SseEvent> _events;
 
+  /// Unsent picks by question request, in memory only: they outlive the sheet
+  /// and its chat, not the app.
+  final Map<String, List<QuestionDraft>> _questionDrafts = {};
+
   this {
     // The words belong to the account that typed them: signing out drops them,
     // so the next account's chats never open with them.
     _authStates = _authSession.authStateStream.listen((state) {
       if (state is! AuthUnauthenticated) return;
+      _questionDrafts.clear();
       unawaited(_storage.clearAll());
       unawaited(_queuedMessages.clearAll());
     });
@@ -55,6 +61,14 @@ class ComposerDraftRepository({
       voiceSpans: [for (final span in voiceSpans) VoiceOriginSpan(start: span.start, end: span.end)],
     ),
   };
+
+  /// The unsent picks of question request [requestId], one per question.
+  List<QuestionDraft>? readQuestion({required String requestId}) => _questionDrafts[requestId];
+
+  void keepQuestion({required String requestId, required List<QuestionDraft> drafts}) =>
+      _questionDrafts[requestId] = drafts;
+
+  void clearQuestion({required String requestId}) => _questionDrafts.remove(requestId);
 
   /// Returns whether [draft] reached the device.
   Future<bool> saveForSession({required String sessionId, required ComposerDraft draft}) => draft.text.trim().isEmpty
