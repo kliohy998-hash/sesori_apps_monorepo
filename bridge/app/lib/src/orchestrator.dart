@@ -27,6 +27,7 @@ import "api/database/daos/added_mcp_server_dao.dart";
 import "api/database/daos/agent_pages_dao.dart";
 import "api/database/daos/harness_account_dao.dart";
 import "api/database/daos/new_session_defaults_dao.dart";
+import "api/database/daos/one_off_task_dao.dart";
 import "api/database/daos/persistent_secret_dao.dart";
 import "api/database/daos/scheduled_task_dao.dart";
 import "api/database/daos/sesori_agent_worktree_dao.dart";
@@ -80,6 +81,7 @@ import "listeners/interrupted_turn_listener.dart";
 import "listeners/kept_prompt_removal_listener.dart";
 import "listeners/low_disk_space_timer_listener.dart";
 import "listeners/mcp_sign_in_todo_listener.dart";
+import "listeners/one_off_task_timer_listener.dart";
 import "listeners/plugin_catalog_hydration_listener.dart";
 import "listeners/plugin_event_listener.dart";
 import "listeners/refused_turn_listener.dart";
@@ -152,6 +154,7 @@ import "repositories/models/sesori_agent.dart";
 import "repositories/models/sesori_tool_group_ids.dart";
 import "repositories/network_reachability_repository.dart";
 import "repositories/new_session_defaults_repository.dart";
+import "repositories/one_off_task_repository.dart";
 import "repositories/pending_interaction_support.dart";
 import "repositories/permission_repository.dart";
 import "repositories/persistent_secret_repository.dart";
@@ -390,6 +393,7 @@ import "services/legacy_task_adoption_service.dart";
 import "services/low_disk_space_service.dart";
 import "services/mcp_authentication_service.dart";
 import "services/mcp_service.dart";
+import "services/one_off_task_service.dart";
 import "services/outside_session_service.dart";
 import "services/page_answer_text_builder.dart";
 import "services/page_draft_service.dart";
@@ -1400,7 +1404,9 @@ class Orchestrator({
         mutations: sessionMutationDispatcher,
       ),
     );
+    final oneOffTaskRepository = OneOffTaskRepository(dao: OneOffTaskDao(database: _database));
     final outsideSessionService = OutsideSessionService(
+      oneOffTasks: oneOffTaskRepository,
       sessions: sessionRepository,
       projects: projectRepository,
       agents: _sesoriAgents,
@@ -1508,6 +1514,7 @@ class Orchestrator({
         work: workListRepository,
         interruptions: sessionInterruptions,
         continuations: sessionContinuations,
+        oneOffTasks: oneOffTaskRepository,
         checkIns: checkInService,
         notices: sessionNoticeService,
         network: networkReachability,
@@ -1677,6 +1684,20 @@ class Orchestrator({
       messageHolds: sesoriMessageHolds,
       clock: clock,
     );
+    final oneOffTaskService = OneOffTaskService(
+      tasks: oneOffTaskRepository,
+      agents: _sesoriAgents,
+      sessions: sessionRepository,
+      interruptions: sessionInterruptions,
+      continuations: sessionContinuations,
+      agentService: sesoriAgentService,
+      sessionCreation: sessionCreationService,
+      history: chatHistoryService,
+      notices: keptNoticeService,
+      settings: _bridgeSettingsRepository,
+      projectIdentity: projectCatalogIdentityCalculator,
+      clock: clock,
+    );
     final toolGroups = <SesoriToolGroup>[
       ScheduledTaskToolGroup(agent: scheduledTaskAgentService, formatter: const ScheduledTaskToolResultFormatter()),
       PageToolGroup(pages: agentPageService),
@@ -1692,6 +1713,7 @@ class Orchestrator({
         outsideSessions: outsideSessionService,
         worktrees: agentWorktreeService,
         outages: agentOutageService,
+        oneOffTasks: oneOffTaskService,
       ),
       MessageToolGroup(messages: sesoriMessageService, outages: agentOutageService),
       WorkToolGroup(work: workListService),
@@ -1960,6 +1982,7 @@ class Orchestrator({
       sessionContinuationService: sessionContinuationService,
       sessionContinuationListener: sessionContinuationListener,
       sessionWakeUpTimer: sessionWakeUpTimer,
+      oneOffTaskTimer: OneOffTaskTimerListener(service: oneOffTaskService),
       checkInTimer: checkInTimer,
       lowDiskSpaceTimer: lowDiskSpaceTimer,
       scheduledCommandService: scheduledCommandService,
@@ -2292,6 +2315,7 @@ class OrchestratorSession._({
   required final SessionContinuationService _sessionContinuationService,
   required final SessionContinuationListener _sessionContinuationListener,
   required final SessionWakeUpTimerListener _sessionWakeUpTimer,
+  required final OneOffTaskTimerListener _oneOffTaskTimer,
   required final CheckInTimerListener _checkInTimer,
   required final LowDiskSpaceTimerListener _lowDiskSpaceTimer,
   required final ScheduledCommandService _scheduledCommandService,
@@ -2559,6 +2583,7 @@ class OrchestratorSession._({
     _sessionContinuationListener.start();
     _scheduledTaskTimer.start();
     _sessionWakeUpTimer.start();
+    _oneOffTaskTimer.start();
     _checkInTimer.start();
     _lowDiskSpaceTimer.start();
     // Before the PR monitor starts polling, so no settled PR is missed.
@@ -2891,6 +2916,7 @@ class OrchestratorSession._({
       attempt(_sessionContinuationListener.dispose),
       attempt(_scheduledTaskTimer.dispose),
       attempt(_sessionWakeUpTimer.dispose),
+      attempt(_oneOffTaskTimer.dispose),
       attempt(_checkInTimer.dispose),
       attempt(_lowDiskSpaceTimer.dispose),
       attempt(_sessionBindingCommitListener.dispose),
