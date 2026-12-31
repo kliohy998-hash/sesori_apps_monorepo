@@ -294,6 +294,7 @@ Widget? sesoriNoticeRow({
     SesoriNoticeAgentStalled() ||
     SesoriNoticeQuestionGuidance() ||
     SesoriNoticeBridgeRestarted() ||
+    SesoriNoticeFormsDeclined() ||
     SesoriNoticeUnknown() => null,
   };
 }

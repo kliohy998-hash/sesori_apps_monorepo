@@ -56,6 +56,7 @@ class const SessionEventMapper() {
     BridgeSseSessionDeleted() ||
     BridgeSseSessionError() ||
     BridgeSseSessionSignInFailed() ||
+    BridgeSseFormDeclined() ||
     BridgeSseSessionCompacted() ||
     BridgeSsePromptSettled() ||
     BridgeSseSessionIdle() ||
@@ -97,6 +98,7 @@ class const SessionEventMapper() {
       BridgeSseSessionEditsAutoAcceptedChanged() ||
       BridgeSseSessionError() ||
       BridgeSseSessionSignInFailed() ||
+      BridgeSseFormDeclined() ||
       BridgeSseSessionCompacted() ||
       BridgeSsePromptSettled() ||
       BridgeSseSessionStatus() ||
@@ -133,6 +135,7 @@ class const SessionEventMapper() {
       BridgeSseSessionCompacted(:final sessionID) ||
       BridgeSseSessionQuotaBlocked(:final sessionID) ||
       BridgeSseSessionSignInFailed(:final sessionID) ||
+      BridgeSseFormDeclined(:final sessionID) ||
       BridgeSsePromptSettled(:final sessionID) ||
       BridgeSseSessionPromptDefaultsChanged(:final sessionID) ||
       BridgeSseSessionEditsAutoAcceptedChanged(:final sessionID) ||
@@ -199,6 +202,7 @@ class const SessionEventMapper() {
     BridgeSseSessionDeleted() ||
     BridgeSseSessionError() ||
     BridgeSseSessionSignInFailed() ||
+    BridgeSseFormDeclined() ||
     BridgeSseSessionCompacted() ||
     BridgeSsePromptSettled() ||
     BridgeSseSessionStatus() ||
@@ -277,6 +281,10 @@ class const SessionEventMapper() {
       },
       BridgeSseSessionSignInFailed(:final sessionID, :final failsHarness) => switch (mapped(sessionID)) {
         final sessionId? => BridgeSseSessionSignInFailed(sessionID: sessionId, failsHarness: failsHarness),
+        null => null,
+      },
+      BridgeSseFormDeclined(:final sessionID, :final serverName, :final reason) => switch (mapped(sessionID)) {
+        final sessionId? => BridgeSseFormDeclined(sessionID: sessionId, serverName: serverName, reason: reason),
         null => null,
       },
       BridgeSseSessionCompacted(:final sessionID) => switch (mapped(sessionID)) {

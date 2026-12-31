@@ -72,6 +72,7 @@ import "listeners/chat_history_activity_listener.dart";
 import "listeners/chat_history_listener.dart";
 import "listeners/chat_search_listener.dart";
 import "listeners/check_in_timer_listener.dart";
+import "listeners/declined_form_listener.dart";
 import "listeners/first_session_turn_listener.dart";
 import "listeners/harness_account_removal_listener.dart";
 import "listeners/harness_accounts_listener.dart";
@@ -372,6 +373,7 @@ import "services/chat_history_reconcile_service.dart";
 import "services/chat_history_service.dart";
 import "services/chat_search_service.dart";
 import "services/check_in_service.dart";
+import "services/declined_form_service.dart";
 import "services/deleted_session_storage_cleanup_service.dart";
 import "services/desktop_update_restart_service.dart";
 import "services/duty_script_service.dart";
@@ -2028,6 +2030,10 @@ class Orchestrator({
           events: sessionEventDispatcher,
         ),
       ),
+      declinedFormListener: DeclinedFormListener(
+        events: sessionEventDispatcher,
+        service: DeclinedFormService(notices: sessionNoticeService),
+      ),
       harnessAccountRemovalListener: HarnessAccountRemovalListener(
         harnessAccountService: harnessAccountService,
         agentOutageService: agentOutageService,
@@ -2255,6 +2261,7 @@ class OrchestratorSession._({
   required final AgentOutageListener _agentOutageListener,
   required final AgentOutageService _agentOutageService,
   required final RefusedTurnListener _refusedTurnListener,
+  required final DeclinedFormListener _declinedFormListener,
   required final SesoriDeliveryListener _sesoriDeliveryListener,
   required final SesoriAgentService _sesoriAgentService,
   required final WorkListService _workListService,
@@ -2544,6 +2551,7 @@ class OrchestratorSession._({
     _harnessAccountRemovalListener.start();
     _agentOutageListener.start();
     _refusedTurnListener.start();
+    _declinedFormListener.start();
     _sessionBindingCommitListener.start();
     _harnessAccountsListener.start();
     _pluginEventListener.start();
@@ -2894,6 +2902,7 @@ class OrchestratorSession._({
         await _agentOutageService.dispose();
       }),
       attempt(_refusedTurnListener.dispose),
+      attempt(_declinedFormListener.dispose),
       attempt(_sesoriDeliveryListener.dispose),
       attempt(_agentQuestionGuardListener.dispose),
     ]);
