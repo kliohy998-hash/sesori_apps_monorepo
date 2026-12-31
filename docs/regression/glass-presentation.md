@@ -40,6 +40,7 @@ mobile and desktop shells without turning solid content or product menus into gl
 - At large text sizes (1.5 times and up) a phone sheet's title that is too wide for one line takes a second one. The
   header is as tall as the title needs and the content starts below it. A title with a line of its own below it, with
   actions beside it, or on a sheet that opens at full height stays on one line. Smaller sizes keep the header as it is.
+- A phone sheet's body ends at the top of the keyboard, so a field low in the sheet scrolls above it when tapped.
 - On iOS a status-bar tap animates the foreground Prego glass page (Settings
   and every other page on its own scroll) to the top. A
   touch on the status bar never reaches the row scrolled under it. A page whose
