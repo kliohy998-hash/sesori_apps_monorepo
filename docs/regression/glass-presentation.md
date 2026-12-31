@@ -44,7 +44,8 @@ mobile and desktop shells without turning solid content or product menus into gl
 - At large text sizes (above 1.3 times) a shared Prego button whose label is too wide wraps it and grows taller instead
   of cutting it. Up to there a button keeps its one line and its height, unless it asks to wrap at every size.
 - When such large text leaves the sheet that changes Sesori's or an agent's AI too little height, its note and switch
-  button scroll with the chips and the model list instead of staying at the bottom. Otherwise they stay there.
+  button scroll with the chips and the model list instead of staying at the bottom. The same goes for a
+  phone on its side with its keyboard open, at any text size. Otherwise they stay there.
 - On iOS a status-bar tap animates the foreground Prego glass page (Settings
   and every other page on its own scroll) to the top. A
   touch on the status bar never reaches the row scrolled under it. A page whose
