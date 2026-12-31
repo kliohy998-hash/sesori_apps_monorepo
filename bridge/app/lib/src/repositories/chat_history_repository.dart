@@ -2357,8 +2357,16 @@ class ChatHistoryRepository({
       for (final part in parts) {
         if (!_isTranscriptVisiblePart(part: part)) continue;
         visibleParts.add(part);
+        // A backend can replay the user's picture without its file name and
+        // encoded anew (Oh My Pi does both), so only its being there counts.
+        var comparedPart = part;
+        if (part case MessagePartFile(attachment: MessageAttachmentStoredImage()) when message is MessageUser) {
+          comparedPart = part.copyWith(
+            attachment: const MessageAttachment.metadata(mime: "image/*", filename: null),
+          );
+        }
         final canonicalPart = _withoutFields(
-          source: part.toJson(),
+          source: comparedPart.toJson(),
           fields: const {"id", "sessionID", "messageID"},
         );
         canonicalParts.add(canonicalPart);
