@@ -1,7 +1,7 @@
 /// Strips secrets from [text] so they never persist: GitHub tokens, the entire credential
 /// after an `Authorization:` header (scheme included), a `Bearer`/`token`
 /// scheme followed by its value, and `token=`/`access_token=`/`api_key=`
-/// query-style pairs.
+/// query-style pairs, with a key's name in any spelling (`apiKey`, `api-key`).
 String redactSecrets({required String text}) {
   var out = text
       .replaceAll(RegExp('gh[opusr]_[A-Za-z0-9]{20,}'), '[REDACTED_TOKEN]')
@@ -24,7 +24,7 @@ String redactSecrets({required String text}) {
   // Secret key/value pairs in `=`, `:`, or JSON ("key": "value") form.
   out = out.replaceAllMapped(
     RegExp(
-      r'''(access_token|api_key|token|secret|password)["']?\s*[:=]\s*["']?[^\s"',&}\]]+''',
+      r'''(access_token|(?:api|access|secret|private)[_-]?key|token|secret|password)["']?\s*[:=]\s*["']?[^\s"',&}\]]+''',
       caseSensitive: false,
     ),
     (Match m) => '${m[1]}=[REDACTED]',
