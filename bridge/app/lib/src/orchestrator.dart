@@ -483,6 +483,7 @@ typedef OrchestratorComposition = ({
   ChatSearchService chatSearchService,
   ChatSearchListener chatSearchListener,
   RunningTurnListener runningTurnListener,
+  RestartNoticeService restartNoticeService,
   WaitingPromptService waitingPromptService,
 });
 
@@ -1385,6 +1386,15 @@ class Orchestrator({
       notices: sessionNoticeService,
       clock: clock,
     );
+    final restartNoticeService = RestartNoticeService(
+      profiles: _sesoriProfiles,
+      agents: _sesoriAgents,
+      work: workListRepository,
+      sessions: sessionRepository,
+      interruptions: sessionInterruptions,
+      notices: sessionNoticeService,
+      mutations: sessionMutationDispatcher,
+    );
     final interruptedTurnListener = InterruptedTurnListener(
       readyPluginIds: _pluginLifecycleService.readyPluginIds,
       service: InterruptedTurnService(
@@ -1394,14 +1404,7 @@ class Orchestrator({
         mutations: sessionMutationDispatcher,
         clock: clock,
       ),
-      restartNotices: RestartNoticeService(
-        profiles: _sesoriProfiles,
-        agents: _sesoriAgents,
-        work: workListRepository,
-        sessions: sessionRepository,
-        notices: sessionNoticeService,
-        mutations: sessionMutationDispatcher,
-      ),
+      restartNotices: restartNoticeService,
     );
     final outsideSessionService = OutsideSessionService(
       sessions: sessionRepository,
@@ -2166,6 +2169,7 @@ class Orchestrator({
       ),
       chatHistoryService: chatHistoryService,
       runningTurnListener: runningTurnListener,
+      restartNoticeService: restartNoticeService,
       waitingPromptService: waitingPromptService,
     );
   }

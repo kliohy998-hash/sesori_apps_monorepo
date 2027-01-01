@@ -48,6 +48,7 @@ import "tables/session_continuation_table.dart";
 import "tables/session_interruptions_table.dart";
 import "tables/session_options_cache_table.dart";
 import "tables/session_running_turns_table.dart";
+import "tables/session_stopped_commands_table.dart";
 import "tables/session_table.dart";
 import "tables/session_wake_ups_table.dart";
 import "tables/side_chat_exchanges_table.dart";
@@ -73,6 +74,7 @@ part "database.g.dart";
     ScheduledTaskRunsTable,
     SessionRunningTurnsTable,
     SessionInterruptionsTable,
+    SessionStoppedCommandsTable,
     AgentPagesTable,
     SessionWakeUpsTable,
     SesoriToolSessionRecordsTable,
@@ -95,7 +97,7 @@ part "database.g.dart";
 )
 class AppDatabase(super.e) extends _$AppDatabase {
   static const fileName = "sesori.db";
-  static const currentSchemaVersion = 70;
+  static const currentSchemaVersion = 71;
   static const _readPoolSize = 4;
 
   @override
@@ -691,6 +693,9 @@ class AppDatabase(super.e) extends _$AppDatabase {
       },
       from69To70: (m, schema) async {
         await m.createTable(schema.addedMcpSignIns);
+      },
+      from70To71: (m, schema) async {
+        await m.createTable(schema.sessionStoppedCommands);
       },
     ),
     beforeOpen: (details) async {

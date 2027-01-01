@@ -223,6 +223,13 @@ class const BridgeRuntimeRunner._() {
     );
     shutdownCoordinator
       ..addPhase(
+        phase: BridgeShutdownPhase.record,
+        // Before plugin calls are fenced and work is interrupted: afterwards no
+        // harness can list the commands this stop ends.
+        action: () => runtime?.restartNoticeService.recordStoppedCommands() ?? Future<void>.value(),
+        budget: const Duration(seconds: 2),
+      )
+      ..addPhase(
         phase: BridgeShutdownPhase.signal,
         action: startAbortController.abort,
       )
