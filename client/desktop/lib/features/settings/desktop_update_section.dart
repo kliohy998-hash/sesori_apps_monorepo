@@ -5,6 +5,7 @@ import "package:flutter_bloc/flutter_bloc.dart";
 import "package:material_ui/material_ui.dart";
 import "package:sesori_app_ui/sesori_app_ui.dart";
 import "package:sesori_desktop_core/sesori_desktop_core.dart";
+import "package:sesori_shared/sesori_shared.dart";
 import "package:theme_prego/components/buttons/prego_buttons_solid.dart";
 import "package:theme_prego/interactions/prego_tappable.dart";
 import "package:theme_prego/module_prego.dart";
@@ -201,6 +202,7 @@ class _RestartToUpdateRowState() extends State<_RestartToUpdateRow> {
     final loc = context.loc;
     final activity = context.select((BridgeControlCubit control) => control.state.activity);
     final agents = context.select((BridgeControlCubit control) => control.state.controlStatus.activeSessionCount);
+    final offer = context.select((BridgeControlCubit control) => control.state.controlStatus.updateOffer);
     final lockedReason = desktopRestartLockedReason(loc: loc, activity: activity);
     final ready = widget.ready;
     final String version = switch (ready.internalBuildNumber) {
@@ -218,7 +220,16 @@ class _RestartToUpdateRowState() extends State<_RestartToUpdateRow> {
       BridgeControlActivity.toggling ||
       BridgeControlActivity.signingOut ||
       BridgeControlActivity.configuringLaunchAtLogin ||
-      BridgeControlActivity.quitting => (loc.desktopUpdatesRestart, loc.desktopUpdatesRestartDescription(version)),
+      BridgeControlActivity.quitting => (
+        loc.desktopUpdatesRestart,
+        switch (offer) {
+          DesktopUpdateOfferRestartWhenIdle(:final waitingFor?) => loc.settingsDesktopRestartWaiting(
+            RestartImpactLines.waitLabel(loc: loc, wait: waitingFor),
+          ),
+          DesktopUpdateOfferRestartWhenIdle() => loc.settingsDesktopRestartScheduled,
+          DesktopUpdateOfferReady() || DesktopUpdateOfferNone() => loc.desktopUpdatesRestartDescription(version),
+        },
+      ),
     };
     return Tooltip(
       key: _tooltip,

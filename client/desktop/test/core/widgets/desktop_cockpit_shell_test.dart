@@ -1533,6 +1533,7 @@ BridgeControlState _state({
     relay: relay,
     unhealthyPlugins: [],
     activeSessionCount: activeSessionCount,
+    updateOffer: const DesktopUpdateOffer.none(),
   ),
   updateState: updateState,
 );
