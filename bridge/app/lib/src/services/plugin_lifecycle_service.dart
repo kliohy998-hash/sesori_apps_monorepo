@@ -574,13 +574,14 @@ class PluginLifecycleService({
     }
     final active = _activePluginAuthentications[pluginId];
     if (active != null && active.target.isSameLoginAs(target)) return active.challenge.future;
-    if (!_supportsManagementCapability(
-      pluginId: pluginId,
-      capability: switch (target) {
-        PluginComputerSignInTarget() => PluginControlCapability.authentication,
-        PluginAccountSignInTarget() => PluginControlCapability.accounts,
-      },
-    )) {
+    final supported = switch (target) {
+      PluginComputerSignInTarget() => _signsInComputer(pluginId: pluginId),
+      PluginAccountSignInTarget() => _supportsManagementCapability(
+        pluginId: pluginId,
+        capability: PluginControlCapability.accounts,
+      ),
+    };
+    if (!supported) {
       throw PluginAuthenticationConflictException(
         conflict: PluginAuthenticationConflict(
           pluginId: pluginId,
@@ -772,16 +773,18 @@ class PluginLifecycleService({
     ),
   );
 
+  /// Whether the app can sign the computer's own login in, in whichever way.
+  bool _signsInComputer({required String pluginId}) =>
+      _supportsManagementCapability(pluginId: pluginId, capability: PluginControlCapability.authentication) ||
+      _supportsManagementCapability(pluginId: pluginId, capability: PluginControlCapability.linkAuthentication);
+
   Future<SuccessEmptyResponse> cancelAuthentication({required String pluginId}) async {
     _requireAcceptingRequests();
     if (!_knownPluginIds.contains(pluginId)) {
       throw PluginManagementPluginNotFoundException(pluginId: pluginId);
     }
     _requireBridgeId();
-    if (!_supportsManagementCapability(
-      pluginId: pluginId,
-      capability: PluginControlCapability.authentication,
-    )) {
+    if (!_signsInComputer(pluginId: pluginId)) {
       throw PluginAuthenticationConflictException(
         conflict: PluginAuthenticationConflict(
           pluginId: pluginId,
@@ -844,6 +847,20 @@ class PluginLifecycleService({
             if (!authentication.challenge.isCompleted) {
               authentication.challenge.complete(
                 PluginAuthenticationChallengeResponse.pastedCode(authorizationUrl: authorizationUri.toString()),
+              );
+            }
+            return terminal;
+          }(),
+          PluginAuthenticationLinkChallenge(:final authorizationUri, :final matchingCode) => () {
+            if (authorizationUri.scheme != "https" || authorizationUri.host.isEmpty) {
+              throw StateError("Plugin authentication returned an invalid sign-in link.");
+            }
+            if (!authentication.challenge.isCompleted) {
+              authentication.challenge.complete(
+                PluginAuthenticationChallengeResponse.link(
+                  authorizationUrl: authorizationUri.toString(),
+                  matchingCode: matchingCode,
+                ),
               );
             }
             return terminal;
@@ -1746,6 +1763,7 @@ class PluginLifecycleService({
         PluginControlCapability.idleTimeout => PluginManagementCapability.idleTimeout,
         PluginControlCapability.install => PluginManagementCapability.install,
         PluginControlCapability.authentication => PluginManagementCapability.authentication,
+        PluginControlCapability.linkAuthentication => PluginManagementCapability.linkAuthentication,
         PluginControlCapability.accounts => PluginManagementCapability.accounts,
         PluginControlCapability.signInAgain => PluginManagementCapability.signInAgain,
       };

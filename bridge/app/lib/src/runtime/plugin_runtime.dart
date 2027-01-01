@@ -741,7 +741,9 @@ class PluginRuntime({
     final authentication = _continuableAuthentication(pluginId: pluginId, generation: generation);
     if (authentication == null) return _staleContinuation;
     switch (authentication.operation) {
-      case PluginAuthenticationDeviceCodeOperation() || PluginAuthenticationPastedCodeOperation():
+      case PluginAuthenticationDeviceCodeOperation() ||
+          PluginAuthenticationPastedCodeOperation() ||
+          PluginAuthenticationLinkOperation():
         return _wrongKindContinuation;
       case PluginAuthenticationBrowserOperation(:final submitRedirect):
         return await _submitContinuation(
@@ -759,7 +761,9 @@ class PluginRuntime({
     final authentication = _continuableAuthentication(pluginId: pluginId, generation: generation);
     if (authentication == null) return _staleContinuation;
     switch (authentication.operation) {
-      case PluginAuthenticationDeviceCodeOperation() || PluginAuthenticationBrowserOperation():
+      case PluginAuthenticationDeviceCodeOperation() ||
+          PluginAuthenticationBrowserOperation() ||
+          PluginAuthenticationLinkOperation():
         return _wrongKindContinuation;
       case PluginAuthenticationPastedCodeOperation(:final submitCode):
         return await _submitContinuation(

@@ -194,6 +194,7 @@ const _$PluginManagementCapabilityEnumMap = {
   PluginManagementCapability.idleTimeout: 'idleTimeout',
   PluginManagementCapability.install: 'install',
   PluginManagementCapability.authentication: 'authentication',
+  PluginManagementCapability.linkAuthentication: 'linkAuthentication',
   PluginManagementCapability.accounts: 'accounts',
   PluginManagementCapability.signInAgain: 'signInAgain',
   PluginManagementCapability.unknown: 'unknown',
@@ -288,12 +289,13 @@ Map<String, dynamic> _$PluginAuthenticationDeviceCodeChallengeResponseToJson(
 };
 
 PluginAuthenticationBrowserChallengeResponse
-_$PluginAuthenticationBrowserChallengeResponseFromJson(Map json) =>
-    PluginAuthenticationBrowserChallengeResponse(
-      authorizationUrl: json['authorizationUrl'] as String,
-      expectedCallbackUrl: json['expectedCallbackUrl'] as String,
-      $type: json['type'] as String?,
-    );
+_$PluginAuthenticationBrowserChallengeResponseFromJson(
+  Map json,
+) => PluginAuthenticationBrowserChallengeResponse(
+  authorizationUrl: json['authorizationUrl'] as String,
+  expectedCallbackUrl: json['expectedCallbackUrl'] as String,
+  $type: json['type'] as String?,
+);
 
 Map<String, dynamic> _$PluginAuthenticationBrowserChallengeResponseToJson(
   PluginAuthenticationBrowserChallengeResponse instance,
@@ -317,11 +319,29 @@ Map<String, dynamic> _$PluginAuthenticationPastedCodeChallengeResponseToJson(
   'type': instance.$type,
 };
 
+PluginAuthenticationLinkChallengeResponse
+_$PluginAuthenticationLinkChallengeResponseFromJson(
+  Map json,
+) => PluginAuthenticationLinkChallengeResponse(
+  authorizationUrl: json['authorizationUrl'] as String,
+  matchingCode: json['matchingCode'] as String?,
+  $type: json['type'] as String?,
+);
+
+Map<String, dynamic> _$PluginAuthenticationLinkChallengeResponseToJson(
+  PluginAuthenticationLinkChallengeResponse instance,
+) => <String, dynamic>{
+  'authorizationUrl': instance.authorizationUrl,
+  'matchingCode': ?instance.matchingCode,
+  'type': instance.$type,
+};
+
 PluginAuthenticationUnknownChallengeResponse
-_$PluginAuthenticationUnknownChallengeResponseFromJson(Map json) =>
-    PluginAuthenticationUnknownChallengeResponse(
-      $type: json['type'] as String?,
-    );
+_$PluginAuthenticationUnknownChallengeResponseFromJson(
+  Map json,
+) => PluginAuthenticationUnknownChallengeResponse(
+  $type: json['type'] as String?,
+);
 
 Map<String, dynamic> _$PluginAuthenticationUnknownChallengeResponseToJson(
   PluginAuthenticationUnknownChallengeResponse instance,

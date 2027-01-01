@@ -105,6 +105,10 @@ sealed class const PluginAuthenticationOperation() {
     required Future<void> Function({required String code}) submitCode,
   }) = PluginAuthenticationPastedCodeOperation;
 
+  const factory link({
+    required Stream<PluginAuthenticationLinkEvent> events,
+  }) = PluginAuthenticationLinkOperation;
+
   Stream<PluginAuthenticationEvent> get events;
 }
 
@@ -137,6 +141,13 @@ final class const PluginAuthenticationPastedCodeOperation({
   required final Future<void> Function({required String code}) submitCode,
 }) extends PluginAuthenticationOperation;
 
+/// Link login needs nothing back: the user approves on the provider's page, and
+/// the harness notices by itself. The link is private to this sign-in, so no
+/// [PluginAuthenticationFailed.message] may contain it, as the bridge logs it.
+final class const PluginAuthenticationLinkOperation({
+  @override required final Stream<PluginAuthenticationLinkEvent> events,
+}) extends PluginAuthenticationOperation;
+
 sealed class const PluginAuthenticationEvent();
 
 sealed class const PluginAuthenticationDeviceCodeEvent() implements PluginAuthenticationEvent;
@@ -144,6 +155,8 @@ sealed class const PluginAuthenticationDeviceCodeEvent() implements PluginAuthen
 sealed class const PluginAuthenticationBrowserEvent() implements PluginAuthenticationEvent;
 
 sealed class const PluginAuthenticationPastedCodeEvent() implements PluginAuthenticationEvent;
+
+sealed class const PluginAuthenticationLinkEvent() implements PluginAuthenticationEvent;
 
 final class const PluginAuthenticationDeviceCodeChallenge({
   required final Uri verificationUri,
@@ -160,6 +173,14 @@ final class const PluginAuthenticationPastedCodeChallenge({required final Uri au
     extends PluginAuthenticationEvent
     implements PluginAuthenticationPastedCodeEvent;
 
+/// [authorizationUri] is an absolute HTTPS sign-in page on one of the provider's
+/// own hosts. [matchingCode] is a code the page should show too, for the user to
+/// compare; null when the harness prints none.
+final class const PluginAuthenticationLinkChallenge({
+  required final Uri authorizationUri,
+  required final String? matchingCode,
+}) extends PluginAuthenticationEvent implements PluginAuthenticationLinkEvent;
+
 /// The login finished. [suggestedLabel] is a name for a new account the
 /// plugin read from the login, such as its email, or null.
 final class const PluginAuthenticationCompleted({required final String? suggestedLabel})
@@ -167,7 +188,8 @@ final class const PluginAuthenticationCompleted({required final String? suggeste
     implements
         PluginAuthenticationDeviceCodeEvent,
         PluginAuthenticationBrowserEvent,
-        PluginAuthenticationPastedCodeEvent;
+        PluginAuthenticationPastedCodeEvent,
+        PluginAuthenticationLinkEvent;
 
 /// An added account's sign-in worked, but the harness on this computer is set
 /// up with another credential (an API key, gateway or cloud provider) that
@@ -184,4 +206,5 @@ final class const PluginAuthenticationFailed({required final String message})
     implements
         PluginAuthenticationDeviceCodeEvent,
         PluginAuthenticationBrowserEvent,
-        PluginAuthenticationPastedCodeEvent;
+        PluginAuthenticationPastedCodeEvent,
+        PluginAuthenticationLinkEvent;
