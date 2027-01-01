@@ -19,5 +19,24 @@ jobs:
         with:
           distribution: temurin
           java-version: '25'
+      - name: Make a throwaway signing key, good for this run only
+        run: |
+          keytool -genkeypair -keystore "$RUNNER_TEMP/throwaway.jks" -storepass throwaway -keypass throwaway \
+            -alias throwaway -keyalg RSA -keysize 2048 -validity 1 -dname "CN=throwaway"
+          printf 'storeFile=%s\nstorePassword=throwaway\nkeyAlias=throwaway\nkeyPassword=throwaway\n' \
+            "$RUNNER_TEMP/throwaway.jks" > client/app/android/release.properties
       - working-directory: client/app
         run: flutter build apk --release --target-platform android-arm64
+      - name: Look at the merged manifest and what shrinking left
+        working-directory: client/app
+        run: |
+          apk=build/app/outputs/flutter-apk/app-release.apk
+          ls -l "$apk"
+          analyzer="$ANDROID_HOME/cmdline-tools/latest/bin/apkanalyzer"
+          "$analyzer" manifest print "$apk" > "$RUNNER_TEMP/manifest.xml"
+          grep -n "minSdkVersion\|uses-permission\|<provider\|<service\|<receiver" -A2 "$RUNNER_TEMP/manifest.xml" | grep "android:name\|minSdk"
+          "$analyzer" dex packages "$apk" > "$RUNNER_TEMP/dex.txt"
+          grep -P "^P d .*\tcom\.google\.(mlkit(\.genai\.(common|speechrecognition))?|android\.gms\.internal\.mlkit_\w+)$" "$RUNNER_TEMP/dex.txt" || true
+          grep -P "^C d .*com\.sesori\.app\.AdvancedSpeechModel" "$RUNNER_TEMP/dex.txt" | head -3 || true
+          ls build/app/outputs/mapping/release/
+          if grep -q MlKitInitProvider "$RUNNER_TEMP/manifest.xml"; then echo "ML Kit still starts with the app"; exit 1; fi
