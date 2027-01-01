@@ -2868,6 +2868,8 @@ void main() {
       expect(events.whereType<BridgeSseSessionIdle>(), isEmpty);
       expect(events.whereType<BridgeSseProjectUpdated>(), isNotEmpty);
       expect(harness.plugin.getActiveSessionsSummary(), isEmpty);
+      // A restart right after doesn't name it as one it stopped.
+      expect(await _backgroundCommandsStopped(harness.plugin), isEmpty);
       await subscription.cancel();
     });
 
