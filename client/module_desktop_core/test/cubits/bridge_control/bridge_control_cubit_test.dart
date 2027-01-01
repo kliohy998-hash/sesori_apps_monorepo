@@ -1627,10 +1627,10 @@ class _FakeRestartImpactService() implements DesktopRestartImpactService {
   }
 
   @override
-  void restartWhenIdle() => throw UnimplementedError();
+  bool restartWhenIdle() => throw UnimplementedError();
 
   @override
-  void cancelScheduledRestart() => throw UnimplementedError();
+  bool cancelScheduledRestart() => throw UnimplementedError();
 
   @override
   void handleAnswer({required String id, required RestartImpact? impact}) => throw UnimplementedError();
