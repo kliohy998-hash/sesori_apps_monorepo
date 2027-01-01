@@ -1538,7 +1538,7 @@ class Orchestrator({
       secretRuns: secretRunService,
       dutyScripts: dutyScriptService,
     );
-    _desktopUpdateRestartService?.provideRestartImpact(impact: restartImpactService.impact);
+    _desktopUpdateRestartService?.provideRestartHold(hold: restartImpactService.hold);
     final scheduledTaskTimer = ScheduledTaskTimerListener(
       service: scheduledTaskRunService,
       duties: dutyService,
@@ -3892,14 +3892,14 @@ class OrchestratorSession._({
 
   /// Feeds an outgoing event to the in-process observers: question and permission pushes,
   /// the first-session milestone and, for a projects summary, the desktop
-  /// status notifier.
+  /// status notifier and a restart that waits.
   void _feedLocalObservers(SesoriSseEvent event) {
     _interactionPushListener.handleSseEvent(event: event);
     _firstSessionTurnListener.handleSseEvent(event: event);
     _scheduledTaskActivity.recordEvent(event: event);
     if (event is SesoriProjectsSummary) {
       _statusNotifier?.handleProjectsSummary(summary: event);
-      _desktopUpdateRestartService?.handleProjectsSummary(summary: event);
+      _desktopUpdateRestartService?.handleActivityChanged();
     }
   }
 

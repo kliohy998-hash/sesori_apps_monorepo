@@ -11,6 +11,11 @@ import "duty_script_service.dart";
 import "secret_run_service.dart";
 import "secret_service.dart";
 
+/// What a restart waits for when it must lose nothing. [sessionCount] are the
+/// running sessions nobody goes on with afterwards; [silentPluginIds] the
+/// harnesses that can't tell about their commands, at work or not.
+typedef RestartHold = ({RestartImpact impact, int sessionCount, List<String> silentPluginIds});
+
 /// Works out what a restart of the bridge would stop right now.
 class RestartImpactService({
   required final SessionRepository _sessions,
@@ -28,7 +33,9 @@ class RestartImpactService({
   /// The most names of one kind the user reads.
   static const int _maxNames = 2;
 
-  Future<RestartImpact> impact() async {
+  Future<RestartImpact> impact() async => (await hold()).impact;
+
+  Future<RestartHold> hold() async {
     final memberSessionIds = {for (final member in await _agents.activeMembers()) member.sessionId};
     // The bridge's own approvals are kept in memory, whatever the harness does.
     final commands = <String?>[..._secretRuns.runningCommands];
@@ -36,6 +43,8 @@ class RestartImpactService({
     var subAgentsResumable = true;
     var requestCount = _agentApprovals.pendingCount;
     final unseenPluginIds = <String>[];
+    final silentPluginIds = <String>[];
+    var sessionCount = 0;
     var agentTurnRunning = false;
     for (final work in await _sessions.restartImpacts()) {
       final running = work.sessions.where((session) => _runningCalculator.isRunning(session: session));
@@ -50,7 +59,9 @@ class RestartImpactService({
           if (work.sessions.any((session) => _runningCalculator.hasWork(session: session))) {
             unseenPluginIds.add(work.pluginId);
           }
+          silentPluginIds.add(work.pluginId);
       }
+      sessionCount += running.where((session) => !memberSessionIds.contains(session.id)).length;
       if (running.any((session) => memberSessionIds.contains(session.id))) agentTurnRunning = true;
       for (final session in work.sessions) {
         subAgentCount += session.childSessionIds.length;
@@ -59,7 +70,7 @@ class RestartImpactService({
       }
     }
     final jobs = _dutyScripts.runningNames;
-    return RestartImpact(
+    final impact = RestartImpact(
       commandCount: commands.length,
       commandNames: [
         for (final command in commands)
@@ -74,6 +85,7 @@ class RestartImpactService({
       unseenPluginIds: unseenPluginIds,
       agentTurnRunning: agentTurnRunning,
     );
+    return (impact: impact, sessionCount: sessionCount, silentPluginIds: silentPluginIds);
   }
 
   /// A session that waits for the user has at least one request, also when the
