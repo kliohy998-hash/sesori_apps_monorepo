@@ -1037,6 +1037,7 @@ void main() {
 
           await cubit.restartToUpdate();
           expect(relaunchApi.relaunches, 1);
+          expect(cubit.state.stoppingCommandCount, impact?.commandCount ?? 0);
         });
       }
 

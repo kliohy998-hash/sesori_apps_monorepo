@@ -40,6 +40,10 @@ class const BridgeControlState({
   required final bool launchAtLoginEnabled,
   required final BridgeControlStatus controlStatus,
   required final DesktopUpdateState updateState,
+
+  /// The background commands a restart into the update stops, as last asked.
+  /// 0 when nobody asked or the bridge couldn't say.
+  required final int stoppingCommandCount,
 }) {
   /// Whether an explicit user action can reclaim local or relay ownership.
   bool get canTakeOver =>

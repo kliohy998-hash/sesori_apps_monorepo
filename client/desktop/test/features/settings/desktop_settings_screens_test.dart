@@ -145,6 +145,7 @@ const PluginManagementResponse _pluginResponse = PluginManagementResponse(
   plugins: [_plugin],
 );
 const _bridgeState = BridgeControlState(
+  stoppingCommandCount: 0,
   trayAvailability: SystemTrayAvailability.available,
   activity: BridgeControlActivity.idle,
   statusLabel: "Off",
@@ -560,6 +561,7 @@ void main() {
       bridgeControl,
       const Stream<BridgeControlState>.empty(),
       initialState: const BridgeControlState(
+        stoppingCommandCount: 0,
         trayAvailability: SystemTrayAvailability.available,
         activity: BridgeControlActivity.toggling,
         statusLabel: "Off",
@@ -592,6 +594,7 @@ void main() {
       bridgeControl,
       const Stream<BridgeControlState>.empty(),
       initialState: BridgeControlState(
+        stoppingCommandCount: 0,
         trayAvailability: SystemTrayAvailability.available,
         activity: BridgeControlActivity.idle,
         statusLabel: "Connected",
@@ -617,53 +620,63 @@ void main() {
     verify(bridgeControl.askToRestartToUpdate).called(1);
   });
 
-  for (final (agents, title, subtitle) in [
-    (2, "Stopping 2 agents…", "Sesori's agents go on after the restart. Then Sesori installs 2.0.1 and reopens."),
-    (1, "Stopping 1 agent…", "Sesori's agents go on after the restart. Then Sesori installs 2.0.1 and reopens."),
-    (0, "Restarting…", "Sesori closes and reopens with version 2.0.1."),
+  for (final (agents, commands, title, subtitle) in [
+    (2, 0, "Stopping 2 agents…", "Sesori's agents go on after the restart. Then Sesori installs 2.0.1 and reopens."),
+    (
+      2,
+      2,
+      "Stopping 2 agents and 2 commands…",
+      "Sesori's agents go on after the restart. Then Sesori installs 2.0.1 and reopens.",
+    ),
+    (1, 0, "Stopping 1 agent…", "Sesori's agents go on after the restart. Then Sesori installs 2.0.1 and reopens."),
+    (0, 0, "Restarting…", "Sesori closes and reopens with version 2.0.1."),
   ]) {
-    testWidgets("after the click with $agents agents the row reads $title; another click says why", (
-      tester,
-    ) async {
-      updateStates.add(const DesktopUpdateReady(version: "2.0.1", internalBuildNumber: null));
-      whenListen(
-        bridgeControl,
-        const Stream<BridgeControlState>.empty(),
-        initialState: BridgeControlState(
-          trayAvailability: SystemTrayAvailability.available,
-          activity: BridgeControlActivity.restartingToUpdate,
-          statusLabel: "Running",
-          statusDetail: null,
-          processState: const BridgeProcessRunning(pid: 42),
-          desiredState: BridgeProcessDesiredState.on,
-          toggleTarget: BridgeProcessDesiredState.off,
-          launchAtLoginEnabled: false,
-          controlStatus: BridgeControlStatus(
-            startup: ControlStartupState.ready,
-            helperOnline: true,
-            bridgeId: null,
-            relay: ControlRelayConnectionState.connected,
-            unhealthyPlugins: const [],
-            activeSessionCount: agents,
-            updateOffer: const DesktopUpdateOffer.none(),
+    testWidgets(
+      "after the click with $agents agents and $commands commands the row reads $title; another click says why",
+      (
+        tester,
+      ) async {
+        updateStates.add(const DesktopUpdateReady(version: "2.0.1", internalBuildNumber: null));
+        whenListen(
+          bridgeControl,
+          const Stream<BridgeControlState>.empty(),
+          initialState: BridgeControlState(
+            stoppingCommandCount: commands,
+            trayAvailability: SystemTrayAvailability.available,
+            activity: BridgeControlActivity.restartingToUpdate,
+            statusLabel: "Running",
+            statusDetail: null,
+            processState: const BridgeProcessRunning(pid: 42),
+            desiredState: BridgeProcessDesiredState.on,
+            toggleTarget: BridgeProcessDesiredState.off,
+            launchAtLoginEnabled: false,
+            controlStatus: BridgeControlStatus(
+              startup: ControlStartupState.ready,
+              helperOnline: true,
+              bridgeId: null,
+              relay: ControlRelayConnectionState.connected,
+              unhealthyPlugins: const [],
+              activeSessionCount: agents,
+              updateOffer: const DesktopUpdateOffer.none(),
+            ),
+            updateState: const DesktopUpdateReady(version: "2.0.1", internalBuildNumber: null),
           ),
-          updateState: const DesktopUpdateReady(version: "2.0.1", internalBuildNumber: null),
-        ),
-      );
-      await tester.pumpWidget(updateSection());
-      await tester.pump();
-      await tester.pump(const Duration(milliseconds: 300));
+        );
+        await tester.pumpWidget(updateSection());
+        await tester.pump();
+        await tester.pump(const Duration(milliseconds: 300));
 
-      expect(find.text(title), findsOneWidget);
-      expect(find.text(subtitle), findsOneWidget);
-      expect(find.text("Restart to update"), findsNothing);
+        expect(find.text(title), findsOneWidget);
+        expect(find.text(subtitle), findsOneWidget);
+        expect(find.text("Restart to update"), findsNothing);
 
-      await tester.tap(find.text(title));
-      await tester.pump(const Duration(milliseconds: 300));
-      expect(find.text("Already restarting. Sesori reopens on its own."), findsOneWidget);
-      verifyNever(bridgeControl.askToRestartToUpdate);
-      await tester.pumpAndSettle(const Duration(seconds: 2));
-    });
+        await tester.tap(find.text(title));
+        await tester.pump(const Duration(milliseconds: 300));
+        expect(find.text("Already restarting. Sesori reopens on its own."), findsOneWidget);
+        verifyNever(bridgeControl.askToRestartToUpdate);
+        await tester.pumpAndSettle(const Duration(seconds: 2));
+      },
+    );
   }
 
   testWidgets("Check for updates shows progress, then up to date for a few seconds", (tester) async {
@@ -1398,6 +1411,7 @@ void main() {
       bridgeControl,
       bridgeStates.stream,
       initialState: const BridgeControlState(
+        stoppingCommandCount: 0,
         trayAvailability: SystemTrayAvailability.available,
         activity: BridgeControlActivity.idle,
         statusLabel: "Running",

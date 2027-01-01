@@ -315,7 +315,7 @@ void main() {
     const stopping = DesktopRestartOfferState.restarting(
       slow: false,
       update: _update,
-      stage: DesktopRestartStage.stopping(runningSessionCount: 0),
+      stage: DesktopRestartStage.stopping(runningSessionCount: 0, commandCount: 0),
     );
     const installing = DesktopRestartOfferState.restarting(
       slow: false,
@@ -528,6 +528,22 @@ void main() {
       final cubit = create();
       await pumpEventQueue();
 
+      when(() => impacts.read(computer: any(named: "computer"))).thenAnswer(
+        (_) async => const RestartImpact(
+          commandCount: 3,
+          commandNames: [],
+          subAgentCount: 0,
+          subAgentsResumable: true,
+          requestCount: 0,
+          secretCount: 0,
+          scheduledJobCount: 0,
+          scheduledJobNames: [],
+          unseenPluginIds: [],
+          agentTurnRunning: true,
+        ),
+      );
+      await cubit.restartImpact(computer: cubit.computer);
+
       await cubit.restart(
         timing: DesktopRestartTiming.now,
         computer: const OnlyComputer(bridgeId: "bridge"),
@@ -537,7 +553,7 @@ void main() {
         const DesktopRestartOfferState.restarting(
           slow: false,
           update: _update,
-          stage: DesktopRestartStage.stopping(runningSessionCount: 2),
+          stage: DesktopRestartStage.stopping(runningSessionCount: 2, commandCount: 3),
         ),
       );
 
@@ -550,7 +566,7 @@ void main() {
         const DesktopRestartOfferState.restarting(
           slow: false,
           update: _update,
-          stage: DesktopRestartStage.stopping(runningSessionCount: 1),
+          stage: DesktopRestartStage.stopping(runningSessionCount: 1, commandCount: 3),
         ),
       );
     });
