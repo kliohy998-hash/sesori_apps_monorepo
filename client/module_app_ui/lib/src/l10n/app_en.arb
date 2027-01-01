@@ -1,7 +1,7 @@
 {
   "@@locale": "en",
   "sessionDetailHarnessLegacyWarning": "Update your bridge to check harness availability.",
-  "appTitle": "Sesori Mobile",
+  "appTitle": "Nexora Mobile",
   "connectErrorUnexpectedFormat": "Unexpected response format",
   "connectErrorUnknown": "An unknown error occurred",
   "apiErrorNotAuthenticated": "Not authenticated — check your connection",
@@ -18,9 +18,9 @@
   "desktopFileAccessGranted": "Protected files are accessible",
   "desktopFileAccessDenied": "Not granted — folder prompts may pause agents",
   "desktopFileAccessUnknown": "Access could not be confirmed",
-  "desktopFileAccessStepsTurnOnInList": "Turn on Sesori in the list. Not there? Press + and choose it.",
+  "desktopFileAccessStepsTurnOnInList": "Turn on Nexora in the list. Not there? Press + and choose it.",
   "@desktopFileAccessStepsTurnOnInList": {"description": "Before macOS 27.3: how to turn on Full Disk Access, in one line on the docked home card and the Settings row."},
-  "desktopFileAccessStepsAddByHand": "Choose Full Disk Access, press + under the list and choose Sesori, then “Bypass System Protections”. The red warning is macOS's normal one.",
+  "desktopFileAccessStepsAddByHand": "Choose Full Disk Access, press + under the list and choose Nexora, then “Bypass System Protections”. The red warning is macOS's normal one.",
   "@desktopFileAccessStepsAddByHand": {"description": "macOS 27.3 and later: how to turn on Full Disk Access, in one line on the docked home card and the Settings row. The quoted button is macOS's own."},
   "desktopFileAccessSetupTitle": "Keep agents going while you're away",
   "@desktopFileAccessSetupTitle": {"description": "Title of the macOS desktop first run's Full Disk Access screen, shown before the AI picker while access is denied."},
@@ -28,17 +28,17 @@
   "@desktopFileAccessSetupBody": {"description": "Why the first run asks for Full Disk Access: agents, not Sesori finding projects, and the phone can't answer macOS prompts."},
   "desktopFileAccessSetupStepOpen": "Open System Settings › Privacy & Security › Full Disk Access.",
   "@desktopFileAccessSetupStepOpen": {"description": "First of the Full Disk Access screen's steps. Names the macOS System Settings path as macOS shows it."},
-  "desktopFileAccessSetupStepTurnOn": "Turn on Sesori. Not in the list? Press + and choose it. macOS may ask for your password.",
+  "desktopFileAccessSetupStepTurnOn": "Turn on Nexora. Not in the list? Press + and choose it. macOS may ask for your password.",
   "@desktopFileAccessSetupStepTurnOn": {"description": "Second of the Full Disk Access screen's three steps before macOS 27.3."},
-  "desktopFileAccessSetupStepReturn": "Come back here. Sesori notices on its own.",
+  "desktopFileAccessSetupStepReturn": "Come back here. Nexora notices on its own.",
   "@desktopFileAccessSetupStepReturn": {"description": "Third of the Full Disk Access screen's three steps before macOS 27.3: the app re-checks when its window is focused again."},
-  "desktopFileAccessSetupStepAdd": "Press + under the list and choose Sesori in Applications.",
+  "desktopFileAccessSetupStepAdd": "Press + under the list and choose Nexora in Applications.",
   "@desktopFileAccessSetupStepAdd": {"description": "Second of the Full Disk Access screen's four steps on macOS 27.3 and later."},
   "desktopFileAccessSetupStepBypass": "Choose “Bypass System Protections”, confirm each item, then turn on Full Disk Access. The red warning is macOS's normal one for full access.",
   "@desktopFileAccessSetupStepBypass": {"description": "Third of the Full Disk Access screen's four steps on macOS 27.3 and later. The quoted button is macOS's own."},
-  "desktopFileAccessSetupStepPasswordReturn": "Enter your password and come back here. Sesori notices on its own.",
+  "desktopFileAccessSetupStepPasswordReturn": "Enter your password and come back here. Nexora notices on its own.",
   "@desktopFileAccessSetupStepPasswordReturn": {"description": "Last of the Full Disk Access screen's four steps on macOS 27.3 and later."},
-  "desktopFileAccessSetupWaiting": "Waiting for Full Disk Access. Sesori continues by itself once it's on.",
+  "desktopFileAccessSetupWaiting": "Waiting for Full Disk Access. Nexora continues by itself once it's on.",
   "@desktopFileAccessSetupWaiting": {"description": "Beside a small spinner under Open System Settings on the Full Disk Access screen, once that button was pressed."},
   "desktopFileAccessSetupLater": "You can turn it on later in Settings › Bridge.",
   "@desktopFileAccessSetupLater": {"description": "Quiet note under Not now on the Full Disk Access screen; the status row lives in the desktop Settings' Bridge page."},
@@ -78,7 +78,7 @@
   "@desktopBridgeTakenOver": {"description": "Recovery card notice when another copy of this computer's own bridge (a second bridge process here, or a machine cloned from this one sharing its bridge id) holds its connection and can be taken over. Other computers never cause it."},
   "desktopBridgeTakeOver": "Take over",
   "@desktopBridgeTakeOver": {"description": "Action to reclaim local or relay bridge ownership."},
-  "desktopBridgeLoginRequired": "Your Sesori account is required before the local bridge can start.",
+  "desktopBridgeLoginRequired": "Your Nexora account is required before the local bridge can start.",
   "@desktopBridgeLoginRequired": {"description": "Recovery card notice for supervised bridge authentication recovery."},
   "desktopBridgeOffMessageWaits": "This computer's bridge is off, so your message is waiting.",
   "@desktopBridgeOffMessageWaits": {"description": "Card under a chat whose sent message can't go out because the user turned this computer's bridge off; its button is Start bridge."},
@@ -102,9 +102,9 @@
   "@desktopSettingsGeneral": {"description": "Desktop settings tab for app-wide preferences."},
   "desktopSettingsStartup": "Startup",
   "@desktopSettingsStartup": {"description": "Heading over the launch-at-login row in desktop General settings."},
-  "desktopSettingsLaunchAtLogin": "Launch Sesori at login",
+  "desktopSettingsLaunchAtLogin": "Launch Nexora at login",
   "@desktopSettingsLaunchAtLogin": {"description": "Native login-item switch in desktop General settings."},
-  "desktopSettingsLaunchAtLoginDescription": "Start Sesori in the background when you sign in to this computer.",
+  "desktopSettingsLaunchAtLoginDescription": "Start Nexora in the background when you sign in to this computer.",
   "@desktopSettingsLaunchAtLoginDescription": {"description": "Explains native app startup, not a connected bridge's configuration."},
   "desktopUpdatesTitle": "Desktop updates",
   "@desktopUpdatesTitle": {"description": "Section title for the desktop app's own updates."},
@@ -126,11 +126,11 @@
   "@desktopUpdatesCheckFailed": {"description": "Shown for a few seconds after a check fails, for example offline."},
   "desktopUpdatesInternalBuildVersion": "{version} (build {build})",
   "@desktopUpdatesInternalBuildVersion": {"description": "An internal build's version; internal builds share the product version, so the build number tells them apart.", "placeholders": {"version": {"type": "String"}, "build": {"type": "int"}}},
-  "desktopUpdatesCheckPackageDescription": "Your system's software updater installs new versions from Sesori's signed repository.",
+  "desktopUpdatesCheckPackageDescription": "Your system's software updater installs new versions from Nexora's signed repository.",
   "@desktopUpdatesCheckPackageDescription": {"description": "Linux package installs receive updates from the system package manager."},
   "desktopUpdatesRestart": "Restart to update",
   "@desktopUpdatesRestart": {"description": "Restarts the desktop app into an installed update."},
-  "desktopUpdatesRestartDescription": "Version {version} is ready. Restart Sesori to start using it.",
+  "desktopUpdatesRestartDescription": "Version {version} is ready. Restart Nexora to start using it.",
   "@desktopUpdatesRestartDescription": {"description": "Shown when a newer installed or downloaded version waits for a restart.", "placeholders": {"version": {"type": "String"}}},
   "desktopUpdatesRestartLockedToggling": "Wait for the bridge to finish turning on or off, then restart.",
   "@desktopUpdatesRestartLockedToggling": {"description": "Why Restart to update can't run yet: the bridge is starting or stopping."},
@@ -138,16 +138,16 @@
   "@desktopUpdatesRestartLockedSigningOut": {"description": "Why Restart to update can't run yet: a sign-out is in progress."},
   "desktopUpdatesRestartLockedLaunchAtLogin": "Wait for the launch at login change to finish, then restart.",
   "@desktopUpdatesRestartLockedLaunchAtLogin": {"description": "Why Restart to update can't run yet: the launch-at-login setting is being changed."},
-  "desktopUpdatesRestartLockedQuitting": "Sesori is already quitting.",
-  "desktopUpdatesRestartLockedRestarting": "Already restarting. Sesori reopens on its own.",
+  "desktopUpdatesRestartLockedQuitting": "Nexora is already quitting.",
+  "desktopUpdatesRestartLockedRestarting": "Already restarting. Nexora reopens on its own.",
   "@desktopUpdatesRestartLockedRestarting": {"description": "Answers another click on Restart to update while the app already restarts into the update."},
   "desktopUpdatesRestartStopping": "{count, plural, =0{Restarting…} =1{Stopping 1 agent…} other{Stopping {count} agents…}}",
   "@desktopUpdatesRestartStopping": {"description": "Restart to update's label after the click, while Sesori stops this computer's running agents before it quits.", "placeholders": {"count": {"type": "int"}}},
-  "desktopUpdatesRestartStoppingDescription": "{count, plural, =0{Sesori closes and reopens with version {version}.} =1{It continues after the restart. Then Sesori installs {version} and reopens.} other{They continue after the restart. Then Sesori installs {version} and reopens.}}",
+  "desktopUpdatesRestartStoppingDescription": "{count, plural, =0{Nexora closes and reopens with version {version}.} =1{It continues after the restart. Then Nexora installs {version} and reopens.} other{They continue after the restart. Then Nexora installs {version} and reopens.}}",
   "@desktopUpdatesRestartStoppingDescription": {"description": "Under the Settings row's stopping label after Restart to update was clicked.", "placeholders": {"count": {"type": "int"}, "version": {"type": "String"}}},
-  "desktopUpdatedStartingBridge": "Updated to Sesori {version} · Starting the bridge…",
+  "desktopUpdatedStartingBridge": "Updated to Nexora {version} · Starting the bridge…",
   "@desktopUpdatedStartingBridge": {"description": "Shown after Sesori relaunched into an update, until this computer's bridge connects.", "placeholders": {"version": {"type": "String"}}},
-  "desktopUpdated": "Updated to Sesori {version}",
+  "desktopUpdated": "Updated to Nexora {version}",
   "@desktopUpdated": {"description": "Shown for a moment after Sesori relaunched into an update and the bridge connected.", "placeholders": {"version": {"type": "String"}}},
   "@desktopUpdatesRestartLockedQuitting": {"description": "Why Restart to update can't run: the app is already quitting."},
   "desktopSettingsConnectedBridge": "Connected bridge",
@@ -185,11 +185,11 @@
   },
   "projectsOnboardingNeedHelpDiscord": "Discord",
   "@projectsOnboardingNeedHelpDiscord": {
-    "description": "Need-help menu item that opens the Sesori Discord. 'Discord' is a brand name; do not translate."
+    "description": "Need-help menu item that opens the Nexora Discord. 'Discord' is a brand name; do not translate."
   },
   "projectsOnboardingNeedHelpX": "DM on X",
   "@projectsOnboardingNeedHelpX": {
-    "description": "Need-help menu item that opens the Sesori profile on X (formerly Twitter), where users can send a direct message. 'X' is a brand name; do not translate."
+    "description": "Need-help menu item that opens the Nexora profile on X (formerly Twitter), where users can send a direct message. 'X' is a brand name; do not translate."
   },
   "projectsOnboardingInstallUnixLabel": "macOS, Linux, WSL",
   "@projectsOnboardingInstallUnixLabel": {
@@ -225,7 +225,7 @@
   "@projectsOnboardingConnectLabel": {
     "description": "Small label above the headline of the connect-your-computer screen, shown before any computer was paired. Displayed in capitals."
   },
-  "projectsOnboardingConnectHeadline": "Open Sesori",
+  "projectsOnboardingConnectHeadline": "Open Nexora",
   "@projectsOnboardingConnectHeadline": {
     "description": "First, stronger half of the connect-your-computer headline; projectsOnboardingConnectHeadlineRest follows it in a softer tone."
   },
@@ -233,7 +233,7 @@
   "@projectsOnboardingConnectHeadlineRest": {
     "description": "Second, softer half of the connect-your-computer headline, after projectsOnboardingConnectHeadline."
   },
-  "projectsOnboardingConnectBody": "Get Sesori Desktop for macOS or Linux and sign in there with this same account. This phone finds it on its own, with no codes.",
+  "projectsOnboardingConnectBody": "Get Nexora Desktop for macOS or Linux and sign in there with this same account. This phone finds it on its own, with no codes.",
   "@projectsOnboardingConnectBody": {
     "description": "Body under the connect-your-computer headline: install the desktop app, sign in with the same account, and the phone connects by itself."
   },
@@ -257,7 +257,7 @@
   },
   "projectsOnboardingWindowsLine": "On Windows? Use the terminal command below.",
   "@projectsOnboardingWindowsLine": {
-    "description": "One line under the desktop link buttons: Sesori Desktop has no Windows build, so Windows users use the terminal command in the 'Prefer the terminal?' section."
+    "description": "One line under the desktop link buttons: Nexora Desktop has no Windows build, so Windows users use the terminal command in the 'Prefer the terminal?' section."
   },
   "projectsOnboardingConnectedLabel": "Connected",
   "@projectsOnboardingConnectedLabel": {
@@ -275,9 +275,9 @@
   "@projectsOnboardingStillWaitingTitle": {
     "description": "Title of the quiet checklist that appears on the connect-your-computer screen after about two minutes without a computer connecting."
   },
-  "projectsOnboardingStillWaitingOpen": "Sesori Desktop is open on your computer, or the terminal command is running.",
+  "projectsOnboardingStillWaitingOpen": "Nexora Desktop is open on your computer, or the terminal command is running.",
   "@projectsOnboardingStillWaitingOpen": {
-    "description": "Still waiting checklist item: Sesori must be running on the computer."
+    "description": "Still waiting checklist item: Nexora must be running on the computer."
   },
   "projectsOnboardingStillWaitingAccount": "You signed in there with {provider}, the account you use here.",
   "@projectsOnboardingStillWaitingAccount": {
@@ -297,29 +297,29 @@
   "@projectsOnboardingStillWaitingRefresh": {
     "description": "Still waiting checklist item: pulling down on the connect screen retries the connection."
   },
-  "projectsOnboardingDesktopTitle": "Get Sesori Desktop",
+  "projectsOnboardingDesktopTitle": "Get Nexora Desktop",
   "@projectsOnboardingDesktopTitle": {
-    "description": "Title of the card that leads the connect-your-computer onboarding, recommending the Sesori Desktop app."
+    "description": "Title of the card that leads the connect-your-computer onboarding, recommending the Nexora Desktop app."
   },
   "projectsOnboardingDesktopBody": "It runs on macOS and Linux: sign in there and this phone connects. On Windows, use the terminal bridge below.",
   "@projectsOnboardingDesktopBody": {
-    "description": "One-line explanation under the Get Sesori Desktop title: which systems it supports, and that signing in to the desktop app connects the phone."
+    "description": "One-line explanation under the Get Nexora Desktop title: which systems it supports, and that signing in to the desktop app connects the phone."
   },
   "projectsOnboardingDesktopSendLink": "Send link to my computer",
   "@projectsOnboardingDesktopSendLink": {
-    "description": "Primary button on the Get Sesori Desktop card; opens the native share sheet (e.g. AirDrop) with the Sesori Desktop download link."
+    "description": "Primary button on the Get Nexora Desktop card; opens the native share sheet (e.g. AirDrop) with the Nexora Desktop download link."
   },
   "projectsOnboardingDesktopCopyLink": "Copy link",
   "@projectsOnboardingDesktopCopyLink": {
-    "description": "Secondary button on the Get Sesori Desktop card; copies the Sesori Desktop download link to the clipboard."
+    "description": "Secondary button on the Get Nexora Desktop card; copies the Nexora Desktop download link to the clipboard."
   },
   "projectsOnboardingDesktopLinkCopied": "Link copied to clipboard",
   "@projectsOnboardingDesktopLinkCopied": {
-    "description": "Popup confirmation after copying the Sesori Desktop download link."
+    "description": "Popup confirmation after copying the Nexora Desktop download link."
   },
   "projectsOnboardingEmailLink": "Email me the link",
   "@projectsOnboardingEmailLink": {
-    "description": "Secondary button on the connect-your-computer screen, under 'Copy link'. Asks the server to email the Sesori Desktop link and the terminal commands to the signed-in account's own address."
+    "description": "Secondary button on the connect-your-computer screen, under 'Copy link'. Asks the server to email the Nexora Desktop link and the terminal commands to the signed-in account's own address."
   },
   "projectsOnboardingEmailLinkSentTitle": "Email sent",
   "@projectsOnboardingEmailLinkSentTitle": {
@@ -361,7 +361,7 @@
   },
   "projectsOnboardingPreferTerminal": "Prefer the terminal?",
   "@projectsOnboardingPreferTerminal": {
-    "description": "Disclosure button on the connect-your-computer onboarding that reveals the terminal install and start commands for the bridge, an alternative to Sesori Desktop."
+    "description": "Disclosure button on the connect-your-computer onboarding that reveals the terminal install and start commands for the bridge, an alternative to Nexora Desktop."
   },
   "projectsOnboardingRunOnComputer": "Run these in a terminal on your computer:",
   "@projectsOnboardingRunOnComputer": {
@@ -371,7 +371,7 @@
   "@projectsOnboardingInstallStepTitle": {
     "description": "Title of the first numbered onboarding step, rendered as '1. Install the bridge' above the install-command box."
   },
-  "projectsOnboardingInstallStepInfo": "This adds the Sesori bridge command to your machine.",
+  "projectsOnboardingInstallStepInfo": "This adds the Nexora bridge command to your machine.",
   "@projectsOnboardingInstallStepInfo": {
     "description": "Popover text explaining what the 'Install the bridge' step does, opened from the info icon next to that step."
   },
@@ -383,7 +383,7 @@
   "@projectsOnboardingStartStepNewWindow": {
     "description": "Line above the command that starts the bridge: the window the installer ran in does not know the new command yet."
   },
-  "projectsOnboardingStartStepInfo": "Leave it running while you use Sesori from your phone.",
+  "projectsOnboardingStartStepInfo": "Leave it running while you use Nexora from your phone.",
   "@projectsOnboardingStartStepInfo": {
     "description": "Popover text explaining the 'Start the bridge' step, opened from the info icon next to that step."
   },
@@ -607,7 +607,7 @@
   "@computersRemove": {
     "description": "Item of a computer's '⋯' menu on the Computers page. For an offline computer it asks to confirm removing it from the account; on desktop, for the computer in use, it explains why that one cannot be removed."
   },
-  "computersRemoveOnlineHint": "Quit Sesori on {name} to remove it",
+  "computersRemoveOnlineHint": "Quit Nexora on {name} to remove it",
   "@computersRemoveOnlineHint": {
     "description": "Line under the disabled 'Remove…' item of an online computer's menu on the Computers page; only offline computers can be removed. The name is the computer's name.",
     "placeholders": {
@@ -627,7 +627,7 @@
       }
     }
   },
-  "computersRemoveMessage": "It disappears from every device. Starting Sesori on it signs it back in as a new computer.",
+  "computersRemoveMessage": "It disappears from every device. Starting Nexora on it signs it back in as a new computer.",
   "@computersRemoveMessage": {
     "description": "Body of the dialog that confirms removing an offline computer from the account. There is no undo."
   },
@@ -665,19 +665,19 @@
   },
   "projectsBridgeOfflineInstallOptions": "Install options",
   "@projectsBridgeOfflineInstallOptions": {
-    "description": "Label for the disclosure on the bridge-offline Projects screen when the app does not know how the computer's bridge was installed. It expands to reveal the Sesori Desktop download card above the bridge install commands."
+    "description": "Label for the disclosure on the bridge-offline Projects screen when the app does not know how the computer's bridge was installed. It expands to reveal the Nexora Desktop download card above the bridge install commands."
   },
-  "projectsBridgeOfflineReinstallDesktop": "Reinstall Sesori Desktop",
+  "projectsBridgeOfflineReinstallDesktop": "Reinstall Nexora Desktop",
   "@projectsBridgeOfflineReinstallDesktop": {
-    "description": "Label for the disclosure on the bridge-offline Projects screen, when the offline computer runs Sesori Desktop, that expands to reveal the Sesori Desktop download card."
+    "description": "Label for the disclosure on the bridge-offline Projects screen, when the offline computer runs Nexora Desktop, that expands to reveal the Nexora Desktop download card."
   },
   "projectsBridgeOfflineStartBridge": "Make sure the Bridge is running",
   "@projectsBridgeOfflineStartBridge": {
     "description": "Label above the command box on the bridge-offline Projects screen that shows the command to start an already-installed bridge; carries a trailing info icon."
   },
-  "projectsBridgeOfflineOpenDesktop": "Open Sesori Desktop on {name}.",
+  "projectsBridgeOfflineOpenDesktop": "Open Nexora Desktop on {name}.",
   "@projectsBridgeOfflineOpenDesktop": {
-    "description": "Instruction on the bridge-offline Projects screen when the offline computer runs Sesori Desktop, whose bridge starts with the app, so no command is shown. Names the computer, e.g. 'Open Sesori Desktop on dev-laptop.'",
+    "description": "Instruction on the bridge-offline Projects screen when the offline computer runs Nexora Desktop, whose bridge starts with the app, so no command is shown. Names the computer, e.g. 'Open Nexora Desktop on dev-laptop.'",
     "placeholders": {
       "name": {
         "type": "String",
@@ -685,19 +685,19 @@
       }
     }
   },
-  "projectsBridgeOfflineDesktopOption": "Sesori Desktop: open the app.",
+  "projectsBridgeOfflineDesktopOption": "Nexora Desktop: open the app.",
   "@projectsBridgeOfflineDesktopOption": {
-    "description": "First of two labelled instructions on the bridge-offline Projects screen when the app does not know whether the offline computer runs Sesori Desktop or the command-line bridge; this one covers Sesori Desktop."
+    "description": "First of two labelled instructions on the bridge-offline Projects screen when the app does not know whether the offline computer runs Nexora Desktop or the command-line bridge; this one covers Nexora Desktop."
   },
   "projectsBridgeOfflineTerminalOption": "Terminal:",
   "@projectsBridgeOfflineTerminalOption": {
-    "description": "Label above the start-the-bridge command box on the bridge-offline Projects screen when the app does not know whether the offline computer runs Sesori Desktop or the command-line bridge; this one covers the command-line bridge."
+    "description": "Label above the start-the-bridge command box on the bridge-offline Projects screen when the app does not know whether the offline computer runs Nexora Desktop or the command-line bridge; this one covers the command-line bridge."
   },
   "projectsDesktopStartBridge": "Start the bridge",
   "@projectsDesktopStartBridge": {
     "description": "Desktop project recovery action that starts or retries the supervised local bridge."
   },
-  "projectsDesktopStartBridgeInfo": "Start the local bridge to load your projects and sessions in Sesori.",
+  "projectsDesktopStartBridgeInfo": "Start the local bridge to load your projects and sessions in Nexora.",
   "@projectsDesktopStartBridgeInfo": {
     "description": "Desktop-only explanation shown while the local supervised bridge is unavailable."
   },
@@ -705,13 +705,13 @@
   "@projectsDesktopRemoteOfflineInfo": {
     "description": "Desktop-only explanation under '<computer> is offline' when the computer being viewed is another computer, not this one, and that computer runs the command-line bridge."
   },
-  "projectsDesktopRemoteOfflineOpenDesktop": "Open Sesori Desktop on that computer to load its projects and sessions here.",
+  "projectsDesktopRemoteOfflineOpenDesktop": "Open Nexora Desktop on that computer to load its projects and sessions here.",
   "@projectsDesktopRemoteOfflineOpenDesktop": {
-    "description": "Desktop-only explanation under '<computer> is offline' when the computer being viewed is another computer that runs Sesori Desktop, whose bridge starts with the app."
+    "description": "Desktop-only explanation under '<computer> is offline' when the computer being viewed is another computer that runs Nexora Desktop, whose bridge starts with the app."
   },
-  "projectsDesktopRemoteOfflineUnknownKind": "Open Sesori Desktop or start the bridge on that computer to load its projects and sessions here.",
+  "projectsDesktopRemoteOfflineUnknownKind": "Open Nexora Desktop or start the bridge on that computer to load its projects and sessions here.",
   "@projectsDesktopRemoteOfflineUnknownKind": {
-    "description": "Desktop-only explanation under '<computer> is offline' when the computer being viewed is another computer and the app does not know whether it runs Sesori Desktop or the command-line bridge."
+    "description": "Desktop-only explanation under '<computer> is offline' when the computer being viewed is another computer and the app does not know whether it runs Nexora Desktop or the command-line bridge."
   },
   "projectsDesktopBridgeStillStarting": "Still starting this computer's bridge…",
   "@projectsDesktopBridgeStillStarting": {
@@ -732,13 +732,13 @@
   },
   "connectionLostTitle": "Connection lost",
   "connectionLostReconnect": "Reconnect",
-  "connectionRefused": "Sesori couldn't connect securely to your computer.",
+  "connectionRefused": "Nexora couldn't connect securely to your computer.",
   "@connectionRefused": {
     "description": "Shown under Connection lost when the app refuses the computer's relay handshake, unless the computer needs an update."
   },
-  "connectionRefusedNeedsUpdate": "Update Sesori on your computer, then reconnect.",
+  "connectionRefusedNeedsUpdate": "Update Nexora on your computer, then reconnect.",
   "@connectionRefusedNeedsUpdate": {
-    "description": "Shown under Connection lost when the computer runs a Sesori version too old for the app's secure connection."
+    "description": "Shown under Connection lost when the computer runs a Nexora version too old for the app's secure connection."
   },
   "connectionReconnectingTitle": "Reconnecting…",
   "bridgeDisconnectedTitle": "Bridge disconnected",
@@ -751,9 +751,9 @@
   "@connectionRestartSlowTitle": {
     "description": "Connection banner when a restart into an update has not come back within a minute."
   },
-  "connectionRestartSlowDesktop": "If Sesori Desktop doesn't come back, open it on {computerName}.",
+  "connectionRestartSlowDesktop": "If Nexora Desktop doesn't come back, open it on {computerName}.",
   "@connectionRestartSlowDesktop": {
-    "description": "Under This is taking longer than usual, for a Sesori Desktop restart.",
+    "description": "Under This is taking longer than usual, for a Nexora Desktop restart.",
     "placeholders": {"computerName": {"type": "String"}}
   },
   "connectionRestartSlowBridge": "If the bridge doesn't come back, check it on {computerName}.",
@@ -766,9 +766,9 @@
     "description": "Connection banner and waiting page when a restart into an update has not come back within five minutes.",
     "placeholders": {"computerName": {"type": "String"}}
   },
-  "connectionRestartNotBackDesktop": "The app can't see why from here. Open Sesori Desktop on {computerName} to check.",
+  "connectionRestartNotBackDesktop": "The app can't see why from here. Open Nexora Desktop on {computerName} to check.",
   "@connectionRestartNotBackDesktop": {
-    "description": "Under hasn't come back since the restart, for a Sesori Desktop restart.",
+    "description": "Under hasn't come back since the restart, for a Nexora Desktop restart.",
     "placeholders": {"computerName": {"type": "String"}}
   },
   "connectionRestartNotBackBridge": "The app can't see why from here. Check the bridge on {computerName}.",
@@ -776,9 +776,9 @@
     "description": "Under hasn't come back since the restart, for a command-line bridge restart.",
     "placeholders": {"computerName": {"type": "String"}}
   },
-  "connectionRestartNotBackDesktopShort": "{computerName} hasn't come back since the restart. Open Sesori Desktop there to check.",
+  "connectionRestartNotBackDesktopShort": "{computerName} hasn't come back since the restart. Open Nexora Desktop there to check.",
   "@connectionRestartNotBackDesktopShort": {
-    "description": "The desktop's one-line connection pill when a Sesori Desktop restart has not come back within five minutes.",
+    "description": "The desktop's one-line connection pill when a Nexora Desktop restart has not come back within five minutes.",
     "placeholders": {"computerName": {"type": "String"}}
   },
   "connectionRestartNotBackBridgeShort": "{computerName} hasn't come back since the restart. Check the bridge there.",
@@ -814,13 +814,13 @@
   },
   "settingsDesktopRestartTitle": "Restart to update",
   "@settingsDesktopRestartTitle": {
-    "description": "Bridge settings row that restarts the connected computer's Sesori Desktop into an update it has already downloaded."
+    "description": "Bridge settings row that restarts the connected computer's Nexora Desktop into an update it has already downloaded."
   },
   "settingsDesktopRestartRunningTitle": "Restarting to update",
   "@settingsDesktopRestartRunningTitle": {
     "description": "Title of the same row while the restart runs."
   },
-  "settingsDesktopRestartReady": "Sesori Desktop {version} is ready",
+  "settingsDesktopRestartReady": "Nexora Desktop {version} is ready",
   "@settingsDesktopRestartReady": {
     "description": "Subtitle of the restart-to-update row: the downloaded update's version waits for a restart.",
     "placeholders": {"version": {"type": "String"}}
@@ -829,14 +829,14 @@
   "@settingsDesktopRestartScheduled": {
     "description": "Subtitle of the restart-to-update row while a restart waits until no session has run for 15 minutes."
   },
-  "settingsDesktopRestartStopping": "{count, plural, =0{Restarting Sesori Desktop…} =1{Stopping 1 agent…} other{Stopping {count} agents…}}",
+  "settingsDesktopRestartStopping": "{count, plural, =0{Restarting Nexora Desktop…} =1{Stopping 1 agent…} other{Stopping {count} agents…}}",
   "@settingsDesktopRestartStopping": {
-    "description": "Subtitle of the restart-to-update row after the computer accepted a restart now, while Sesori Desktop stops its running agents; counts down live.",
+    "description": "Subtitle of the restart-to-update row after the computer accepted a restart now, while Nexora Desktop stops its running agents; counts down live.",
     "placeholders": {"count": {"type": "int"}}
   },
   "settingsDesktopRestartInstalling": "Installing {version} and restarting…",
   "@settingsDesktopRestartInstalling": {
-    "description": "Subtitle of the restart-to-update row while the computer's Sesori Desktop is offline, installing the update and relaunching.",
+    "description": "Subtitle of the restart-to-update row while the computer's Nexora Desktop is offline, installing the update and relaunching.",
     "placeholders": {"version": {"type": "String"}}
   },
   "settingsDesktopRestartReconnecting": "Reconnecting…",
@@ -852,16 +852,16 @@
   "@settingsDesktopRestartCancel": {
     "description": "Small button on the restart-to-update row that withdraws a restart waiting for the computer to be idle."
   },
-  "settingsDesktopRestartSheetTitle": "Restart Sesori Desktop?",
+  "settingsDesktopRestartSheetTitle": "Restart Nexora Desktop?",
   "@settingsDesktopRestartSheetTitle": {
-    "description": "Title of the sheet that confirms restarting the connected computer's Sesori Desktop into its update."
+    "description": "Title of the sheet that confirms restarting the connected computer's Nexora Desktop into its update."
   },
-  "settingsDesktopRestartSheetReady": "Sesori Desktop {version} is downloaded and ready to install.",
+  "settingsDesktopRestartSheetReady": "Nexora Desktop {version} is downloaded and ready to install.",
   "@settingsDesktopRestartSheetReady": {
     "description": "First sentence of the restart sheet.",
     "placeholders": {"version": {"type": "String"}}
   },
-  "settingsDesktopRestartSheetScheduled": "Sesori Desktop restarts into {version} once no session has run for 15 minutes.",
+  "settingsDesktopRestartSheetScheduled": "Nexora Desktop restarts into {version} once no session has run for 15 minutes.",
   "@settingsDesktopRestartSheetScheduled": {
     "description": "First sentence of the restart sheet while a restart waits for the computer to be idle.",
     "placeholders": {"version": {"type": "String"}}
@@ -877,11 +877,11 @@
   },
   "settingsDesktopRestartNow": "Restart now",
   "@settingsDesktopRestartNow": {
-    "description": "Restart sheet button that restarts the connected computer's Sesori Desktop at once."
+    "description": "Restart sheet button that restarts the connected computer's Nexora Desktop at once."
   },
   "settingsDesktopRestartWhenIdle": "Restart when idle",
   "@settingsDesktopRestartWhenIdle": {
-    "description": "Restart sheet button that restarts Sesori Desktop once no session has run for 15 minutes."
+    "description": "Restart sheet button that restarts Nexora Desktop once no session has run for 15 minutes."
   },
   "settingsDesktopRestartCancelScheduled": "Cancel scheduled restart",
   "@settingsDesktopRestartCancelScheduled": {
@@ -895,11 +895,11 @@
   "@settingsDesktopRestartSheetClose": {
     "description": "Closes the restart sheet while a restart waits, keeping it scheduled."
   },
-  "settingsDesktopRestartFailed": "Couldn't reach Sesori Desktop. Try again.",
+  "settingsDesktopRestartFailed": "Couldn't reach Nexora Desktop. Try again.",
   "@settingsDesktopRestartFailed": {
-    "description": "Error toast when a restart request didn't reach the connected computer's Sesori Desktop."
+    "description": "Error toast when a restart request didn't reach the connected computer's Nexora Desktop."
   },
-  "settingsDesktopRestartNotRestarted": "Sesori Desktop didn't restart. Try again, or restart it on {computerName}.",
+  "settingsDesktopRestartNotRestarted": "Nexora Desktop didn't restart. Try again, or restart it on {computerName}.",
   "@settingsDesktopRestartNotRestarted": {
     "description": "Restart to update row after the computer accepted a restart that never happened. Falls back to 'that computer' for the name.",
     "placeholders": {"computerName": {"type": "String"}}
@@ -916,11 +916,11 @@
   "@settingsHostUpdateChecking": {"description": "Subtitle of the updates row while the computer checks for an update and installs one it finds."},
   "settingsHostUpdateUpToDate": "Up to date",
   "@settingsHostUpdateUpToDate": {"description": "Subtitle of the updates row when the computer's last check found nothing newer."},
-  "settingsHostUpdateInstalled": "Sesori Bridge {version} installed · Restart the bridge on that computer to finish",
+  "settingsHostUpdateInstalled": "Nexora Bridge {version} installed · Restart the bridge on that computer to finish",
   "@settingsHostUpdateInstalled": {"description": "Subtitle of the updates row once a command-line bridge installed an update that applies when the bridge restarts.", "placeholders": {"version": {"type": "String"}}},
   "settingsHostUpdateSystemManaged": "Updates come through the system's software updates",
   "@settingsHostUpdateSystemManaged": {"description": "Subtitle of the updates row when the computer's Sesori Desktop is a Linux package the system updates."},
-  "settingsHostUpdateNeedsActionOnComputer": "Installing this update needs a password on that Mac. Choose Check for updates in Sesori there.",
+  "settingsHostUpdateNeedsActionOnComputer": "Installing this update needs a password on that Mac. Choose Check for updates in Nexora there.",
   "@settingsHostUpdateNeedsActionOnComputer": {"description": "Subtitle of the updates row when installing Sesori Desktop's update needs an administrator password on the Mac."},
   "settingsHostUpdateDevelopmentBuild": "This is a development build, so it doesn't update itself",
   "@settingsHostUpdateDevelopmentBuild": {"description": "Subtitle of the updates row when the computer runs a development build of Sesori."},
@@ -942,9 +942,9 @@
   "@settingsHostUpdateOffline": {"description": "Toast when the updates row is tapped while no bridge is connected."},
   "settingsHostUpdateCheckFailed": "Couldn't reach that computer. Try again.",
   "@settingsHostUpdateCheckFailed": {"description": "Toast when asking the computer to check for updates failed."},
-  "settingsHostRestartSheetTitle": "Restart Sesori Bridge",
+  "settingsHostRestartSheetTitle": "Restart Nexora Bridge",
   "@settingsHostRestartSheetTitle": {"description": "Title of the sheet that explains how to restart a command-line bridge into its installed update."},
-  "settingsHostRestartSheetIntro": "Sesori Bridge {version} is installed on {computerName}. It starts the next time the bridge restarts. Sessions running on that computer stop when it restarts.",
+  "settingsHostRestartSheetIntro": "Nexora Bridge {version} is installed on {computerName}. It starts the next time the bridge restarts. Sessions running on that computer stop when it restarts.",
   "@settingsHostRestartSheetIntro": {"description": "Intro of the restart sheet for a command-line bridge with an installed update.", "placeholders": {"version": {"type": "String"}, "computerName": {"type": "String"}}},
   "settingsHostRestartSheetThatComputer": "that computer",
   "@settingsHostRestartSheetThatComputer": {"description": "Names the computer in the restart sheet's intro when its name isn't known."},
@@ -952,9 +952,9 @@
   "@settingsHostRestartSheetTerminal": {"description": "Restart sheet step: restart the bridge from its terminal."},
   "settingsHostRestartSheetDone": "Done",
   "@settingsHostRestartSheetDone": {"description": "Button that closes the restart sheet."},
-  "settingsHostUpdateInstalledRestartable": "Sesori Bridge {version} installed · Restart to update",
+  "settingsHostUpdateInstalledRestartable": "Nexora Bridge {version} installed · Restart to update",
   "@settingsHostUpdateInstalledRestartable": {"description": "Subtitle of the updates row once a command-line bridge run by a systemd service that restarts it installed an update; a tap offers the restart.", "placeholders": {"version": {"type": "String"}}},
-  "settingsHostRestartSheetRestartableIntro": "Sesori Bridge {version} is installed on {computerName}. Restarting stops the sessions running there, and systemd starts the bridge again on the new version.",
+  "settingsHostRestartSheetRestartableIntro": "Nexora Bridge {version} is installed on {computerName}. Restarting stops the sessions running there, and systemd starts the bridge again on the new version.",
   "@settingsHostRestartSheetRestartableIntro": {"description": "Intro of the restart sheet when the app can restart a command-line bridge that systemd brings back.", "placeholders": {"version": {"type": "String"}, "computerName": {"type": "String"}}},
   "settingsHostRestartNow": "Restart now",
   "@settingsHostRestartNow": {"description": "Button that restarts a command-line bridge into its installed update."},
@@ -969,9 +969,9 @@
   },
   "settingsHostRestartUnavailable": "This bridge can't restart from here any more. Restart it on that computer.",
   "@settingsHostRestartUnavailable": {"description": "Toast when the bridge refused a restart, for example because its service no longer restarts it."},
-  "settingsHostRestartStopping": "Restarting Sesori Bridge…",
+  "settingsHostRestartStopping": "Restarting Nexora Bridge…",
   "@settingsHostRestartStopping": {"description": "Subtitle of the bridge updates row after a command-line bridge accepted a restart, while it stops."},
-  "settingsHostRestartStarting": "Starting Sesori Bridge {version}…",
+  "settingsHostRestartStarting": "Starting Nexora Bridge {version}…",
   "@settingsHostRestartStarting": {
     "description": "Subtitle of the bridge updates row while the restarting command-line bridge is offline and its service starts it on the new version.",
     "placeholders": {"version": {"type": "String"}}
@@ -985,18 +985,18 @@
   },
   "settingsDesktopRestartUpdateGone": "This update is no longer ready to install.",
   "@settingsDesktopRestartUpdateGone": {
-    "description": "Toast when Sesori Desktop no longer has the update a restart was asked for."
+    "description": "Toast when Nexora Desktop no longer has the update a restart was asked for."
   },
-  "settingsUpdateReadySemantics": "Settings, a Sesori Desktop update is ready",
+  "settingsUpdateReadySemantics": "Settings, a Nexora Desktop update is ready",
   "@settingsUpdateReadySemantics": {
-    "description": "Screen reader label of the Settings button while the connected computer's Sesori Desktop has an update ready."
+    "description": "Screen reader label of the Settings button while the connected computer's Nexora Desktop has an update ready."
   },
   "settingsSectionAccount": "Account",
   "settingsNotificationsTitle": "Notifications",
   "settingsHarnessesTitle": "Harnesses",
   "settingsSectionBridge": "Bridge",
   "settingsYoloTitle": "YOLO mode",
-  "settingsYoloDescription": "Approves tool permissions in sessions started outside Sesori, unless a session is set to ask. Sesori and its agents automatically approve tool permissions regardless of this setting.",
+  "settingsYoloDescription": "Approves tool permissions in sessions started outside Nexora, unless a session is set to ask. Nexora and its agents automatically approve tool permissions regardless of this setting.",
   "@settingsYoloDescription": {"description": "Plain statement of what YOLO mode does, under its Settings toggle and in the session page's YOLO explanation."},
   "settingsYoloUnsupported": "Update the connected bridge to configure this setting.",
   "settingsYoloLoadFailed": "Couldn't load the bridge setting. Check your connection and try again.",
@@ -1058,8 +1058,8 @@
   "harnessManagementInstallInProgress": "Installing…",
   "harnessManagementRestart": "Restart harness",
   "harnessManagementIdleTimeout": "Idle timeout",
-  "harnessManagementExternalTitle": "Managed outside Sesori",
-  "harnessManagementExternalDescription": "This harness process is controlled externally. Sesori will not start, stop, restart, or suspend it.",
+  "harnessManagementExternalTitle": "Managed outside Nexora",
+  "harnessManagementExternalDescription": "This harness process is controlled externally. Nexora will not start, stop, restart, or suspend it.",
   "harnessManagementDefaultTimeoutDialogTitle": "Set default idle timeout",
   "harnessManagementTimeoutDialogTitle": "Set {harnessName} idle timeout",
   "@harnessManagementTimeoutDialogTitle": {
@@ -1097,13 +1097,13 @@
       }
     }
   },
-  "harnessAuthenticationSecurityDescription": "Only continue if you started this login. Sesori will open the harness provider's secure website; verify the address before entering the code.",
+  "harnessAuthenticationSecurityDescription": "Only continue if you started this login. Nexora will open the harness provider's secure website; verify the address before entering the code.",
   "harnessAuthenticationSecuritySemantics": "Security notice. Only continue if you started this login. Verify the website address before entering the code.",
-  "harnessAuthenticationBrowserInstructions": "Only continue if you started this login. Verify the provider's website address before signing in. Sesori will return automatically when authorization finishes.",
+  "harnessAuthenticationBrowserInstructions": "Only continue if you started this login. Verify the provider's website address before signing in. Nexora will return automatically when authorization finishes.",
   "harnessAuthenticationPreparing": "Preparing sign-in…",
   "harnessAuthenticationPreparingDescription": "The provider page will open after the bridge prepares this sign-in.",
   "harnessAuthenticationOpening": "Opening the secure provider page…",
-  "harnessAuthenticationWaitingForBrowser": "Complete sign-in in the provider page. Sesori will return automatically.",
+  "harnessAuthenticationWaitingForBrowser": "Complete sign-in in the provider page. Nexora will return automatically.",
   "harnessAuthenticationFinalizing": "Finishing sign-in with the bridge…",
   "harnessAuthenticationSucceeded": "Sign-in completed successfully.",
   "harnessAuthenticationAppliesAfterRestart": "{harness} switches after it restarts.",
@@ -1126,7 +1126,7 @@
   "harnessAuthenticationDismissError": "Dismiss login error",
   "harnessAuthenticationNotFound": "The harness is no longer registered on this bridge.",
   "harnessAuthenticationUnsupported": "Update the connected bridge to log in from this device.",
-  "harnessAuthenticationUpdateRequired": "Update Sesori to continue this harness login.",
+  "harnessAuthenticationUpdateRequired": "Update Nexora to continue this harness login.",
   "harnessAuthenticationConflict": "The harness is busy with another management action. Refresh before trying again.",
   "harnessAuthenticationUncertain": "The connection changed before the result could be confirmed. Refresh before trying again.",
   "harnessAuthenticationInvalidChallenge": "The bridge returned an invalid login website. Check the bridge logs for details.",
@@ -1135,7 +1135,7 @@
   "harnessAuthenticationRequestFailed": "Check your connection and try again.",
   "harnessAuthenticationFailedOnComputer": "{harness} sign-in failed on your computer. Try again.",
   "@harnessAuthenticationFailedOnComputer": {"description": "Shown when the computer answered but could not run the harness's sign-in, so the connection is fine.", "placeholders": {"harness": {"type": "String", "example": "Claude Code"}}},
-  "harnessAuthenticationPastedCodeInstructions": "Only continue if you started this login. Sesori will sign {harnessName} on the connected computer into your account. Open the sign-in page, verify its address, approve access, then paste the code shown after approval.",
+  "harnessAuthenticationPastedCodeInstructions": "Only continue if you started this login. Nexora will sign {harnessName} on the connected computer into your account. Open the sign-in page, verify its address, approve access, then paste the code shown after approval.",
   "@harnessAuthenticationPastedCodeInstructions": {
     "placeholders": {
       "harnessName": {
@@ -1226,7 +1226,7 @@
     "description": "Theme option that follows the device appearance setting"
   },
   "settingsSectionPreferences": "Preferences",
-  "settingsDefaultInputDescription": "Choose how you default talk to Sesori.",
+  "settingsDefaultInputDescription": "Choose how you default talk to Nexora.",
   "settingsDefaultInputTitle": "Default input",
   "@settingsDefaultInputTitle": {
     "description": "Settings entry and page title for choosing the default session composer input"
@@ -1239,7 +1239,7 @@
   "@settingsDefaultInputText": {
     "description": "Default input option that leads with typed text"
   },
-  "settingsDefaultInputTextPreview": "Ask Sesori",
+  "settingsDefaultInputTextPreview": "Ask Nexora",
   "@settingsDefaultInputTextPreview": {
     "description": "Placeholder shown in the typed-input preview"
   },
@@ -1255,7 +1255,7 @@
   "@founderCallTitle": {
     "description": "Title of the sheet inviting a new user to book a call with the CEO; Remote Config can replace it"
   },
-  "founderCallMessage": "Got 15 minutes? Tell me what you need from Sesori.",
+  "founderCallMessage": "Got 15 minutes? Tell me what you need from Nexora.",
   "@founderCallMessage": {
     "description": "Body of the CEO call invitation, written in the CEO's voice; Remote Config can replace it"
   },
@@ -1275,15 +1275,15 @@
   "@founderCallClose": {
     "description": "Accessibility label of the close button on the CEO call invitation"
   },
-  "settingsRateSesori": "Rate Sesori",
+  "settingsRateSesori": "Rate Nexora",
   "@settingsRateSesori": {
     "description": "Settings account row that opens the rating sheet"
   },
-  "settingsRateSesoriSubtitle": "Tell us how Sesori feels",
+  "settingsRateSesoriSubtitle": "Tell us how Nexora feels",
   "@settingsRateSesoriSubtitle": {
-    "description": "Second line of the Rate Sesori settings row"
+    "description": "Second line of the Rate Nexora settings row"
   },
-  "feedbackRatingTitle": "Are you enjoying Sesori?",
+  "feedbackRatingTitle": "Are you enjoying Nexora?",
   "feedbackLove": "Yes, love it!",
   "@feedbackLove": {
     "description": "Positive answer on the rating sheet; starts the celebration"
@@ -1300,7 +1300,7 @@
   "@feedbackReviewTitle": {
     "description": "Title of the rating sheet step shown after the user said they love the app"
   },
-  "feedbackReviewBody": "It takes a minute and helps other developers find Sesori.",
+  "feedbackReviewBody": "It takes a minute and helps other developers find Nexora.",
   "@feedbackReviewBody": {
     "description": "Body of the review confirmation step"
   },
@@ -1336,7 +1336,7 @@
   "@feedbackMessageHint": {
     "description": "Placeholder of the private feedback text field"
   },
-  "feedbackRecipient": "Sent privately to the Sesori team.",
+  "feedbackRecipient": "Sent privately to the Nexora team.",
   "@feedbackRecipient": {
     "description": "Quiet line below the private feedback text field saying who receives it"
   },
@@ -1372,7 +1372,7 @@
   "settingsSectionLegal": "Legal",
   "settingsLegalTerms": "Terms of service",
   "settingsLegalPrivacy": "Privacy policy",
-  "settingsPrivacyNote": "Sesori doesn't collect or store your session histories. The AI providers you choose process what your agents send them.",
+  "settingsPrivacyNote": "Nexora doesn't collect or store your session histories. The AI providers you choose process what your agents send them.",
   "@settingsPrivacyNote": {
     "description": "Privacy note in the Legal section of Settings, above the Privacy policy row. Locked 2.0 privacy wording: don't reword it, and never imply that nothing leaves the user's computer."
   },
@@ -1380,7 +1380,7 @@
   "@legalDocumentRetry": {
     "description": "Button that re-fetches a legal document after the load failed"
   },
-  "startupProblemMessage": "Sesori couldn't finish starting.",
+  "startupProblemMessage": "Nexora couldn't finish starting.",
   "@startupProblemMessage": {
     "description": "Shown on the launch screen when app startup failed or took too long, above a retry button"
   },
@@ -1389,7 +1389,7 @@
     "description": "Button on the launch screen that runs app startup again after it failed or took too long"
   },
   "settingsClose": "Close settings",
-  "settingsAppName": "Sesori",
+  "settingsAppName": "Nexora",
   "@settingsAppName": {
     "description": "Product name shown under the app icon in the settings footer. Brand name; do not translate."
   },
@@ -1418,7 +1418,7 @@
   "notificationCategoryConnectionStatus": "Connection status",
   "notificationCategoryConnectionStatusDescription": "Bridge online and offline status changes",
   "notificationCategorySystemUpdate": "System updates",
-  "notificationSectionSesori": "Sesori",
+  "notificationSectionSesori": "Nexora",
   "notificationInboxThreshold": "Questions and To-dos",
   "@notificationInboxThreshold": {
     "description": "Settings row and sheet title for which question page and To-do priorities notify this device."
@@ -1440,14 +1440,14 @@
   "notificationAgentRequestedDescription": "When an agent finds something you asked to hear about",
   "notificationAgentUrgent": "Urgent alerts",
   "notificationAgentUrgentDescription": "When an agent sees something critical that can't wait",
-  "notificationPermissionOffTitle": "Notifications are off for Sesori",
+  "notificationPermissionOffTitle": "Notifications are off for Nexora",
   "@notificationPermissionOffTitle": {
-    "description": "Notice at the top of notification settings when the OS blocks Sesori's notifications."
+    "description": "Notice at the top of notification settings when the OS blocks Nexora's notifications."
   },
   "notificationPermissionOffDescription": "If you'd like alerts on this phone, you can turn them on in Settings.",
   "notificationPermissionOpenSettings": "Open settings",
   "@notificationPermissionOpenSettings": {
-    "description": "Button that opens the OS notification settings for Sesori."
+    "description": "Button that opens the OS notification settings for Nexora."
   },
   "sessionListUnknownDate": "Unknown date",
   "@sessionListUnknownDate": {
@@ -1461,15 +1461,15 @@
   "@sessionDetailAutomation": {
     "description": "Label on a transcript message injected by session automation rather than authored by the user or agent."
   },
-  "sessionDetailSesoriAutomation": "Sesori Automation",
+  "sessionDetailSesoriAutomation": "Nexora Automation",
   "@sessionDetailSesoriAutomation": {
-    "description": "Label on a transcript message Sesori itself wrote into the session, such as the outcome of a request the agent made."
+    "description": "Label on a transcript message Nexora itself wrote into the session, such as the outcome of a request the agent made."
   },
-  "sesoriTalkToSesori": "{names} messaged Sesori",
+  "sesoriTalkToSesori": "{names} messaged Nexora",
   "@sesoriTalkToSesori": {"description": "Label of the folded transcript line for a run of messages between Sesori and its agents that an agent started by messaging Sesori. names is the agents' names, already joined, such as 'SEO and Billing'.", "placeholders": {"names": {"type": "String"}}},
-  "sesoriTalkFromSesori": "Sesori messaged {names}",
+  "sesoriTalkFromSesori": "Nexora messaged {names}",
   "@sesoriTalkFromSesori": {"description": "Label of the folded transcript line for a run of messages between Sesori and its agents that Sesori started by messaging an agent. names is the agents' names, already joined, such as 'SEO and Billing'.", "placeholders": {"names": {"type": "String"}}},
-  "sesoriTalkFromSesoriToAgent": "Sesori messaged an agent",
+  "sesoriTalkFromSesoriToAgent": "Nexora messaged an agent",
   "@sesoriTalkFromSesoriToAgent": {"description": "Label of the folded line for messages Sesori started sending to its agents when no agent's name is known yet."},
   "sesoriTalkNamesPair": "{first} and {second}",
   "@sesoriTalkNamesPair": {"description": "Joins the last two names on the folded agent-message line, such as 'SEO and Billing'.", "placeholders": {"first": {"type": "String"}, "second": {"type": "String"}}},
@@ -1477,9 +1477,9 @@
   "@sesoriTalkNamesList": {"description": "Joins a name to the rest of the list on the folded agent-message line, such as 'SEO, Dev and Billing'.", "placeholders": {"first": {"type": "String"}, "rest": {"type": "String"}}},
   "sesoriTalkMessages": "{count, plural, =1{1 message} other{{count} messages}}",
   "@sesoriTalkMessages": {"description": "After the folded agent-message line's label and '·': how many messages it holds.", "placeholders": {"count": {"type": "int"}}},
-  "agentMessageFromSesori": "Sesori → {agentName}",
+  "agentMessageFromSesori": "Nexora → {agentName}",
   "@agentMessageFromSesori": {"description": "Title of the sheet showing one message Sesori sent to its agent agentName.", "placeholders": {"agentName": {"type": "String"}}},
-  "agentMessageToSesori": "{agentName} → Sesori",
+  "agentMessageToSesori": "{agentName} → Nexora",
   "@agentMessageToSesori": {"description": "Title of the sheet showing one message Sesori's agent agentName sent to Sesori.", "placeholders": {"agentName": {"type": "String"}}},
   "agentMessageReplyFrom": "Reply from {name}",
   "@agentMessageReplyFrom": {"description": "Label above the reply in a message's sheet: the next message the other way between Sesori and the agent. name is the agent's name or 'Sesori'.", "placeholders": {"name": {"type": "String"}}},
@@ -1489,7 +1489,7 @@
   "@agentMessagePreview": {"description": "Tag beside a message in a message's sheet when the app has only the start of what Sesori sent, not the whole message."},
   "agentMessageOpenAgent": "Open {agentName}",
   "@agentMessageOpenAgent": {"description": "Item in a message's ⋯ menu that opens the agent's page.", "placeholders": {"agentName": {"type": "String"}}},
-  "sesoriTalkSesori": "Sesori",
+  "sesoriTalkSesori": "Nexora",
   "@sesoriTalkSesori": {"description": "Speaker name before a message Sesori sent to one of its agents, in an opened talk fold."},
   "sesoriTalkSending": "Sending a message…",
   "@sesoriTalkSending": {"description": "An opened talk fold's line for a message Sesori is still sending to an agent."},
@@ -1497,7 +1497,7 @@
   "@sesoriTalkSent": {"description": "An opened talk fold's line for a message Sesori sent whose text the bridge did not report."},
   "sesoriTalkNotSent": "Couldn't send a message",
   "@sesoriTalkNotSent": {"description": "An opened talk fold's line for a message Sesori failed to send to an agent."},
-  "sesoriNoticeCheckIn": "Sesori checked in on its own",
+  "sesoriNoticeCheckIn": "Nexora checked in on its own",
   "@sesoriNoticeCheckIn": {"description": "Title of the transcript card where Sesori's regular check-in started; Sesori's findings follow it."},
   "sesoriNoticeDutyFired": "Duty “{dutyName}” ran",
   "@sesoriNoticeDutyFired": {"description": "Title of the transcript card for a duty that fired.", "placeholders": {"dutyName": {"type": "String"}}},
@@ -1509,7 +1509,7 @@
   "@sesoriNoticeSkillLearned": {"description": "Title of the transcript card for a skill an agent learned.", "placeholders": {"agentName": {"type": "String"}}},
   "sesoriNoticeSkillLearnedBody": "“{skillName}”. {agentName} only.",
   "@sesoriNoticeSkillLearnedBody": {"description": "Body of the card for a skill an agent learned: its name, and that only that agent loads it.", "placeholders": {"skillName": {"type": "String"}, "agentName": {"type": "String"}}},
-  "sesoriNoticePagesAnswered": "Your answers went to Sesori",
+  "sesoriNoticePagesAnswered": "Your answers went to Nexora",
   "@sesoriNoticePagesAnswered": {"description": "Title of the transcript card that tells Sesori what the user answered and did; the body lists it. Tapping opens the questions, or the To-dos when it names no question."},
   "sesoriNoticeTodoQuestion": "You sent “{title}” back to refine",
   "@sesoriNoticeTodoQuestion": {"description": "Card in Sesori's chat for a To-do the user sent back to refine; its note, if any, shows below.", "placeholders": {"title": {"type": "String"}}},
@@ -1519,7 +1519,7 @@
   "@sesoriNoticeHarnessChangedBody": {"description": "Body of the moved card; tapping the card opens the conversation from before the move, read-only."},
   "sesoriNoticeDutyScriptFailing": "A duty's script keeps failing",
   "@sesoriNoticeDutyScriptFailing": {"description": "Title of the transcript card for a duty whose script failed several runs in a row; the body names the duty and shows the last lines of output."},
-  "sesoriSkillShared": "Sesori shared a skill with everyone",
+  "sesoriSkillShared": "Nexora shared a skill with everyone",
   "@sesoriSkillShared": {"description": "Title of the transcript card where Sesori shared a skill with every agent of the profile; the user can undo it."},
   "sesoriSkillSharedBody": "“{skillName}”. It now applies to every agent.",
   "@sesoriSkillSharedBody": {"description": "Body of the card where Sesori shared a skill with everyone.", "placeholders": {"skillName": {"type": "String"}}},
@@ -1533,9 +1533,9 @@
   "@sesoriSkillShareAlreadyUndone": {"description": "Shown on the shared-skill card when Undo finds the sharing was already taken back, such as by an earlier Undo."},
   "sesoriSkillShareGone": "This skill no longer exists, so there is nothing to undo.",
   "@sesoriSkillShareGone": {"description": "Shown on the shared-skill card when Undo finds the skill was deleted."},
-  "sesoriHarnessSet": "Sesori now runs on {harnessName}",
+  "sesoriHarnessSet": "Nexora now runs on {harnessName}",
   "@sesoriHarnessSet": {"description": "Divider in Sesori's chat where it moved to another harness, followed by the date.", "placeholders": {"harnessName": {"type": "String"}}},
-  "sesoriRestarted": "Sesori restarted on {harnessName}",
+  "sesoriRestarted": "Nexora restarted on {harnessName}",
   "@sesoriRestarted": {"description": "Divider in Sesori's chat where Sesori lost its conversation and started a new one, followed by the date.", "placeholders": {"harnessName": {"type": "String"}}},
   "sessionDetailRetry": "Retry",
   "sessionDetailPromptHint": "Ask anything...",
@@ -1678,10 +1678,10 @@
   "sessionDetailSend": "Send",
   "sessionDetailAbort": "Stop",
   "sessionDetailStopNotAcceptedTitle": "Session not stopped",
-  "sessionDetailStopNotAcceptedBackgroundMessage": "Sesori couldn’t verify whether background work finished, so it didn’t stop this session. Restart the harness, then try again.",
-  "sessionDetailStopNotAcceptedGenericMessage": "Sesori couldn’t safely stop this session. Restart the harness, then try again.",
+  "sessionDetailStopNotAcceptedBackgroundMessage": "Nexora couldn’t verify whether background work finished, so it didn’t stop this session. Restart the harness, then try again.",
+  "sessionDetailStopNotAcceptedGenericMessage": "Nexora couldn’t safely stop this session. Restart the harness, then try again.",
   "sessionDetailStopNotAcceptedSubAgentMessage": "Stop the parent session; this harness cannot stop sub-agents individually.",
-  "sessionDetailStopNotAcceptedUnconfirmedMessage": "{harness} is still working on a turn from before Sesori restarted, and it didn’t confirm the stop. Try again, or wait for it to finish.",
+  "sessionDetailStopNotAcceptedUnconfirmedMessage": "{harness} is still working on a turn from before Nexora restarted, and it didn’t confirm the stop. Try again, or wait for it to finish.",
   "@sessionDetailStopNotAcceptedUnconfirmedMessage": {
     "placeholders": { "harness": { "type": "String" } }
   },
@@ -1727,7 +1727,7 @@
   "sessionDetailToolRunScript": "Run a script",
   "sesoriToolMessagedAgent": "Messaged {agentName}",
   "@sesoriToolMessagedAgent": {
-    "description": "Transcript row for a call to Sesori's message_agent tool, naming the agent it messaged.",
+    "description": "Transcript row for a call to Nexora's message_agent tool, naming the agent it messaged.",
     "placeholders": {
       "agentName": {
         "type": "String"
@@ -1735,12 +1735,12 @@
     }
   },
   "sesoriToolMessagedAnAgent": "Messaged an agent",
-  "sesoriToolMessagedSesori": "Messaged Sesori",
+  "sesoriToolMessagedSesori": "Messaged Nexora",
   "sesoriToolSentPage": "Sent a page",
   "sesoriToolFiledQuestionPage": "Filed a question page",
   "sesoriToolFiledNamedQuestionPage": "Filed page “{title}”",
   "@sesoriToolFiledNamedQuestionPage": {
-    "description": "Transcript row for a call to Sesori's file_question_page tool, naming the question page it filed.",
+    "description": "Transcript row for a call to Nexora's file_question_page tool, naming the question page it filed.",
     "placeholders": {
       "title": {
         "type": "String"
@@ -1751,7 +1751,7 @@
   "sesoriToolCreatedDuty": "Created a duty",
   "sesoriToolCreatedNamedDuty": "Created duty “{name}”",
   "@sesoriToolCreatedNamedDuty": {
-    "description": "Transcript row for a call to Sesori's create_duty tool, naming the duty it created.",
+    "description": "Transcript row for a call to Nexora's create_duty tool, naming the duty it created.",
     "placeholders": {
       "name": {
         "type": "String"
@@ -1763,7 +1763,7 @@
   "sesoriToolWatchingPr": "Watching a PR",
   "sesoriToolWatchingPrNumber": "Watching #{pr}",
   "@sesoriToolWatchingPrNumber": {
-    "description": "Transcript row for a call to Sesori's watch_pr tool, naming the pull request number it watches, such as 'Watching #3160'.",
+    "description": "Transcript row for a call to Nexora's watch_pr tool, naming the pull request number it watches, such as 'Watching #3160'.",
     "placeholders": {
       "pr": {
         "type": "String"
@@ -1773,18 +1773,18 @@
   "sesoriToolRepliedOnPr": "Replied on a PR",
   "sesoriToolScheduledWakeup": "Scheduled a wake-up",
   "sesoriToolReadBrief": "Read its brief",
-  "sesoriToolCalling": "Sesori › {tool}",
+  "sesoriToolCalling": "Nexora › {tool}",
   "@sesoriToolCalling": {
-    "description": "Transcript row for a call to one of Sesori's own tools that has not completed (pending, running, failed or cancelled), beside its status; tool is the tool's name in words, such as 'send page'.",
+    "description": "Transcript row for a call to one of Nexora's own tools that has not completed (pending, running, failed or cancelled), beside its status; tool is the tool's name in words, such as 'send page'.",
     "placeholders": {
       "tool": {
         "type": "String"
       }
     }
   },
-  "sesoriToolUsed": "Used Sesori: {tool}",
+  "sesoriToolUsed": "Used Nexora: {tool}",
   "@sesoriToolUsed": {
-    "description": "Transcript row for a call to one of Sesori's own tools without a specific label; tool is the tool's name in words, such as 'list work'.",
+    "description": "Transcript row for a call to one of Nexora's own tools without a specific label; tool is the tool's name in words, such as 'list work'.",
     "placeholders": {
       "tool": {
         "type": "String"
@@ -2127,7 +2127,7 @@
   },
   "transcriptPromptsGoToDate": "Go to a date",
   "@transcriptPromptsGoToDate": {
-    "description": "Tooltip of the calendar button on the screen listing the user's own prompts in Sesori's chat, and the title of the sheet it opens to pick a day."
+    "description": "Tooltip of the calendar button on the screen listing the user's own prompts in Nexora's chat, and the title of the sheet it opens to pick a day."
   },
   "transcriptPromptsGo": "Go",
   "@transcriptPromptsGo": {
@@ -2139,19 +2139,19 @@
   },
   "transcriptSearchHint": "Search messages",
   "@transcriptSearchHint": {
-    "description": "Placeholder of the search field over Sesori's chat, which searches everything the user and Sesori wrote."
+    "description": "Placeholder of the search field over Nexora's chat, which searches everything the user and Nexora wrote."
   },
   "transcriptSearchAll": "All",
   "@transcriptSearchAll": {
-    "description": "Filter chip over the search results of Sesori's chat that shows the messages of both the user and Sesori."
+    "description": "Filter chip over the search results of Nexora's chat that shows the messages of both the user and Nexora."
   },
   "transcriptSearchAuthorYou": "You",
   "@transcriptSearchAuthorYou": {
-    "description": "Names the user as the author of a message a search of Sesori's chat found, and the filter chip that shows only those."
+    "description": "Names the user as the author of a message a search of Nexora's chat found, and the filter chip that shows only those."
   },
   "transcriptSearchRepliesPending": "Only your messages can be searched right now.",
   "@transcriptSearchRepliesPending": {
-    "description": "Under the search field of Sesori's chat while the computer still prepares Sesori's replies for searching."
+    "description": "Under the search field of Nexora's chat while the computer still prepares Nexora's replies for searching."
   },
   "transcriptPromptsNoDate": "No date",
   "@transcriptPromptsNoDate": {
@@ -2253,7 +2253,7 @@
   },
   "sessionDetailMayNotHaveBeenSent": "May not have been sent",
   "@sessionDetailMayNotHaveBeenSent": {
-    "description": "Status under a message Sesori can't tell was sent or not, as the bridge ended meanwhile; Retry and Remove buttons follow it."
+    "description": "Status under a message Nexora can't tell was sent or not, as the bridge ended meanwhile; Retry and Remove buttons follow it."
   },
   "sessionDetailSendFailedOptionsChanged": "An option this message uses is no longer available. Remove it and send it again.",
   "@sessionDetailSendFailedOptionsChanged": {
@@ -2299,11 +2299,11 @@
       }
     }
   },
-  "sessionDetailSendFailedSessionOpenElsewhere": "This session is open in another app on your computer, so Sesori can’t write to it. Quit that app, then retry.",
+  "sessionDetailSendFailedSessionOpenElsewhere": "This session is open in another app on your computer, so Nexora can’t write to it. Quit that app, then retry.",
   "@sessionDetailSendFailedSessionOpenElsewhere": {
     "description": "Reason under a message the harness refused because another app on the computer holds the session open, when the harness is unknown; Retry and Remove follow it."
   },
-  "sessionDetailSendFailedSessionOpenInHarness": "This session is open in another {harnessName} app on your computer, so Sesori can’t write to it. Quit that app, then retry.",
+  "sessionDetailSendFailedSessionOpenInHarness": "This session is open in another {harnessName} app on your computer, so Nexora can’t write to it. Quit that app, then retry.",
   "@sessionDetailSendFailedSessionOpenInHarness": {
     "description": "Reason under a message the harness refused because another app of the same harness on the computer holds the session open; Retry and Remove follow it. Names the harness, e.g. Codex, but never a specific app, since not every harness has a desktop app.",
     "placeholders": {
@@ -2409,13 +2409,13 @@
   "sessionListPinned": "Pinned",
   "@sessionListPinned": {"description": "Heading above the pinned sessions at the top of the session list, and the spoken label of the pin mark after a pinned session's title."},
   "sessionListDeleteConfirmCancel": "Cancel",
-  "loginLabel": "Welcome to Sesori",
+  "loginLabel": "Welcome to Nexora",
   "@loginLabel": {"description": "Small label above the phone sign-in headline; shown in capitals."},
   "loginHeadlineLead": "Your computer's AI,",
   "@loginHeadlineLead": {"description": "First line of the phone sign-in's two-tone headline, in full colour."},
   "loginHeadlineTail": "in your pocket.",
   "@loginHeadlineTail": {"description": "Second line of the phone sign-in's two-tone headline, in a softer colour."},
-  "loginBody": "Sesori runs AI agents on your Mac, Linux or Windows computer, using Claude Code, Codex or another AI tool you have. You'll connect it next.",
+  "loginBody": "Nexora runs AI agents on your Mac, Linux or Windows computer, using Claude Code, Codex or another AI tool you have. You'll connect it next.",
   "@loginBody": {"description": "Phone sign-in text under the headline: says plainly that Sesori needs the user's computer and an AI tool, and that connecting it comes next."},
   "loginAgreementText": "By signing in, you accept our [Terms of Use](https://sesori.com/terms) and [Privacy Policy](https://sesori.com/privacy).",
   "loginWithGithub": "Sign in with GitHub",
@@ -2442,7 +2442,7 @@
   "loginError": "Please try again.",
   "loginEmailPasswordMismatch": "That email and password don't match.",
   "loginTooManyTries": "Too many tries. Wait a minute and try again.",
-  "loginServerUnreachable": "Couldn't reach Sesori. Check your connection and try again.",
+  "loginServerUnreachable": "Couldn't reach Nexora. Check your connection and try again.",
   "loginAuthenticating": "Signing in...",
   "loginPolling": "Confirm the sign-in in your browser to continue.",
   "loginTimeout": "Authorization timed out. Please try again.",
@@ -2465,7 +2465,7 @@
   },
   "sesoriTagline": "Your agents, in one conversation",
   "@sesoriTagline": {
-    "description": "Sesori's one-line pitch, under the name on the phone splash (in capitals) and on the desktop sign-in window's brand panel."
+    "description": "Nexora's one-line pitch, under the name on the phone splash (in capitals) and on the desktop sign-in window's brand panel."
   },
   "desktopLoginTitle": "Sign in",
   "desktopLoginSubtitle": "Use the same account as on your phone.",
@@ -2664,8 +2664,8 @@
   "@diffPermissionAlwaysTitle": {"description": "Title of the Always approve confirmation step"},
   "diffPermissionAlwaysConsequence": "Future matching requests will run without asking.",
   "@diffPermissionAlwaysConsequence": {"description": "Explains what confirming Always approve does"},
-  "diffPermissionAlwaysHint": "What counts as matching depends on the harness, and Sesori can't show its exact rule. You can change it in the harness's own settings.",
-  "diffPermissionAlwaysHintNamed": "What counts as matching depends on {harness}, and Sesori can't show its exact rule. You can change it in {harness}'s settings.",
+  "diffPermissionAlwaysHint": "What counts as matching depends on the harness, and Nexora can't show its exact rule. You can change it in the harness's own settings.",
+  "diffPermissionAlwaysHintNamed": "What counts as matching depends on {harness}, and Nexora can't show its exact rule. You can change it in {harness}'s settings.",
   "@diffPermissionAlwaysHintNamed": {"description": "Under a desktop permission request's actions, when the harness asking is known. {harness} is its display name.", "placeholders": {"harness": {"type": "String"}}},
   "@diffPermissionAlwaysHint": {"description": "Under a desktop permission request's actions. Scope varies by harness, so it must not name one."},
   "diffPermissionReject": "Don’t allow",
@@ -2674,7 +2674,7 @@
   "newSessionLoadingMessage1": "Getting everything ready…",
   "newSessionLoadingMessage2": "Connecting the pieces…",
   "newSessionLoadingMessage3": "Almost ready…",
-  "newSessionCreationDuplicateWarning": "Sesori couldn't confirm whether a session was created. It may still appear in the session list, and sending again may create a duplicate.",
+  "newSessionCreationDuplicateWarning": "Nexora couldn't confirm whether a session was created. It may still appear in the session list, and sending again may create a duplicate.",
   "newSessionFailedAfterLeaving": "{count, plural, =1{Couldn't create your new session in {projects}} other{Couldn't create {count} new sessions in {projects}}}",
   "@newSessionFailedAfterLeaving": {
     "description": "Alert title when creating new sessions fails after the user left their composers; their launching rows are gone from the lists. projects lists the projects' names.",
@@ -2794,7 +2794,7 @@
   "@sessionDetailTurnPermissionRefused": {"description": "Reason after 'Stopped' on the quiet line that ends an agent turn because the user did not allow a step the agent asked permission for, e.g. 'Stopped · You didn't allow this step'. Not an error."},
   "sessionDetailTurnInterrupted": "Interrupted",
   "@sessionDetailTurnInterrupted": {"description": "Quiet line that ends an agent turn cut off because the Sesori bridge stopped (crashed or was restarted) during it. Not an error. Its reason follows after ' · ', e.g. 'Interrupted · Sesori's bridge stopped during this turn'."},
-  "sessionDetailTurnInterruptedReason": "Sesori's bridge stopped during this turn",
+  "sessionDetailTurnInterruptedReason": "Nexora's bridge stopped during this turn",
   "@sessionDetailTurnInterruptedReason": {"description": "Reason after 'Interrupted' on the line that ends a turn the Sesori bridge stopped during, e.g. 'Interrupted · Sesori's bridge stopped during this turn'."},
   "sessionDetailContinueInterruptedTurn": "Continue",
   "@sessionDetailContinueInterruptedTurn": {"description": "Button under the 'Interrupted' line of a turn the Sesori bridge cut off, and under the error of a turn that failed. Sends the agent a prompt asking it to continue where it left off."},
@@ -2891,7 +2891,7 @@
   "@projectsOnboardingWhyLede": {
     "description": "Headline line of the onboarding 'Why is this needed?' sheet, explaining that the user's AI agents run on their own computer. The AI model itself may be a cloud service; do not translate this as the model running locally."
   },
-  "projectsOnboardingWhyBody": "The Bridge securely connects them to Sesori on your phone. It comes with Sesori Desktop, or you can install it from the terminal.",
+  "projectsOnboardingWhyBody": "The Bridge securely connects them to Nexora on your phone. It comes with Nexora Desktop, or you can install it from the terminal.",
   "@projectsOnboardingWhyBody": {
     "description": "Supporting line under the 'Why is this needed?' headline, explaining the Bridge's role."
   },
@@ -2927,31 +2927,31 @@
   "@projectsOnboardingWhyFaqDirectQuestion": {
     "description": "FAQ question about why the phone cannot reach the computer without the Bridge."
   },
-  "projectsOnboardingWhyFaqDirectAnswer": "Sesori and its agents run on your computer, not our servers. The Bridge is the secure link that lets your phone reach them from anywhere.",
+  "projectsOnboardingWhyFaqDirectAnswer": "Nexora and its agents run on your computer, not our servers. The Bridge is the secure link that lets your phone reach them from anywhere.",
   "@projectsOnboardingWhyFaqDirectAnswer": {
-    "description": "Answer to the 'connect directly' FAQ question: Sesori and its agents run on the user's computer, and the Bridge links the phone to them."
+    "description": "Answer to the 'connect directly' FAQ question: Nexora and its agents run on the user's computer, and the Bridge links the phone to them."
   },
   "projectsOnboardingWhyFaqPcOnQuestion": "Does my computer stay on?",
   "@projectsOnboardingWhyFaqPcOnQuestion": {
     "description": "FAQ question about whether the user's computer must stay on for their agents to keep working."
   },
-  "projectsOnboardingWhyFaqPcOnAnswer": "Your computer needs to be on and running Sesori for your agents to keep working. You can start or stop it whenever you like.",
+  "projectsOnboardingWhyFaqPcOnAnswer": "Your computer needs to be on and running Nexora for your agents to keep working. You can start or stop it whenever you like.",
   "@projectsOnboardingWhyFaqPcOnAnswer": {
     "description": "Answer to the 'does my computer stay on' FAQ question."
   },
-  "projectsOnboardingWhyFaqReadQuestion": "Can Sesori's servers read my chats?",
+  "projectsOnboardingWhyFaqReadQuestion": "Can Nexora's servers read my chats?",
   "@projectsOnboardingWhyFaqReadQuestion": {
-    "description": "FAQ question about whether Sesori's servers can read the user's chats."
+    "description": "FAQ question about whether Nexora's servers can read the user's chats."
   },
   "projectsOnboardingWhyFaqReadAnswer": "Your chats between phone and computer are end-to-end encrypted: the relay only passes along sealed data it can't read. Notifications show a short preview, which passes through our push service and Apple or Google. The AI providers you choose process what your agents send them.",
   "@projectsOnboardingWhyFaqReadAnswer": {
-    "description": "Answer to the 'can Sesori's servers read my chats' FAQ question. Keep the distinctions: the relay cannot read chats, notification previews pass through Sesori's push service and Apple or Google, and the AI providers the user chooses process what agents send them. The last sentence is locked 2.0 privacy wording: don't reword it."
+    "description": "Answer to the 'can Nexora's servers read my chats' FAQ question. Keep the distinctions: the relay cannot read chats, notification previews pass through Nexora's push service and Apple or Google, and the AI providers the user chooses process what agents send them. The last sentence is locked 2.0 privacy wording: don't reword it."
   },
-  "projectsOnboardingWhyFaqHistoryQuestion": "Does Sesori keep my session histories?",
+  "projectsOnboardingWhyFaqHistoryQuestion": "Does Nexora keep my session histories?",
   "@projectsOnboardingWhyFaqHistoryQuestion": {
-    "description": "FAQ question about whether Sesori collects or stores the user's session histories."
+    "description": "FAQ question about whether Nexora collects or stores the user's session histories."
   },
-  "projectsOnboardingWhyFaqHistoryAnswer": "Sesori doesn't collect or store your session histories. The AI providers you choose process what your agents send them. Our privacy policy lists who processes what.",
+  "projectsOnboardingWhyFaqHistoryAnswer": "Nexora doesn't collect or store your session histories. The AI providers you choose process what your agents send them. Our privacy policy lists who processes what.",
   "@projectsOnboardingWhyFaqHistoryAnswer": {
     "description": "Answer to the session-history FAQ question. The first two sentences are locked 2.0 privacy wording: don't reword them. Never imply that nothing leaves the user's computer."
   },
@@ -2971,7 +2971,7 @@
   "@harnessesInstallTitle": {"placeholders": {"name": {"type": "String"}}},
   "harnessesInstallingTitle": "Installing {name}",
   "@harnessesInstallingTitle": {"placeholders": {"name": {"type": "String"}}},
-  "harnessesInstallDescription": "Install this harness on your connected computer to use it in Sesori.",
+  "harnessesInstallDescription": "Install this harness on your connected computer to use it in Nexora.",
   "harnessesRestartInstallation": "Restart installation",
   "harnessesInstallationFailed": "Installation failed",
   "harnessesInstallationFailedDescription": "Start the installation again when you’re ready.",
@@ -3072,7 +3072,7 @@
   "@pullRequestWatchNeedCiFailingDetail": {"description": "Explains the CI failing reason in a watched pull request's detail card."},
   "pullRequestWatchNeedConflictDetail": "The branch conflicts with its base. The agent resolves it on its next turn.",
   "@pullRequestWatchNeedConflictDetail": {"description": "Explains the merge conflict reason in a watched pull request's detail card."},
-  "pullRequestWatchNeedNewReviewCommentsDetail": "Comments without a Sesori reply yet. The agent answers them on its next turn.",
+  "pullRequestWatchNeedNewReviewCommentsDetail": "Comments without a Nexora reply yet. The agent answers them on its next turn.",
   "@pullRequestWatchNeedNewReviewCommentsDetail": {"description": "Explains the unanswered review comments reason in a watched pull request's detail card."},
   "pullRequestWatchAutoMergeFailed": "Could not change auto-merge. Reconnect and try again.",
   "pullRequestWatchMergeFailed": "Could not merge the pull request",
@@ -3096,7 +3096,7 @@
     }
   },
   "@sessionAutoContinuationOffInSettings": {
-    "description": "Quota card in Sesori's chat while the computer's auto-continue switch is off. Provisional copy.",
+    "description": "Quota card in Nexora's chat while the computer's auto-continue switch is off. Provisional copy.",
     "placeholders": {
       "time": {
         "type": "String"
@@ -3119,7 +3119,7 @@
   },
   "bridgeUpdateHowTo": "How to update",
   "@bridgeUpdateHowTo": {"description": "Action beside any notice that the connected bridge is too old for a feature. Opens the sheet with the update steps."},
-  "bridgeUpdateTitle": "Update Sesori Bridge",
+  "bridgeUpdateTitle": "Update Nexora Bridge",
   "bridgeUpdateIntro": "On the computer running the bridge:",
   "bridgeUpdateStepUpdate": "1. Update the bridge",
   "bridgeUpdateStepRestart": "2. Restart it. In its terminal, press Ctrl+C, then run:",
@@ -3135,10 +3135,10 @@
   "@bridgeUpdateMethodBun": {"description": "Literal tool name 'bun'; do not translate."},
   "bridgeUpdateReinstallRestart": "Then start the bridge again.",
   "bridgeUpdateCopyCommand": "Copy command",
-  "bridgeUpdateDesktopTitle": "Update Sesori Desktop",
+  "bridgeUpdateDesktopTitle": "Update Nexora Desktop",
   "@bridgeUpdateDesktopTitle": {"description": "Title of the update sheet when the connected bridge runs inside the Sesori Desktop app, which updates the bridge together with itself."},
-  "bridgeUpdateDesktopIntro": "This bridge runs inside Sesori Desktop, which updates itself.",
-  "bridgeUpdateDesktopRestart": "On that computer, choose Restart to update in Sesori's tray menu or Settings.",
+  "bridgeUpdateDesktopIntro": "This bridge runs inside Nexora Desktop, which updates itself.",
+  "bridgeUpdateDesktopRestart": "On that computer, choose Restart to update in Nexora's tray menu or Settings.",
   "@bridgeUpdateDesktopRestart": {"description": "'Restart to update' and 'Settings' are the desktop app's own labels; keep them matching."},
   "bridgeUpdateDesktopCheck": "Not there yet? Choose Check for updates in Settings. Linux DEB and RPM installs get new versions through the system's software updates.",
   "@bridgeUpdateDesktopCheck": {"description": "'Check for updates' is the desktop app's own Settings label. DEB and RPM are Linux package formats; keep them as is."},
@@ -3324,9 +3324,9 @@
   "@scheduledTaskInZone": {"description": "A task time in a zone other than this device's, naming the zone's city.", "placeholders": {"time": {"type": "String"}, "zone": {"type": "String"}}},
   "sideQuestionAsk": "Ask a side question",
   "@sideQuestionAsk": {"description": "Label of the composer's side-question button, and the hint of the side chat's question field. A side question is answered from what the session knows, without interrupting it."},
-  "sideQuestionBridgeUpdateRequired": "Update Sesori on this computer to ask side questions.",
+  "sideQuestionBridgeUpdateRequired": "Update Nexora on this computer to ask side questions.",
   "@sideQuestionBridgeUpdateRequired": {"description": "Shown when the side-question button is tapped on a session whose bridge is too old for side questions."},
-  "sideQuestionHarnessUnsupported": "{harness} can't answer side questions in Sesori yet.",
+  "sideQuestionHarnessUnsupported": "{harness} can't answer side questions in Nexora yet.",
   "@sideQuestionHarnessUnsupported": {
     "description": "Shown when the side-question button is tapped, or a side question is refused, because the session's harness can't answer side questions.",
     "placeholders": {"harness": {"type": "String", "example": "OpenCode"}}
@@ -3343,7 +3343,7 @@
   "@sideChatMerge": {"description": "Label of the side-chat sheet's header button that sends a summary of the shown side chat into the session's main chat."},
   "sideChatMerged": "Side chat merged into the main chat",
   "@sideChatMerged": {"description": "Short confirmation after the side chat was merged into the session's main chat; the side chat closes."},
-  "sideChatMergeBridgeUpdateRequired": "Update Sesori on this computer to merge side chats.",
+  "sideChatMergeBridgeUpdateRequired": "Update Nexora on this computer to merge side chats.",
   "@sideChatMergeBridgeUpdateRequired": {"description": "Shown when Merge into chat is tapped on a session whose bridge is too old to merge side chats."},
   "sideChatMergeFailed": "Couldn't merge this side chat. Try again.",
   "@sideChatMergeFailed": {"description": "Shown when merging the side chat into the session's main chat failed."},
@@ -3397,7 +3397,7 @@
   "@sideQuestionComposerHint": {"description": "Placeholder of the session composer while it asks a side question."},
   "sideQuestionCommandDescription": "Ask a side question",
   "@sideQuestionCommandDescription": {"description": "Description of the /btw row at the top of the composer's command picker, which switches the composer to ask a side question."},
-  "sideQuestionCommandSource": "Sesori",
+  "sideQuestionCommandSource": "Nexora",
   "@sideQuestionCommandSource": {"description": "Tag on the /btw row of the command picker, saying the command comes from Sesori rather than the coding agent."},
   "sessionDetailArchivedSideChats": "Side chats ({count})",
   "@sessionDetailArchivedSideChats": {
@@ -3414,17 +3414,17 @@
   "@questionPageRejectConfirmAction": {"description": "Destructive button of the reject confirmation on a question page. It closes the page without answering and tells whoever asked so."},
   "questionPageRejectTitle": "Reject this page?",
   "@questionPageRejectTitle": {"description": "Title of the sheet shown when the user taps Reject page on one of Sesori's question pages and has not picked or written anything yet. The sheet has an optional note for Sesori."},
-  "questionPageRejectNoteLabel": "Note for Sesori (optional)",
+  "questionPageRejectNoteLabel": "Note for Nexora (optional)",
   "@questionPageRejectNoteLabel": {"description": "Label of the optional note field in the sheet that rejects one of Sesori's question pages. 'Sesori' is the product name."},
   "questionPageRejectNoteHint": "Why not, or what to do instead",
   "@questionPageRejectNoteHint": {"description": "Hint inside the optional note field of the sheet that rejects one of Sesori's question pages."},
   "questionPageRejectNoteTooLong": "Keep the note to {max} characters or fewer ({length} now)",
   "@questionPageRejectNoteTooLong": {"description": "Error under the note field of the reject sheet when the note is longer than the bridge accepts.", "placeholders": {"max": {"type": "int"}, "length": {"type": "int"}}},
-  "questionPageWithdrawnTitle": "Withdrawn by Sesori",
+  "questionPageWithdrawnTitle": "Withdrawn by Nexora",
   "@questionPageWithdrawnTitle": {"description": "Title of the sheet that shows in full why Sesori took a question page back. 'Sesori' is the product name."},
   "questionPageOutcomeClose": "Close",
   "@questionPageOutcomeClose": {"description": "Closes the sheet that shows a settled question page's full rejection note or withdrawal reason."},
-  "questionPageWithdrawn": "Withdrawn by Sesori · {reason}",
+  "questionPageWithdrawn": "Withdrawn by Nexora · {reason}",
   "@questionPageWithdrawn": {"description": "How a question page settled when Sesori took it back before the user answered. 'Sesori' is the product name; the placeholder is Sesori's short reason.", "placeholders": {"reason": {"type": "String"}}},
   "questionPageRejectConfirmCancel": "Cancel",
   "@questionPageRejectConfirmCancel": {"description": "Button of the reject confirmation on a question page that keeps the page open with everything the user entered."},
@@ -3465,7 +3465,7 @@
   "@questionPageClosedElsewhere": {"description": "How a question page reads when the bridge refused a submit or reject because the page had already been answered, rejected or withdrawn elsewhere, before the app learns which."},
   "questionPageRejected": "Rejected",
   "questionPageMissing": "This page is no longer available.",
-  "questionPageUnsupported": "This page needs an updated Sesori app.",
+  "questionPageUnsupported": "This page needs an updated Nexora app.",
   "questionPageLoadFailed": "Couldn't load this page.",
   "questionPageRetry": "Try again",
   "questionPageRequired": "Required",
@@ -3480,7 +3480,7 @@
     "description": "Bottom bar of a question page after Submit found questions to fix.",
     "placeholders": {"count": {"type": "int"}}
   },
-  "questionPageUnsupportedQuestion": "This question needs an updated Sesori app. You can submit without it.",
+  "questionPageUnsupportedQuestion": "This question needs an updated Nexora app. You can submit without it.",
   "questionPageSecretEphemeralTag": "Deleted after a day",
   "questionPageSecretPersistentTag": "Kept until you remove it",
   "questionPageSecretKeyHint": "Paste the key",
@@ -3508,7 +3508,7 @@
   "questionPageRejectFailedChanged": "Couldn't reject, and the page was updated. Check it first.",
   "@questionPageRejectFailedChanged": {"description": "Shown when rejecting a question page failed and the page also changed meanwhile; the page now shows the new version."},
   "questionPageUnknownResult": "Couldn't read the reply. Update the app and try again.",
-  "questionPageSecretNotKept": "Couldn't save the secret. Restart Sesori on your computer.",
+  "questionPageSecretNotKept": "Couldn't save the secret. Restart Nexora on your computer.",
   "@questionPageSecretNotKept": {"description": "Shown in the question page's bottom bar when the computer's secret store refused a persistent secret answer; nothing was sent and the answers stay. The store is checked when Sesori starts on the computer, so a restart is the fix."},
   "questionPageSecretTooLong": "Too long to save on this computer.",
   "@questionPageSecretTooLong": {"description": "Shown when a persistent secret answer is longer than the computer's secret store keeps; a username and password count together. The limit is in bytes plus a separator for logins, so no number is shown."},
@@ -3517,34 +3517,34 @@
   "@questionPageSubmitSkipRest": {"description": "Item of a question page's menu that ends the page with the answers it has, leaving the others unanswered."},
   "questionPageSendAnswers": "Send {count} of {total} answers",
   "@questionPageSendAnswers": {"description": "Main button of a question page with only some questions answered: sends those, and the page comes back with the rest.", "placeholders": {"count": {"type": "int"}, "total": {"type": "int"}}},
-  "questionPageNothingAnswered": "Answer a question first, or use Refine to write to Sesori.",
+  "questionPageNothingAnswered": "Answer a question first, or use Refine to write to Nexora.",
   "@questionPageNothingAnswered": {"description": "Shown in the question page's bottom bar when the user taps Submit with nothing answered; the page scrolls to its first question."},
   "questionPageRefineTitle": "Refine this page",
   "@questionPageRefineTitle": {"description": "Title of the sheet that asks Sesori to change a whole question page. 'Refine' is also its button."},
-  "questionPageRefineLabel": "What should Sesori know or change?",
+  "questionPageRefineLabel": "What should Nexora know or change?",
   "@questionPageRefineLabel": {"description": "Label of the message field in the sheet that asks Sesori to change a question page."},
-  "questionPageRefineHelper": "{count, plural, =0{Sesori changes the page and gives it back.} =1{Sesori changes the page and gives it back. Your answer stays as it is and isn't sent yet.} other{Sesori changes the page and gives it back. Your {count} answers stay as they are and aren't sent yet.}}",
+  "questionPageRefineHelper": "{count, plural, =0{Nexora changes the page and gives it back.} =1{Nexora changes the page and gives it back. Your answer stays as it is and isn't sent yet.} other{Nexora changes the page and gives it back. Your {count} answers stay as they are and aren't sent yet.}}",
   "@questionPageRefineHelper": {"description": "Under the message field of the refine sheet: how many answers the user has given on the page.", "placeholders": {"count": {"type": "int"}}},
   "questionPageRefineSecrets": "Secrets you typed aren't kept. Enter them again when the page is back.",
   "@questionPageRefineSecrets": {"description": "Under the refine sheet's message field when the page holds a secret the user typed, which is never stored."},
-  "questionPageRefineNeedsNote": "Write what Sesori should know or change",
+  "questionPageRefineNeedsNote": "Write what Nexora should know or change",
   "@questionPageRefineNeedsNote": {"description": "Under the empty message field of the refine sheet when the user taps Refine."},
   "questionPageRefineFailed": "Couldn't send your message. Try again.",
   "@questionPageRefineFailed": {"description": "Shown in the question page's bottom bar when a refine request could not be sent; the message is kept in the sheet."},
   "questionPageRefineFailedChanged": "Couldn't send your message, and the page was updated. Check it first.",
   "@questionPageRefineFailedChanged": {"description": "Shown when a refine request failed and the page also changed meanwhile."},
-  "questionPageAlreadyWithSesori": "Sesori is already working on this page. Nothing was sent.",
+  "questionPageAlreadyWithSesori": "Nexora is already working on this page. Nothing was sent.",
   "@questionPageAlreadyWithSesori": {"description": "Shown when the user sends something about a question page that is already back with Sesori, such as from another device."},
   "questionPageDecisionOnly": "This page only takes a decision. Pick one and submit.",
   "@questionPageDecisionOnly": {"description": "Shown when a question page refused a refine request or a partial answer because it only takes one decision."},
   "questionPageChangedMarked": "This page was updated. Check the questions marked Updated.",
   "@questionPageChangedMarked": {"description": "Shown when Sesori changed questions of a page while it was open; those questions carry the Updated tag."},
-  "questionPageUpdatedHeading": "Sesori updated this page",
+  "questionPageUpdatedHeading": "Nexora updated this page",
   "@questionPageUpdatedHeading": {"description": "Heading over the line Sesori left on what it changed on a question page it gave back."},
   "questionPageSentEarlier": "{count, plural, =1{1 answer sent} other{{count} answers sent}}",
   "@questionPageSentEarlier": {"description": "On a question page that came back: how many answers the user sent before. A Show button beside it unfolds them.", "placeholders": {"count": {"type": "int"}}},
   "questionPageImageUnavailable": "Image unavailable",
-  "sesoriHomeTitle": "Sesori · {profile}",
+  "sesoriHomeTitle": "Nexora · {profile}",
   "@sesoriHomeTitle": {"description": "Header of Sesori's home. 'Sesori' is the product name; the placeholder is the open profile's name.", "placeholders": {"profile": {"type": "String"}}},
   "sesoriProfilesSwitchHint": "Switch profile",
   "@sesoriProfilesSwitchHint": {"description": "Screen reader hint of the header title, which opens the profile sheet."},
@@ -3553,20 +3553,20 @@
   "sesoriProfilesTitle": "Profiles",
   "sesoriProfileOpen": "Open",
   "@sesoriProfileOpen": {"description": "Marks the profile shown now in the profile sheet."},
-  "sesoriProfileMembers": "{agents, plural, =0{Sesori alone} =1{Sesori + 1 agent} other{Sesori + {agents} agents}} · {skills, plural, =1{1 skill} other{{skills} skills}}",
+  "sesoriProfileMembers": "{agents, plural, =0{Nexora alone} =1{Nexora + 1 agent} other{Nexora + {agents} agents}} · {skills, plural, =1{1 skill} other{{skills} skills}}",
   "@sesoriProfileMembers": {"description": "Subtitle of a profile row in the profile sheet: the profile's agents besides Sesori, and its skills.", "placeholders": {"agents": {"type": "int"}, "skills": {"type": "int"}}},
   "sesoriProfileWaiting": "{profile}, {count} waiting",
   "@sesoriProfileWaiting": {"description": "Screen reader label of a profile row whose badge shows how many questions and To-dos wait in it.", "placeholders": {"profile": {"type": "String"}, "count": {"type": "int"}}},
   "sesoriNewProfile": "New profile",
-  "sesoriNewProfileRowSubtitle": "A fresh Sesori with no agents, skills or duties",
+  "sesoriNewProfileRowSubtitle": "A fresh Nexora with no agents, skills or duties",
   "sesoriProfilesFooter": "Every profile keeps running in the background. The badge counts its questions and To-dos.",
-  "sesoriNewProfileIntro": "It gets its own Sesori, agents, skills, duties, questions and To-dos. Nothing from your other profiles is shared, so their chats stay clean.",
+  "sesoriNewProfileIntro": "It gets its own Nexora, agents, skills, duties, questions and To-dos. Nothing from your other profiles is shared, so their chats stay clean.",
   "sesoriNewProfileNameLabel": "Name",
   "sesoriNewProfileNameHint": "e.g. Game idea",
   "sesoriNewProfileNameRequired": "Name the profile first.",
-  "sesoriNewProfileHarnesses": "Sesori here thinks with",
+  "sesoriNewProfileHarnesses": "Nexora here thinks with",
   "sesoriNewProfileFooter": "Sign-ins are shared by every profile. Everything else is separate.",
-  "sesoriHarnessBusy": "Sesori is starting on {harness}. Wait for it to finish first.",
+  "sesoriHarnessBusy": "Nexora is starting on {harness}. Wait for it to finish first.",
   "@sesoriHarnessBusy": {"description": "Shown when another harness is tapped while Sesori is still starting on one.", "placeholders": {"harness": {"type": "String"}}},
   "sesoriTabChat": "Chat",
   "sesoriTabInbox": "Inbox",
@@ -3583,29 +3583,29 @@
   "@sesoriTabWaiting": {"description": "Screen reader label of a Sesori tab whose badge shows how many items wait for the user.", "placeholders": {"tab": {"type": "String"}, "count": {"type": "int"}}},
   "sesoriHomeMore": "More",
   "@sesoriHomeMore": {"description": "Screen reader label of the three-dot button in the phone's Sesori home header. Its menu holds Agents, Calendar and Settings."},
-  "sesoriHomeMoreUpdateReady": "More, a Sesori Desktop update is ready",
+  "sesoriHomeMoreUpdateReady": "More, a Nexora Desktop update is ready",
   "@sesoriHomeMoreUpdateReady": {"description": "Screen reader label of the three-dot button in the phone's Sesori home header while the connected computer's Sesori Desktop has an update ready."},
   "sesoriAgents": "Agents",
   "sesoriCalendar": "Calendar",
   "sesoriAgentsLoadFailed": "Couldn't load the agents.",
   "@sesoriAgentsLoadFailed": {"description": "Agents page when its first load fails."},
-  "sesoriAgentsFooter": "Sesori creates, retires and assigns agents. Ask it in the chat.",
+  "sesoriAgentsFooter": "Nexora creates, retires and assigns agents. Ask it in the chat.",
   "@sesoriAgentsFooter": {"description": "Note under the agents list."},
   "sesoriOrchestrator": "Orchestrator",
   "@sesoriOrchestrator": {"description": "Role shown on Sesori's own row in the agents list."},
-  "sesoriWorkListTitle": "Sesori's work list",
+  "sesoriWorkListTitle": "Nexora's work list",
   "@sesoriWorkListTitle": {"description": "Title of Sesori's own work list, on its row in the agents list and atop its read-only page. Not the user's To-dos."},
-  "sesoriWorkListRowSubtitle": "What Sesori is doing and what's next",
+  "sesoriWorkListRowSubtitle": "What Nexora is doing and what's next",
   "@sesoriWorkListRowSubtitle": {"description": "Subtitle of the row in the agents list that opens Sesori's own work list."},
-  "sesoriWorkListEmpty": "Sesori's list is empty.",
+  "sesoriWorkListEmpty": "Nexora's list is empty.",
   "@sesoriWorkListEmpty": {"description": "Sesori's work list page with no items."},
-  "sesoriWorkListFooter": "Only Sesori changes this list. Your own To-dos are in the Inbox.",
+  "sesoriWorkListFooter": "Only Nexora changes this list. Your own To-dos are in the Inbox.",
   "@sesoriWorkListFooter": {"description": "Note under Sesori's read-only work list, telling it apart from the user's To-dos."},
-  "sesoriWorkListLoadFailed": "Couldn't load Sesori's work list.",
+  "sesoriWorkListLoadFailed": "Couldn't load Nexora's work list.",
   "@sesoriWorkListLoadFailed": {"description": "Sesori's work list page when its first load fails."},
-  "sesoriWorkListRefreshFailed": "Couldn't refresh Sesori's work list",
+  "sesoriWorkListRefreshFailed": "Couldn't refresh Nexora's work list",
   "@sesoriWorkListRefreshFailed": {"description": "Alert when a pull to refresh of Sesori's work list fails while the last list keeps showing."},
-  "sesoriWorkListRestarting": "Sesori is restarting.",
+  "sesoriWorkListRestarting": "Nexora is restarting.",
   "@sesoriWorkListRestarting": {"description": "Sesori's work list page while the profile has no Sesori because its chat restarts."},
   "sesoriWorkListRestartingBody": "Its work list shows once it's back.",
   "@sesoriWorkListRestartingBody": {"description": "Body under sesoriWorkListRestarting."},
@@ -3633,7 +3633,7 @@
   "@sesoriAgentPaused": {"description": "State of a paused agent with the reason the bridge gave, when this app does not know who paused it.", "placeholders": {"reason": {"type": "String"}}},
   "sesoriAgentPausedByYou": "paused by you",
   "@sesoriAgentPausedByYou": {"description": "State of an agent the user paused from the app; only the user can resume it."},
-  "sesoriAgentPausedBySesori": "paused by Sesori · {reason}",
+  "sesoriAgentPausedBySesori": "paused by Nexora · {reason}",
   "@sesoriAgentPausedBySesori": {"description": "State of an agent Sesori paused, with the reason Sesori gave.", "placeholders": {"reason": {"type": "String"}}},
   "sesoriAgentPausedByItself": "paused by itself · {reason}",
   "@sesoriAgentPausedByItself": {"description": "State of an agent that paused itself, with its own reason.", "placeholders": {"reason": {"type": "String"}}},
@@ -3679,9 +3679,9 @@
   "@sesoriAiSwitchLoading": {"description": "Toast answering a tap on the AI sheet's switch button while the picked harness's models still load.", "placeholders": {"harness": {"type": "String"}}},
   "sesoriAiAgentRetired": "This agent is retired",
   "@sesoriAiAgentRetired": {"description": "Alert when the user taps a retired agent's AI chip, which shows what it ran on but changes nothing."},
-  "sesoriAiOlderBridge": "Update Sesori on your computer to change this",
+  "sesoriAiOlderBridge": "Update Nexora on your computer to change this",
   "@sesoriAiOlderBridge": {"description": "Alert when the user taps an agent's AI chip while the computer's Sesori cannot change its model."},
-  "sesoriAiSwitchOlderBridge": "Update Sesori on this computer to switch harnesses.",
+  "sesoriAiSwitchOlderBridge": "Update Nexora on this computer to switch harnesses.",
   "@sesoriAiSwitchOlderBridge": {"description": "Toast answering a tap on another harness in the AI sheet when the computer's Sesori cannot switch it."},
   "sesoriAgentStopFailed": "Could not stop the agent. Reconnect and try again.",
   "sesoriAgentPauseFailed": "Could not pause the agent. Reconnect and try again.",
@@ -3727,7 +3727,7 @@
   "@sesoriWorktreeFolderGone": {"description": "Status of a worktree whose folder was deleted outside Sesori; Sesori only stops tracking it."},
   "sesoriWorktreeKept": "Kept: {reason}",
   "@sesoriWorktreeKept": {"description": "Status of a worktree the cleanup keeps, with why.", "placeholders": {"reason": {"type": "String"}}},
-  "sesoriWorktreeReasonOutsideRoot": "outside Sesori's worktrees folder",
+  "sesoriWorktreeReasonOutsideRoot": "outside Nexora's worktrees folder",
   "sesoriWorktreeReasonOtherAgentInside": "in use by another agent",
   "sesoriWorktreeReasonAgentPaused": "agent paused",
   "sesoriWorktreeReasonAgentRunning": "agent working",
@@ -3741,10 +3741,10 @@
   "sesoriWorktreeReasonCommitsAfterMerge": "commits after the PR merged",
   "sesoriWorktreeReasonPullRequestUnchecked": "could not check its PR",
   "sesoriWorktreeReasonRemovalFailed": "git could not remove it",
-  "sesoriWorktreeReasonUnknown": "update Sesori to see why",
+  "sesoriWorktreeReasonUnknown": "update Nexora to see why",
   "@sesoriWorktreeReasonUnknown": {"description": "Why a worktree is kept, when a newer bridge gave a reason this app does not know."},
   "sesoriWorktreeRemoved": "Removed the worktree. Its branch stays.",
-  "sesoriWorktreeForgotten": "Its folder was already gone, so Sesori stopped tracking it.",
+  "sesoriWorktreeForgotten": "Its folder was already gone, so Nexora stopped tracking it.",
   "sesoriWorktreeKeptTitle": "Kept the worktree",
   "@sesoriWorktreeKeptTitle": {"description": "Title of the alert after Remove on a worktree that was not safe to remove; its message says why."},
   "sesoriWorktreeRemoveFailed": "Could not remove the worktree. Reconnect and try again.",
@@ -3773,7 +3773,7 @@
   "@sesoriWorkLinkRejected": {"description": "What a blocked work item waited on was rejected by the user, so the item still waits.", "placeholders": {"link": {"type": "String"}}},
   "sesoriWorkLinkCantDo": "{link} · can't do",
   "@sesoriWorkLinkCantDo": {"description": "The user said they can't do the To-do a blocked work item waited on, so the item still waits.", "placeholders": {"link": {"type": "String"}}},
-  "sesoriWorkSesoriDecides": "Sesori decides",
+  "sesoriWorkSesoriDecides": "Nexora decides",
   "@sesoriWorkSesoriDecides": {"description": "A blocked work item waits until Sesori lifts the block."},
   "sesoriWorkLineDone": "Done",
   "@sesoriWorkLineDone": {"description": "Spoken by a screen reader before a work item's step or wait that has ended."},
@@ -3815,7 +3815,7 @@
   "@sesoriCalendarChecks": {"description": "Calendar heading over duties that run a script on a short interval instead of at set times."},
   "sesoriCalendarOff": "Off",
   "@sesoriCalendarOff": {"description": "Calendar heading over duties that are turned off."},
-  "sesoriCalendarFooter": "Agents create, move and tag these. Ask Sesori in the chat to change them.",
+  "sesoriCalendarFooter": "Agents create, move and tag these. Ask Nexora in the chat to change them.",
   "@sesoriCalendarFooter": {"description": "Note under the calendar."},
   "sesoriCalendarLoadFailed": "Couldn't load the calendar.",
   "@sesoriCalendarLoadFailed": {"description": "Calendar when its first load fails."},
@@ -3909,12 +3909,12 @@
   "@sesoriInboxItemFilterHidesSnoozed": {"description": "Under the empty Inbox filter Snoozed: how many items the choices leave out.", "placeholders": {"count": {"type": "int"}}},
   "sesoriInboxItemFilterHidesDone": "Your filter hides {count, plural, =1{1 done item} other{{count} done items}}.",
   "@sesoriInboxItemFilterHidesDone": {"description": "Under the empty Inbox filter Done: how many items the choices leave out.", "placeholders": {"count": {"type": "int"}}},
-  "sesoriInboxItemFilterHidesWithSesori": "Your filter hides {count, plural, =1{1 item} other{{count} items}} with Sesori.",
+  "sesoriInboxItemFilterHidesWithSesori": "Your filter hides {count, plural, =1{1 item} other{{count} items}} with Nexora.",
   "@sesoriInboxItemFilterHidesWithSesori": {"description": "Under the empty Inbox filter With Sesori: how many items the choices leave out.", "placeholders": {"count": {"type": "int"}}},
   "sesoriInboxItemFilterClearAll": "Clear filter",
   "@sesoriInboxItemFilterClearAll": {"description": "Button in the empty Inbox that takes back every choice of kind, agent and priority."},
   "sesoriInboxEmpty": "Nothing waits for you.",
-  "sesoriInboxWithSesoriEmpty": "Nothing is with Sesori.",
+  "sesoriInboxWithSesoriEmpty": "Nothing is with Nexora.",
   "sesoriInboxSnoozedEmpty": "Nothing is snoozed.",
   "sesoriInboxDoneEmpty": "Nothing is done yet.",
   "sesoriQuestionChoices": "Answer: {choices}",
@@ -3967,7 +3967,7 @@
   "@mcpSignInBrowserBlocked": {"description": "Under the second step when another sign-in page holds the browser."},
   "mcpSignInBrowserFailed": "The sign-in page didn't open. Open it again.",
   "@mcpSignInBrowserFailed": {"description": "Under the second step when the browser failed to open."},
-  "mcpSignInBrowserLost": "The sign-in page lost its connection to Sesori. Close it, then open it again below.",
+  "mcpSignInBrowserLost": "The sign-in page lost its connection to Nexora. Close it, then open it again below.",
   "@mcpSignInBrowserLost": {"description": "Under the second step when the open sign-in page can no longer return to the app; the button below opens it again."},
   "mcpSignInStepFinish": "Finish on your computer",
   "@mcpSignInStepFinish": {"description": "Third step of the sign-in sheet: the computer completes the sign-in."},
@@ -4013,17 +4013,17 @@
   "@mcpSignInProblemServerNotFound": {"description": "Why the sign-in failed.", "placeholders": {"agent": {"type": "String", "example": "Issue triager"}, "server": {"type": "String", "example": "linear"}}},
   "mcpSignInProblemNotSupported": "{harness} can't sign in to {server} from the app.",
   "@mcpSignInProblemNotSupported": {"description": "Why the sign-in failed.", "placeholders": {"harness": {"type": "String", "example": "Claude Code"}, "server": {"type": "String", "example": "linear"}}},
-  "mcpSignInProblemBridgeTooOld": "Update Sesori on your computer to sign in from the app.",
+  "mcpSignInProblemBridgeTooOld": "Update Nexora on your computer to sign in from the app.",
   "@mcpSignInProblemBridgeTooOld": {"description": "Why the sign-in failed."},
-  "mcpSignInProblemOffline": "Your computer isn't connected. Check that it's on and Sesori is running.",
+  "mcpSignInProblemOffline": "Your computer isn't connected. Check that it's on and Nexora is running.",
   "@mcpSignInProblemOffline": {"description": "Why the sign-in failed."},
   "mcpSignInProblemFailedOnComputer": "Your computer couldn't finish the sign-in. It may be offline, or {server} refused the request.",
   "@mcpSignInProblemFailedOnComputer": {"description": "Why the sign-in failed.", "placeholders": {"server": {"type": "String", "example": "linear"}}},
   "mcpSignInProblemUnknown": "Something went wrong while signing in.",
   "@mcpSignInProblemUnknown": {"description": "Why the sign-in failed, when the app can't tell."},
-  "mcpSignInDetailsLabel": "Details for Sesori",
+  "mcpSignInDetailsLabel": "Details for Nexora",
   "@mcpSignInDetailsLabel": {"description": "Label over the technical details of a failed sign-in, which Ask Sesori for help sends."},
-  "mcpSignInAskSesori": "Ask Sesori for help",
+  "mcpSignInAskSesori": "Ask Nexora for help",
   "@mcpSignInAskSesori": {"description": "Button on a failed sign-in that sends the details to Sesori as a refine request on the To-do and closes the sheet."},
   "mcpSignInHelpNote": "Signing in to {server} failed: {details}. Can you help?",
   "@mcpSignInHelpNote": {"description": "The refine message Ask Sesori for help sends.", "placeholders": {"server": {"type": "String", "example": "linear"}, "details": {"type": "String", "example": "Claude Code · linear · failedOnComputer"}}},
@@ -4041,34 +4041,34 @@
   "@sesoriTodoRefine": {"description": "Button that sends an open To-do back to Sesori to change or clarify, with the note field's text if any. The To-do stays open."},
   "sesoriTodoNoteLabel": "Note (optional)",
   "@sesoriTodoNoteLabel": {"description": "Label of the field on an open To-do whose text goes with Done, Reject or Refine."},
-  "sesoriTodoNoteHint": "Anything Sesori should know, or what should change",
+  "sesoriTodoNoteHint": "Anything Nexora should know, or what should change",
   "@sesoriTodoNoteHint": {"description": "Placeholder of a To-do's optional note field."},
-  "sesoriTodoNoteHelp": "Each button sends your note. Refine sends the To-do back to Sesori to change it.",
+  "sesoriTodoNoteHelp": "Each button sends your note. Refine sends the To-do back to Nexora to change it.",
   "@sesoriTodoNoteHelp": {"description": "Small line under a To-do's note field, explaining the buttons below it."},
-  "sesoriIssueReportSend": "Send report to Sesori",
+  "sesoriIssueReportSend": "Send report to Nexora",
   "@sesoriIssueReportSend": {"description": "Button on an agent's bug report for Sesori; opens the issue report editor pre-filled with the agent's draft, where the user edits it and confirms what is sent to the Sesori team."},
   "sesoriIssueReportDontSend": "Don't send",
   "@sesoriIssueReportDontSend": {"description": "Button on an agent's bug report for Sesori that closes it without sending anything to the Sesori team, passing the note field's text to the agent if any."},
-  "sesoriTodoIssueReportHelp": "Nothing reaches Sesori until you review and confirm the report. Don't send closes it and passes your note to the agent.",
+  "sesoriTodoIssueReportHelp": "Nothing reaches Nexora until you review and confirm the report. Don't send closes it and passes your note to the agent.",
   "@sesoriTodoIssueReportHelp": {"description": "Small line under the note field of an agent's bug report for Sesori, explaining its two buttons."},
-  "sesoriIssueReportTag": "Agent bug report for Sesori",
+  "sesoriIssueReportTag": "Agent bug report for Nexora",
   "@sesoriIssueReportTag": {"description": "Chip on an issue report an agent filed about Sesori itself, telling it apart from the user's To-dos, and the title of its sheet."},
   "sesoriIssueReportFiledBy": "Filed by {agent}",
   "@sesoriIssueReportFiledBy": {"description": "Tag on an agent's bug report for Sesori naming the agent that filed it.", "placeholders": {"agent": {"type": "String"}}},
-  "sesoriIssueReportFiledBySesori": "Filed by Sesori",
+  "sesoriIssueReportFiledBySesori": "Filed by Nexora",
   "@sesoriIssueReportFiledBySesori": {"description": "Tag on a bug report for Sesori that Sesori, the orchestrator, filed itself rather than one of its agents."},
-  "sesoriIssueReportOutcomeSent": "Sent to Sesori",
+  "sesoriIssueReportOutcomeSent": "Sent to Nexora",
   "@sesoriIssueReportOutcomeSent": {"description": "How a closed agent bug report for Sesori ended: the user sent it to the Sesori team."},
   "sesoriIssueReportOutcomeNotSent": "Not sent",
   "@sesoriIssueReportOutcomeNotSent": {"description": "How a closed agent bug report for Sesori ended: the user chose not to send it."},
   "sesoriTodoTitle": "To-do",
   "@sesoriTodoTitle": {"description": "Title of the sheet that shows one To-do."},
   "sesoriTodoAlreadyClosed": "This To-do is already closed.",
-  "sesoriInboxWithSesori": "With Sesori",
+  "sesoriInboxWithSesori": "With Nexora",
   "@sesoriInboxWithSesori": {"description": "On an opened Question or To-do the user answered or closed: Sesori still acts on it."},
-  "sesoriInboxWithSesoriWorking": "Sesori is working on it",
+  "sesoriInboxWithSesoriWorking": "Nexora is working on it",
   "@sesoriInboxWithSesoriWorking": {"description": "Beside how the user answered or closed an item Sesori still acts on, when they left no note."},
-  "sesoriInboxResultHeading": "What Sesori did",
+  "sesoriInboxResultHeading": "What Nexora did",
   "@sesoriInboxResultHeading": {"description": "Heading over the line Sesori left on what it did about the user's answer or closed To-do."},
   "sesoriInboxMarkUnread": "Mark as unread",
   "@sesoriInboxMarkUnread": {"description": "Menu action on a read Inbox item: shows it unread again, on every device."},
@@ -4087,7 +4087,7 @@
   "@sesoriInboxItemChangeFailed": {"description": "Marking an Inbox item unread or snoozing it failed; the item is shown as before."},
   "sesoriInboxItemChangeBusy": "Still saving your last change to this. Try again in a moment.",
   "@sesoriInboxItemChangeBusy": {"description": "The user changed an Inbox item again while their last change to it was still being saved."},
-  "sesoriInboxItemWithSesori": "Sesori is already working on this.",
+  "sesoriInboxItemWithSesori": "Nexora is already working on this.",
   "@sesoriInboxItemWithSesori": {"description": "The user tapped the notification of a question page or To-do that Sesori has by now; it opens under this."},
   "sesoriPageAlreadyAnswered": "This page is already answered.",
   "@sesoriPageAlreadyAnswered": {"description": "The user tapped the notification of a question page that was answered meanwhile; it opens read-only under this."},
@@ -4124,7 +4124,7 @@
   "@sesoriSecretTimeUntilDay": {"placeholders": {"day": {"type": "String", "example": "5 Jan"}, "time": {"type": "String"}}},
   "sesoriApprovalDeny": "Deny",
   "sesoriApprovalAlwaysAllow": "Always allow",
-  "sesoriApprovalUnsupported": "Update the Sesori app to answer this.",
+  "sesoriApprovalUnsupported": "Update the Nexora app to answer this.",
   "@sesoriApprovalUnsupported": {"description": "Instead of actions on an approval this app version does not know."},
   "sesoriApprovalAlreadyAnswered": "This approval is already answered.",
   "sesoriApprovalReason": "Reason",
@@ -4136,7 +4136,7 @@
   "sesoriApprovalRunsOnce": "It runs once. Always allow lets later runs with this secret go ahead without asking, until you stop it in Settings › Secrets.",
   "sesoriApprovalCoversTime": "For {time}, every command from {agent} with this secret runs without asking, also those waiting now.",
   "@sesoriApprovalCoversTime": {"placeholders": {"time": {"type": "String"}, "agent": {"type": "String"}}},
-  "sesoriApprovalFromSesori": "Sesori",
+  "sesoriApprovalFromSesori": "Nexora",
   "sesoriApprovalStopInSettings": "You can stop it in Settings › Secrets.",
   "sesoriApprovalRunsOnceOrTime": "It runs once. Allow for a time or Always allow lets waiting and later runs with this secret go ahead without asking, until the time is up or you stop it in Settings › Secrets.",
   "@sesoriApprovalRunsOnceOrTime": {"description": "Right above the answers of a request to use a saved secret, when the agent named no time: what they cover."},
@@ -4149,7 +4149,7 @@
   "@sesoriApprovalReplyTokenUse": {"description": "Approval detail 'Used for' value for a PR monitor reply token command."},
   "sesoriApprovalReplyTokenRunsAsYou": "Runs on your computer as you, outside the agent's own permission checks. The token it prints is used for the reply and never shown in the chat.",
   "@sesoriApprovalReplyTokenRunsAsYou": {"description": "Approval detail: what running a reply token command means."},
-  "sesoriApprovalReplyTokenEachReply": "Sesori runs it each time it posts a PR reply, until you change it.",
+  "sesoriApprovalReplyTokenEachReply": "Nexora runs it each time it posts a PR reply, until you change it.",
   "@sesoriApprovalReplyTokenEachReply": {"description": "Approval detail: when a reply token command runs once approved."},
   "sesoriApprovalOutcomeApproved": "Approved",
   "sesoriApprovalOutcomeDenied": "Denied",
@@ -4161,7 +4161,7 @@
   "@sesoriSetupForAll": {"description": "As sesoriSetupFor, when every agent may use it."},
   "sesoriSetupNeedsKey": "needs a key",
   "@sesoriSetupNeedsKey": {"description": "End of the row's line when the user has to enter a key."},
-  "sesoriSetupWhy": "Sesori: “{why}”",
+  "sesoriSetupWhy": "Nexora: “{why}”",
   "@sesoriSetupWhy": {"description": "Why Sesori asks for the server, in its own words.", "placeholders": {"why": {"type": "String"}}},
   "sesoriSetupOldAddress": "Old web address",
   "@sesoriSetupOldAddress": {"description": "Label over the address the server has now."},
@@ -4181,7 +4181,7 @@
   "@sesoriSetupKeyPrivacy": {"description": "Under the key field."},
   "sesoriSetupBrowserNext": "Next, {server} opens in your browser. Your sign-in is kept safely on your computer. Agents never see it.",
   "@sesoriSetupBrowserNext": {"description": "Above the buttons of a setup request for a server with a sign-in in the browser.", "placeholders": {"server": {"type": "String", "example": "Typefully"}}},
-  "sesoriSetupNote": "Note to Sesori (optional)",
+  "sesoriSetupNote": "Note to Nexora (optional)",
   "@sesoriSetupNote": {"description": "Label of the note sent with either answer."},
   "sesoriSetupAllow": "Allow and add",
   "@sesoriSetupAllow": {"description": "Button that has the computer try and add the server."},
@@ -4191,17 +4191,17 @@
   "@sesoriSetupAllowChange": {"description": "Button that has the computer try the new address and change the server to it."},
   "sesoriSetupDecline": "Decline",
   "@sesoriSetupDecline": {"description": "Button that turns the request down."},
-  "sesoriSetupKeyNeeded": "{server} asks for a key, but this request is for a server without one. Nothing was added. Decline it and tell Sesori that a key is needed.",
+  "sesoriSetupKeyNeeded": "{server} asks for a key, but this request is for a server without one. Nothing was added. Decline it and tell Nexora that a key is needed.",
   "@sesoriSetupKeyNeeded": {"description": "Shown when a server requested without a key wants one.", "placeholders": {"server": {"type": "String"}}},
-  "sesoriSetupKeyNeededChange": "{server} asks for a key, but this request is for a server without one. Nothing was changed. Decline it and tell Sesori that a key is needed.",
+  "sesoriSetupKeyNeededChange": "{server} asks for a key, but this request is for a server without one. Nothing was changed. Decline it and tell Nexora that a key is needed.",
   "@sesoriSetupKeyNeededChange": {"description": "As sesoriSetupKeyNeeded, for an address change.", "placeholders": {"server": {"type": "String"}}},
-  "sesoriSetupBrowserUnavailable": "Sesori can't sign in to {server} in the browser. Nothing was added. Decline, and tell Sesori in the note if {server} gives out keys.",
+  "sesoriSetupBrowserUnavailable": "Nexora can't sign in to {server} in the browser. Nothing was added. Decline, and tell Nexora in the note if {server} gives out keys.",
   "@sesoriSetupBrowserUnavailable": {"description": "The server of a setup request offers no sign-in in the browser that Sesori can use.", "placeholders": {"server": {"type": "String", "example": "Typefully"}}},
-  "sesoriSetupBrowserUnavailableChange": "Sesori can't sign in to {server} in the browser. Nothing was changed. Decline, and tell Sesori in the note if {server} gives out keys.",
+  "sesoriSetupBrowserUnavailableChange": "Nexora can't sign in to {server} in the browser. Nothing was changed. Decline, and tell Nexora in the note if {server} gives out keys.",
   "@sesoriSetupBrowserUnavailableChange": {"description": "As sesoriSetupBrowserUnavailable, for a request to change the server's address.", "placeholders": {"server": {"type": "String", "example": "Typefully"}}},
-  "sesoriSetupRedirect": "This address leads to a different one. Nothing was added. Decline it and ask Sesori for the final address.",
+  "sesoriSetupRedirect": "This address leads to a different one. Nothing was added. Decline it and ask Nexora for the final address.",
   "@sesoriSetupRedirect": {"description": "Shown when the requested address redirects."},
-  "sesoriSetupRedirectChange": "This address leads to a different one. Nothing was changed. Decline it and ask Sesori for the final address.",
+  "sesoriSetupRedirectChange": "This address leads to a different one. Nothing was changed. Decline it and ask Nexora for the final address.",
   "@sesoriSetupRedirectChange": {"description": "As sesoriSetupRedirect, for an address change."},
   "sesoriSetupOldAddressStays": "{problem} The old address stays.",
   "@sesoriSetupOldAddressStays": {"description": "A failed try of a new address: the sentence on why, then this.", "placeholders": {"problem": {"type": "String"}}},
@@ -4239,7 +4239,7 @@
   "@sesoriQuestionsPartAnswered": {"description": "Tag on a question page in the With Sesori list that the user answered in part."},
   "sesoriTodoRefiningTag": "Refining",
   "@sesoriTodoRefiningTag": {"description": "Tag on an open To-do the user sent back to Sesori to refine, until Sesori updates it."},
-  "sesoriTodoRefineSent": "You asked Sesori to refine this",
+  "sesoriTodoRefineSent": "You asked Nexora to refine this",
   "@sesoriTodoRefineSent": {"description": "On a To-do the user sent back to refine without a note."},
   "sesoriTodoRefineSentNote": "Refine · {note}",
   "@sesoriTodoRefineSentNote": {"description": "On a To-do the user sent back to refine, with their note.", "placeholders": {"note": {"type": "String"}}},
@@ -4247,30 +4247,30 @@
   "@sesoriInboxReturnedTag": {"description": "Tag on an unread Inbox row whose snooze ended."},
   "sesoriTodoUpdatedTag": "Updated",
   "@sesoriTodoUpdatedTag": {"description": "Tag on an Inbox row Sesori changed since the user last read it."},
-  "sesoriTodoAnsweredNoReply": "Sesori updated the To-do.",
+  "sesoriTodoAnsweredNoReply": "Nexora updated the To-do.",
   "@sesoriTodoAnsweredNoReply": {"description": "Under the user's refine request, when Sesori answered by changing the To-do without a reply line."},
   "sesoriTodoOutcomeDone": "Done",
   "sesoriTodoOutcomeRejected": "Rejected",
   "@sesoriTodoOutcomeRejected": {"description": "A To-do the user rejected without a note."},
   "sesoriConnecting": "Waiting for your computer…",
   "@sesoriConnecting": {"description": "Said when something in Sesori's chat that needs the computer is tapped before the computer has answered."},
-  "sesoriChatPlaceholderSemantics": "Loading Sesori's chat",
+  "sesoriChatPlaceholderSemantics": "Loading Nexora's chat",
   "@sesoriChatPlaceholderSemantics": {"description": "Screen-reader label for the shimmering rows that stand in for Sesori's chat until it loads."},
-  "sesoriChatLoadingNote": "Sesori's chat is still loading.",
+  "sesoriChatLoadingNote": "Nexora's chat is still loading.",
   "@sesoriChatLoadingNote": {"description": "Said when the composer is tapped while Sesori's chat is still loading."},
   "sesoriComputerOfflineNote": "Your computer is offline. This works again once it's back.",
   "@sesoriComputerOfflineNote": {"description": "Said when something in Sesori's chat that needs the computer is tapped while the computer is offline."},
-  "sesoriComputerOfflineBody": "Sesori's chat picks up here once it's back.",
+  "sesoriComputerOfflineBody": "Nexora's chat picks up here once it's back.",
   "@sesoriComputerOfflineBody": {"description": "Under the offline computer's name in Sesori's chat."},
   "sesoriComputerOfflineHowToStart": "How to start it",
   "@sesoriComputerOfflineHowToStart": {"description": "Opens the steps to start the offline computer's bridge, from Sesori's chat."},
-  "sesoriUpdateTitle": "Update Sesori on this computer",
-  "sesoriUpdateBody": "This computer runs Sesori {version}. Sesori's chat needs version 2.0 or newer.",
+  "sesoriUpdateTitle": "Update Nexora on this computer",
+  "sesoriUpdateBody": "This computer runs Nexora {version}. Nexora's chat needs version 2.0 or newer.",
   "@sesoriUpdateBody": {"placeholders": {"version": {"type": "String"}}},
-  "sesoriLoadFailed": "Couldn't load Sesori from your computer.",
+  "sesoriLoadFailed": "Couldn't load Nexora from your computer.",
   "sesoriRetry": "Try again",
-  "sesoriRestartingTitle": "Sesori is restarting…",
-  "sesoriRestartingBody": "Sesori's chat comes back when the bridge on your computer starts again.",
+  "sesoriRestartingTitle": "Nexora is restarting…",
+  "sesoriRestartingBody": "Nexora's chat comes back when the bridge on your computer starts again.",
   "sesoriFirstRunReady": "Ready",
   "sesoriFirstRunNotSetUp": "Not set up",
   "sesoriFirstRunChecking": "Checking…",
@@ -4287,13 +4287,13 @@
   "sesoriFirstRunHow": "How",
   "@sesoriFirstRunHow": {"description": "Link beside a harness that is not set up; opens the harness settings that explain how to set it up."},
   "sesoriFirstRunUse": "Use",
-  "sesoriFirstRunFailed": "Couldn't start Sesori on {harness}. Try again or pick another.",
+  "sesoriFirstRunFailed": "Couldn't start Nexora on {harness}. Try again or pick another.",
   "@sesoriFirstRunFailed": {"placeholders": {"harness": {"type": "String"}}},
-  "sesoriFirstRunNone": "No AI on this computer can run Sesori yet.",
+  "sesoriFirstRunNone": "No AI on this computer can run Nexora yet.",
   "sesoriFirstRunSetUpAi": "Set up an AI",
-  "sesoriFirstRunPrivacy": "Sesori doesn't collect or store your session histories. The AI providers you choose process what your agents send them.",
+  "sesoriFirstRunPrivacy": "Nexora doesn't collect or store your session histories. The AI providers you choose process what your agents send them.",
   "@sesoriFirstRunPrivacy": {"description": "Privacy note under the AI list on Sesori's first run. Locked 2.0 privacy wording: don't reword it, and never imply that nothing leaves the user's computer."},
-  "sesoriFirstRunGreeting": "Hi, I'm Sesori.",
+  "sesoriFirstRunGreeting": "Hi, I'm Nexora.",
   "@sesoriFirstRunGreeting": {"description": "Headline of Sesori's first run, under its presence ring."},
   "sesoriFirstRunYourComputer": "your computer",
   "@sesoriFirstRunYourComputer": {"description": "Stands in for the computer's name in the first-run lines while the computer has none yet."},
@@ -4333,9 +4333,9 @@
   "sesoriFirstRunFreeLabel": "Free",
   "sesoriOpeningCardOtherIdeas": "Other ideas",
   "@sesoriOpeningCardOtherIdeas": {"description": "Unfolds the other answers to Sesori's one-tap question in its chat's opening."},
-  "sesoriOpeningCardSendFailed": "That didn't reach Sesori. Tap your answer again.",
+  "sesoriOpeningCardSendFailed": "That didn't reach Nexora. Tap your answer again.",
   "@sesoriOpeningCardSendFailed": {"description": "Under Sesori's one-tap question when the user's answer could not be sent."},
-  "sesoriOpeningCardChanged": "Sesori updated this question. Tap your answer.",
+  "sesoriOpeningCardChanged": "Nexora updated this question. Tap your answer.",
   "@sesoriOpeningCardChanged": {"description": "Under Sesori's one-tap question when Sesori changed it while it showed."},
   "sesoriOpeningCardLoadFailed": "Couldn't open this question. Tap an answer to try again.",
   "@sesoriOpeningCardLoadFailed": {"description": "Under Sesori's one-tap question when it could not be opened on the computer."},
@@ -4344,7 +4344,7 @@
   "sesoriFirstRunMoreTools": "{count, plural, =1{1 more AI tool} other{{count} more AI tools}}",
   "@sesoriFirstRunMoreTools": {"placeholders": {"count": {"type": "int"}}},
   "sesoriFirstRunOtherTitle": "Other AI tools",
-  "sesoriFirstRunOtherSubtitle": "Sesori sets up any of these on {computer}.",
+  "sesoriFirstRunOtherSubtitle": "Nexora sets up any of these on {computer}.",
   "@sesoriFirstRunOtherSubtitle": {"placeholders": {"computer": {"type": "String"}}},
   "sesoriFirstRunInstalledNeedsSignIn": "Installed · needs sign-in",
   "sesoriFirstRunFreeModelsStatus": "Free models · {status}",
@@ -4382,7 +4382,7 @@
   "sesoriFirstSetupInstalledTitle": "{harness} is installed on {computer}.",
   "@sesoriFirstSetupInstalledTitle": {"placeholders": {"harness": {"type": "String"}, "computer": {"type": "String"}}},
   "sesoriFirstSetupSignInLeft": "One step left: sign in.",
-  "sesoriFirstSetupSignInNote": "Opens {maker}'s own sign-in page. Sesori never sees your password.",
+  "sesoriFirstSetupSignInNote": "Opens {maker}'s own sign-in page. Nexora never sees your password.",
   "@sesoriFirstSetupSignInNote": {"placeholders": {"maker": {"type": "String"}}},
   "sesoriFirstSetupSignInCancelled": "The sign-in was cancelled, so nothing changed. Sign in whenever you're ready.",
   "sesoriFirstSetupSigningInTitle": "Sign in on {maker}'s page.",
@@ -4441,13 +4441,13 @@
   "sesoriFirstSetupOpenToolSettings": "Open its settings",
   "sesoriDefaultProfileName": "Main",
   "@sesoriDefaultProfileName": {"description": "Name of the first Sesori profile, created by the first run."},
-  "settingsSesoriSection": "Sesori · {profile}",
+  "settingsSesoriSection": "Nexora · {profile}",
   "@settingsSesoriSection": {"description": "Title of the Settings section for the open Sesori profile. The profile is its name.", "placeholders": {"profile": {"type": "String"}}},
-  "settingsSesoriAi": "Sesori's AI",
+  "settingsSesoriAi": "Nexora's AI",
   "@settingsSesoriAi": {"description": "Settings row opening the sheet that picks the harness, model, effort and account the open Sesori profile runs on; its value reads them, such as Claude Code · Opus 5.5 · High."},
-  "settingsSesoriAiLoadFailed": "Couldn't load Sesori's AI settings. Try again.",
+  "settingsSesoriAiLoadFailed": "Couldn't load Nexora's AI settings. Try again.",
   "@settingsSesoriAiLoadFailed": {"description": "Alert when the user taps the Sesori's AI settings row and what Sesori runs on (harness, model, account) cannot be read from the computer."},
-  "settingsSesoriNoProfile": "Open a Sesori profile to change its settings.",
+  "settingsSesoriNoProfile": "Open a Nexora profile to change its settings.",
   "@settingsSesoriNoProfile": {"description": "Shown on Settings › Check-ins or Skills while no Sesori profile is open."},
   "settingsSesoriRetry": "Retry",
   "@settingsSesoriRetry": {"description": "Button on a Sesori settings row that failed to load; loads it again."},
@@ -4461,7 +4461,7 @@
   "@settingsCheckInsMinutes": {"description": "A check-in interval shorter than an hour.", "placeholders": {"minutes": {"type": "int"}}},
   "settingsCheckInsHours": "{hours, plural, =1{1 hour} other{{hours} hours}}",
   "@settingsCheckInsHours": {"description": "A check-in interval of whole hours.", "placeholders": {"hours": {"type": "int"}}},
-  "settingsCheckInsSesoriSection": "Sesori checks in by itself",
+  "settingsCheckInsSesoriSection": "Nexora checks in by itself",
   "@settingsCheckInsSesoriSection": {"description": "Section title on Settings › Check-ins above how often and when Sesori checks in."},
   "settingsCheckInsEvery": "Every",
   "@settingsCheckInsEvery": {"description": "Row title on Settings › Check-ins; its value is how long Sesori waits between check-ins."},
@@ -4499,7 +4499,7 @@
   "@settingsCheckInsAgentPaused": {"description": "Subtitle of an agent on Settings › Check-ins that paused itself. The reason is the agent's own words.", "placeholders": {"reason": {"type": "String"}}},
   "settingsCheckInsAgentPausedByYou": "Paused by you",
   "@settingsCheckInsAgentPausedByYou": {"description": "Subtitle of an agent on Settings › Check-ins that the user paused from the app."},
-  "settingsCheckInsAgentPausedBySesori": "Paused by Sesori · {reason}",
+  "settingsCheckInsAgentPausedBySesori": "Paused by Nexora · {reason}",
   "@settingsCheckInsAgentPausedBySesori": {"description": "Subtitle of an agent on Settings › Check-ins that Sesori paused, with Sesori's reason.", "placeholders": {"reason": {"type": "String"}}},
   "settingsCheckInsAgentPausedOther": "Paused · {reason}",
   "@settingsCheckInsAgentPausedOther": {"description": "Subtitle of a paused agent on Settings › Check-ins when this app does not know who paused it.", "placeholders": {"reason": {"type": "String"}}},
@@ -4513,13 +4513,13 @@
   "@settingsSkillsTitle": {"description": "Title of the Settings page listing what Sesori and its agents learned, and of the Settings row that opens it."},
   "settingsMcpServersTitle": "MCP servers",
   "@settingsMcpServersTitle": {"description": "Settings page and row for the MCP servers the user adds in Sesori for all agents."},
-  "settingsMcpServersOlderBridge": "Update Sesori on your computer to use this",
+  "settingsMcpServersOlderBridge": "Update Nexora on your computer to use this",
   "@settingsMcpServersOlderBridge": {"description": "Subtitle of the MCP servers row, and the alert on a tap, while the computer's Sesori is too old for it."},
   "settingsMcpServersIntro": "Tools your agents can use in other services. Add a server once and sign in once, for all your agents.",
   "@settingsMcpServersIntro": {"description": "First line of Settings › MCP servers."},
   "settingsMcpServersAdd": "Add server",
   "@settingsMcpServersAdd": {"description": "Button that opens the sheet for a new MCP server, and the sheet's button that adds it."},
-  "settingsMcpServersSection": "Added in Sesori",
+  "settingsMcpServersSection": "Added in Nexora",
   "@settingsMcpServersSection": {"description": "Heading over the list of added MCP servers."},
   "settingsMcpServersFooter": "Servers you set up in Claude Code, Codex or OpenCode itself stay there, and only that tool uses them.",
   "@settingsMcpServersFooter": {"description": "Note under the list of added MCP servers."},
@@ -4599,11 +4599,11 @@
   "@settingsMcpServersKeyInvalid": {"description": "Error under the key of a new MCP server."},
   "settingsMcpServersKeyTooLong": "This key is too long to save on your computer.",
   "@settingsMcpServersKeyTooLong": {"description": "Error under the key of a new MCP server."},
-  "settingsMcpServersNoSecretStore": "Your computer has no safe place to keep a key right now, so it can only add servers without a sign-in. On a Mac or Windows computer, restart Sesori there and try again.",
+  "settingsMcpServersNoSecretStore": "Your computer has no safe place to keep a key right now, so it can only add servers without a sign-in. On a Mac or Windows computer, restart Nexora there and try again.",
   "@settingsMcpServersNoSecretStore": {"description": "Error under the key of a new MCP server on a computer whose secret store does not exist, as on Linux, or did not open."},
   "settingsMcpServersKeyNotAccepted": "{server} didn't accept this key. Nothing was added. Check it and try again.",
   "@settingsMcpServersKeyNotAccepted": {"description": "Error under the key of a new MCP server.", "placeholders": {"server": {"type": "String"}}},
-  "settingsMcpServersKeyNeeded": "{server} needs a key. If it doesn't offer one, Sesori can't use it yet.",
+  "settingsMcpServersKeyNeeded": "{server} needs a key. If it doesn't offer one, Nexora can't use it yet.",
   "@settingsMcpServersKeyNeeded": {"description": "Under the key field of a new MCP server that can only be used with a key.", "placeholders": {"server": {"type": "String"}}},
   "settingsMcpServersAccessRefused": "{server} refused access. Nothing was added. It may need a key.",
   "@settingsMcpServersAccessRefused": {"description": "Error under the key field of a new MCP server that was tried without a key.", "placeholders": {"server": {"type": "String"}}},
@@ -4617,11 +4617,11 @@
   "@settingsMcpServersNotAServer": {"description": "Error under the address of a new MCP server."},
   "settingsMcpServersServerError": "This server reported an error. Nothing was added. Try again later.",
   "@settingsMcpServersServerError": {"description": "Error under the address of a new MCP server."},
-  "settingsMcpServersTooLarge": "This server sends more than Sesori can take, so it can't be added.",
+  "settingsMcpServersTooLarge": "This server sends more than Nexora can take, so it can't be added.",
   "@settingsMcpServersTooLarge": {"description": "Error under the address of a new MCP server."},
-  "settingsMcpServersCompressed": "This server only sends compressed answers, which Sesori can't read. It can't be added.",
+  "settingsMcpServersCompressed": "This server only sends compressed answers, which Nexora can't read. It can't be added.",
   "@settingsMcpServersCompressed": {"description": "Error under the address of a new MCP server."},
-  "settingsMcpServersStopped": "Sesori stopped before the server was added. Try again.",
+  "settingsMcpServersStopped": "Nexora stopped before the server was added. Try again.",
   "@settingsMcpServersStopped": {"description": "Shown when the computer stopped trying a new MCP server by itself."},
   "settingsMcpServersNotAdded": "The server wasn't added. Try again.",
   "@settingsMcpServersNotAdded": {"description": "Shown when a new MCP server was not added for a reason this app does not know."},
@@ -4709,15 +4709,15 @@
   "settingsSecretsEmptyTitle": "No secrets yet",
   "settingsSecretsEmptyBody": "When an agent asks you for a key or a login, it shows up here. You can remove it at any time.",
   "settingsSecretsLoadFailed": "Couldn't load the secrets",
-  "settingsSecretsNeedBridgeUpdate": "Update Sesori on your computer to manage secrets.",
+  "settingsSecretsNeedBridgeUpdate": "Update Nexora on your computer to manage secrets.",
   "settingsSecretsChangeFailed": "Couldn't reach your computer. Try again.",
-  "settingsSkillsEveryone": "Everyone · Sesori and all agents",
+  "settingsSkillsEveryone": "Everyone · Nexora and all agents",
   "@settingsSkillsEveryone": {"description": "Section title on Settings › Skills for skills every agent and Sesori load."},
-  "settingsSkillsSesoriOnly": "Sesori only",
+  "settingsSkillsSesoriOnly": "Nexora only",
   "@settingsSkillsSesoriOnly": {"description": "Section title on Settings › Skills for skills only Sesori loads."},
   "settingsSkillsAgents": "Agents",
   "@settingsSkillsAgents": {"description": "Section title on Settings › Skills for the skills each agent loads."},
-  "settingsSkillsLearnedBySesori": "Learned by Sesori · {day}",
+  "settingsSkillsLearnedBySesori": "Learned by Nexora · {day}",
   "@settingsSkillsLearnedBySesori": {"description": "Subtitle of a skill Sesori wrote. The day is a date such as '2 Dec' or 'Today'.", "placeholders": {"day": {"type": "String"}}},
   "settingsSkillsLearnedByAgent": "Learned by {agent} · {day}",
   "@settingsSkillsLearnedByAgent": {"description": "Subtitle of a skill an agent wrote. The agent is its name; the day is a date such as '2 Dec' or 'Today'.", "placeholders": {"agent": {"type": "String"}, "day": {"type": "String"}}},
@@ -4727,7 +4727,7 @@
   "@settingsSkillsAgentCount": {"description": "Title of an agent's row on Settings › Skills.", "placeholders": {"agent": {"type": "String"}, "count": {"type": "int"}}},
   "settingsSkillsAgentNewest": "Newest: {skill} · {day}",
   "@settingsSkillsAgentNewest": {"description": "Subtitle of an agent's row on Settings › Skills: its newest skill and the day it was learned.", "placeholders": {"skill": {"type": "String"}, "day": {"type": "String"}}},
-  "settingsSkillsEmpty": "What Sesori and its agents learn shows here.",
+  "settingsSkillsEmpty": "What Nexora and its agents learn shows here.",
   "@settingsSkillsEmpty": {"description": "Shown on Settings › Skills while the profile has no skills."},
   "settingsSupportReportIssue": "Report an issue",
   "@settingsSupportReportIssue": {"description": "Settings Support row that opens the issue report editor"},
@@ -4769,13 +4769,13 @@
   "@issueReportContactEmailLabel": {"description": "Label of the optional address field under the ticked email permission, shown only when the account has no address"},
   "issueReportContactEmailHelp": "Your account has no email address, so we can only answer if you add one here.",
   "@issueReportContactEmailHelp": {"description": "Line under the address field saying why it is there"},
-  "issueReportAccountNote": "Your report goes to the Sesori team with your account.",
+  "issueReportAccountNote": "Your report goes to the Nexora team with your account.",
   "@issueReportAccountNote": {"description": "Note above the issue report's Send button"},
   "issueReportSend": "Send",
   "@issueReportSend": {"description": "Button that sends the issue report, on the editor and on its confirmation"},
   "issueReportConfirmTitle": "Send this report?",
   "@issueReportConfirmTitle": {"description": "Title of the confirmation showing the exact issue report payload"},
-  "issueReportConfirmIntro": "This is exactly what the Sesori team gets. Known paths, names and secrets are replaced with placeholders.",
+  "issueReportConfirmIntro": "This is exactly what the Nexora team gets. Known paths, names and secrets are replaced with placeholders.",
   "@issueReportConfirmIntro": {"description": "Intro of the issue report confirmation"},
   "issueReportConfirmPlatform": "Platform",
   "@issueReportConfirmPlatform": {"description": "Label of the device platform on the issue report confirmation"},
@@ -4801,7 +4801,7 @@
   "@issueReportFailedServerError": {"description": "Shown under the issue report editor when the server answered the send with an error other than a rate limit or a refused report, such as a 404 or a 5xx. The draft is kept."},
   "issueReportSentTitle": "Report sent",
   "@issueReportSentTitle": {"description": "Heading shown after an issue report was sent"},
-  "issueReportSentBody": "Thank you. The Sesori team reads every report.",
+  "issueReportSentBody": "Thank you. The Nexora team reads every report.",
   "@issueReportSentBody": {"description": "Text shown after an issue report was sent"},
   "issueReportDone": "Done",
   "@issueReportDone": {"description": "Button that closes the editor after an issue report was sent"},
@@ -4897,7 +4897,7 @@
   "@sesoriNotificationAskContinue": {"description": "The only button of the notifications sheet; the system's permission prompt follows."},
   "sesoriHomeSearch": "Search",
   "@sesoriHomeSearch": {
-    "description": "First row of the three-dot menu in the phone's Sesori home header, and the tooltip of the button in Sesori's toolbar on the computer. Opens the search over the messages of Sesori's chat."
+    "description": "First row of the three-dot menu in the phone's Nexora home header, and the tooltip of the button in Nexora's toolbar on the computer. Opens the search over the messages of Nexora's chat."
   },
   "sesoriVoice": "Talk by voice",
   "@sesoriVoice": {"description": "Label of the Sesori home header button that opens the developer-only Omnio voice conversation."},
@@ -4905,7 +4905,7 @@
   "@settingsSectionDeveloper": {"description": "Settings section with developer-only test switches, shown only to allowlisted accounts."},
   "settingsVoiceOmnioTitle": "Omnio voice test",
   "@settingsVoiceOmnioTitle": {"description": "Developer settings switch that shows the voice button on the Sesori home."},
-  "settingsVoiceOmnioSubtitle": "Talk to Sesori by voice through Soniox Omnio",
+  "settingsVoiceOmnioSubtitle": "Talk to Nexora by voice through Soniox Omnio",
   "@settingsVoiceOmnioSubtitle": {"description": "Explains the developer Omnio voice test switch."},
   "omnioVoiceTitle": "Voice",
   "@omnioVoiceTitle": {"description": "Title of the developer-only Omnio voice conversation sheet."},
@@ -4941,7 +4941,7 @@
   "@omnioVoiceStopUnconfirmed": {"description": "Omnio voice sheet when the user stopped but Omnio never confirmed, so the app closed the connection."},
   "omnioVoiceConnectionLost": "The connection to Omnio dropped.",
   "@omnioVoiceConnectionLost": {"description": "Omnio voice sheet when the connection closed without Omnio saying why."},
-  "omnioVoiceEndedBackgrounded": "The call ended when Sesori left the screen.",
+  "omnioVoiceEndedBackgrounded": "The call ended when Nexora left the screen.",
   "@omnioVoiceEndedBackgrounded": {"description": "Omnio voice sheet when the call ended because the app went to the background."},
   "omnioVoiceReadyTimeout": "Omnio didn't get ready in time.",
   "@omnioVoiceReadyTimeout": {"description": "Omnio voice sheet when the connection opened but Omnio never became ready."},

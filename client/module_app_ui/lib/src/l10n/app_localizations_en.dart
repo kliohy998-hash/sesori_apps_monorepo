@@ -13,7 +13,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sessionDetailHarnessLegacyWarning => 'Update your bridge to check harness availability.';
 
   @override
-  String get appTitle => 'Sesori Mobile';
+  String get appTitle => 'Nexora Mobile';
 
   @override
   String get connectErrorUnexpectedFormat => 'Unexpected response format';
@@ -56,11 +56,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get desktopFileAccessUnknown => 'Access could not be confirmed';
 
   @override
-  String get desktopFileAccessStepsTurnOnInList => 'Turn on Sesori in the list. Not there? Press + and choose it.';
+  String get desktopFileAccessStepsTurnOnInList => 'Turn on Nexora in the list. Not there? Press + and choose it.';
 
   @override
   String get desktopFileAccessStepsAddByHand =>
-      'Choose Full Disk Access, press + under the list and choose Sesori, then “Bypass System Protections”. The red warning is macOS\'s normal one.';
+      'Choose Full Disk Access, press + under the list and choose Nexora, then “Bypass System Protections”. The red warning is macOS\'s normal one.';
 
   @override
   String get desktopFileAccessSetupTitle => 'Keep agents going while you\'re away';
@@ -74,13 +74,13 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get desktopFileAccessSetupStepTurnOn =>
-      'Turn on Sesori. Not in the list? Press + and choose it. macOS may ask for your password.';
+      'Turn on Nexora. Not in the list? Press + and choose it. macOS may ask for your password.';
 
   @override
-  String get desktopFileAccessSetupStepReturn => 'Come back here. Sesori notices on its own.';
+  String get desktopFileAccessSetupStepReturn => 'Come back here. Nexora notices on its own.';
 
   @override
-  String get desktopFileAccessSetupStepAdd => 'Press + under the list and choose Sesori in Applications.';
+  String get desktopFileAccessSetupStepAdd => 'Press + under the list and choose Nexora in Applications.';
 
   @override
   String get desktopFileAccessSetupStepBypass =>
@@ -88,10 +88,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get desktopFileAccessSetupStepPasswordReturn =>
-      'Enter your password and come back here. Sesori notices on its own.';
+      'Enter your password and come back here. Nexora notices on its own.';
 
   @override
-  String get desktopFileAccessSetupWaiting => 'Waiting for Full Disk Access. Sesori continues by itself once it\'s on.';
+  String get desktopFileAccessSetupWaiting => 'Waiting for Full Disk Access. Nexora continues by itself once it\'s on.';
 
   @override
   String get desktopFileAccessSetupLater => 'You can turn it on later in Settings › Bridge.';
@@ -145,7 +145,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get desktopBridgeTakeOver => 'Take over';
 
   @override
-  String get desktopBridgeLoginRequired => 'Your Sesori account is required before the local bridge can start.';
+  String get desktopBridgeLoginRequired => 'Your Nexora account is required before the local bridge can start.';
 
   @override
   String get desktopBridgeOffMessageWaits => 'This computer\'s bridge is off, so your message is waiting.';
@@ -181,11 +181,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get desktopSettingsStartup => 'Startup';
 
   @override
-  String get desktopSettingsLaunchAtLogin => 'Launch Sesori at login';
+  String get desktopSettingsLaunchAtLogin => 'Launch Nexora at login';
 
   @override
   String get desktopSettingsLaunchAtLoginDescription =>
-      'Start Sesori in the background when you sign in to this computer.';
+      'Start Nexora in the background when you sign in to this computer.';
 
   @override
   String get desktopUpdatesTitle => 'Desktop updates';
@@ -222,14 +222,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get desktopUpdatesCheckPackageDescription =>
-      'Your system\'s software updater installs new versions from Sesori\'s signed repository.';
+      'Your system\'s software updater installs new versions from Nexora\'s signed repository.';
 
   @override
   String get desktopUpdatesRestart => 'Restart to update';
 
   @override
   String desktopUpdatesRestartDescription(String version) {
-    return 'Version $version is ready. Restart Sesori to start using it.';
+    return 'Version $version is ready. Restart Nexora to start using it.';
   }
 
   @override
@@ -242,10 +242,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get desktopUpdatesRestartLockedLaunchAtLogin => 'Wait for the launch at login change to finish, then restart.';
 
   @override
-  String get desktopUpdatesRestartLockedQuitting => 'Sesori is already quitting.';
+  String get desktopUpdatesRestartLockedQuitting => 'Nexora is already quitting.';
 
   @override
-  String get desktopUpdatesRestartLockedRestarting => 'Already restarting. Sesori reopens on its own.';
+  String get desktopUpdatesRestartLockedRestarting => 'Already restarting. Nexora reopens on its own.';
 
   @override
   String desktopUpdatesRestartStopping(int count) {
@@ -264,21 +264,21 @@ class AppLocalizationsEn extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'They continue after the restart. Then Sesori installs $version and reopens.',
-      one: 'It continues after the restart. Then Sesori installs $version and reopens.',
-      zero: 'Sesori closes and reopens with version $version.',
+      other: 'They continue after the restart. Then Nexora installs $version and reopens.',
+      one: 'It continues after the restart. Then Nexora installs $version and reopens.',
+      zero: 'Nexora closes and reopens with version $version.',
     );
     return '$_temp0';
   }
 
   @override
   String desktopUpdatedStartingBridge(String version) {
-    return 'Updated to Sesori $version · Starting the bridge…';
+    return 'Updated to Nexora $version · Starting the bridge…';
   }
 
   @override
   String desktopUpdated(String version) {
-    return 'Updated to Sesori $version';
+    return 'Updated to Nexora $version';
   }
 
   @override
@@ -357,14 +357,14 @@ class AppLocalizationsEn extends AppLocalizations {
   String get projectsOnboardingConnectLabel => 'Connect your computer';
 
   @override
-  String get projectsOnboardingConnectHeadline => 'Open Sesori';
+  String get projectsOnboardingConnectHeadline => 'Open Nexora';
 
   @override
   String get projectsOnboardingConnectHeadlineRest => 'on your computer.';
 
   @override
   String get projectsOnboardingConnectBody =>
-      'Get Sesori Desktop for macOS or Linux and sign in there with this same account. This phone finds it on its own, with no codes.';
+      'Get Nexora Desktop for macOS or Linux and sign in there with this same account. This phone finds it on its own, with no codes.';
 
   @override
   String projectsOnboardingSignedInAs(String email, String provider) {
@@ -391,7 +391,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get projectsOnboardingStillWaitingOpen =>
-      'Sesori Desktop is open on your computer, or the terminal command is running.';
+      'Nexora Desktop is open on your computer, or the terminal command is running.';
 
   @override
   String projectsOnboardingStillWaitingAccount(String provider) {
@@ -405,7 +405,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get projectsOnboardingStillWaitingRefresh => 'Pull down here to check again.';
 
   @override
-  String get projectsOnboardingDesktopTitle => 'Get Sesori Desktop';
+  String get projectsOnboardingDesktopTitle => 'Get Nexora Desktop';
 
   @override
   String get projectsOnboardingDesktopBody =>
@@ -461,7 +461,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get projectsOnboardingInstallStepTitle => 'Install the bridge';
 
   @override
-  String get projectsOnboardingInstallStepInfo => 'This adds the Sesori bridge command to your machine.';
+  String get projectsOnboardingInstallStepInfo => 'This adds the Nexora bridge command to your machine.';
 
   @override
   String get projectsOnboardingStartStepTitle => 'Start the bridge';
@@ -470,7 +470,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get projectsOnboardingStartStepNewWindow => 'Open a new terminal window, then run:';
 
   @override
-  String get projectsOnboardingStartStepInfo => 'Leave it running while you use Sesori from your phone.';
+  String get projectsOnboardingStartStepInfo => 'Leave it running while you use Nexora from your phone.';
 
   @override
   String get projectsOnboardingStepInfoSemantics => 'More information';
@@ -618,7 +618,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String computersRemoveOnlineHint(String name) {
-    return 'Quit Sesori on $name to remove it';
+    return 'Quit Nexora on $name to remove it';
   }
 
   @override
@@ -628,7 +628,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get computersRemoveMessage =>
-      'It disappears from every device. Starting Sesori on it signs it back in as a new computer.';
+      'It disappears from every device. Starting Nexora on it signs it back in as a new computer.';
 
   @override
   String get computersRemoveCancel => 'Cancel';
@@ -659,18 +659,18 @@ class AppLocalizationsEn extends AppLocalizations {
   String get projectsBridgeOfflineInstallOptions => 'Install options';
 
   @override
-  String get projectsBridgeOfflineReinstallDesktop => 'Reinstall Sesori Desktop';
+  String get projectsBridgeOfflineReinstallDesktop => 'Reinstall Nexora Desktop';
 
   @override
   String get projectsBridgeOfflineStartBridge => 'Make sure the Bridge is running';
 
   @override
   String projectsBridgeOfflineOpenDesktop(String name) {
-    return 'Open Sesori Desktop on $name.';
+    return 'Open Nexora Desktop on $name.';
   }
 
   @override
-  String get projectsBridgeOfflineDesktopOption => 'Sesori Desktop: open the app.';
+  String get projectsBridgeOfflineDesktopOption => 'Nexora Desktop: open the app.';
 
   @override
   String get projectsBridgeOfflineTerminalOption => 'Terminal:';
@@ -679,7 +679,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get projectsDesktopStartBridge => 'Start the bridge';
 
   @override
-  String get projectsDesktopStartBridgeInfo => 'Start the local bridge to load your projects and sessions in Sesori.';
+  String get projectsDesktopStartBridgeInfo => 'Start the local bridge to load your projects and sessions in Nexora.';
 
   @override
   String get projectsDesktopRemoteOfflineInfo =>
@@ -687,11 +687,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get projectsDesktopRemoteOfflineOpenDesktop =>
-      'Open Sesori Desktop on that computer to load its projects and sessions here.';
+      'Open Nexora Desktop on that computer to load its projects and sessions here.';
 
   @override
   String get projectsDesktopRemoteOfflineUnknownKind =>
-      'Open Sesori Desktop or start the bridge on that computer to load its projects and sessions here.';
+      'Open Nexora Desktop or start the bridge on that computer to load its projects and sessions here.';
 
   @override
   String get projectsDesktopBridgeStillStarting => 'Still starting this computer\'s bridge…';
@@ -711,10 +711,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get connectionLostReconnect => 'Reconnect';
 
   @override
-  String get connectionRefused => 'Sesori couldn\'t connect securely to your computer.';
+  String get connectionRefused => 'Nexora couldn\'t connect securely to your computer.';
 
   @override
-  String get connectionRefusedNeedsUpdate => 'Update Sesori on your computer, then reconnect.';
+  String get connectionRefusedNeedsUpdate => 'Update Nexora on your computer, then reconnect.';
 
   @override
   String get connectionReconnectingTitle => 'Reconnecting…';
@@ -732,7 +732,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String connectionRestartSlowDesktop(String computerName) {
-    return 'If Sesori Desktop doesn\'t come back, open it on $computerName.';
+    return 'If Nexora Desktop doesn\'t come back, open it on $computerName.';
   }
 
   @override
@@ -747,7 +747,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String connectionRestartNotBackDesktop(String computerName) {
-    return 'The app can\'t see why from here. Open Sesori Desktop on $computerName to check.';
+    return 'The app can\'t see why from here. Open Nexora Desktop on $computerName to check.';
   }
 
   @override
@@ -757,7 +757,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String connectionRestartNotBackDesktopShort(String computerName) {
-    return '$computerName hasn\'t come back since the restart. Open Sesori Desktop there to check.';
+    return '$computerName hasn\'t come back since the restart. Open Nexora Desktop there to check.';
   }
 
   @override
@@ -796,7 +796,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String settingsDesktopRestartReady(String version) {
-    return 'Sesori Desktop $version is ready';
+    return 'Nexora Desktop $version is ready';
   }
 
   @override
@@ -809,7 +809,7 @@ class AppLocalizationsEn extends AppLocalizations {
       locale: localeName,
       other: 'Stopping $count agents…',
       one: 'Stopping 1 agent…',
-      zero: 'Restarting Sesori Desktop…',
+      zero: 'Restarting Nexora Desktop…',
     );
     return '$_temp0';
   }
@@ -831,16 +831,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsDesktopRestartCancel => 'Cancel';
 
   @override
-  String get settingsDesktopRestartSheetTitle => 'Restart Sesori Desktop?';
+  String get settingsDesktopRestartSheetTitle => 'Restart Nexora Desktop?';
 
   @override
   String settingsDesktopRestartSheetReady(String version) {
-    return 'Sesori Desktop $version is downloaded and ready to install.';
+    return 'Nexora Desktop $version is downloaded and ready to install.';
   }
 
   @override
   String settingsDesktopRestartSheetScheduled(String version) {
-    return 'Sesori Desktop restarts into $version once no session has run for 15 minutes.';
+    return 'Nexora Desktop restarts into $version once no session has run for 15 minutes.';
   }
 
   @override
@@ -874,11 +874,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsDesktopRestartSheetClose => 'Close';
 
   @override
-  String get settingsDesktopRestartFailed => 'Couldn\'t reach Sesori Desktop. Try again.';
+  String get settingsDesktopRestartFailed => 'Couldn\'t reach Nexora Desktop. Try again.';
 
   @override
   String settingsDesktopRestartNotRestarted(String computerName) {
-    return 'Sesori Desktop didn\'t restart. Try again, or restart it on $computerName.';
+    return 'Nexora Desktop didn\'t restart. Try again, or restart it on $computerName.';
   }
 
   @override
@@ -898,7 +898,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String settingsHostUpdateInstalled(String version) {
-    return 'Sesori Bridge $version installed · Restart the bridge on that computer to finish';
+    return 'Nexora Bridge $version installed · Restart the bridge on that computer to finish';
   }
 
   @override
@@ -906,7 +906,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get settingsHostUpdateNeedsActionOnComputer =>
-      'Installing this update needs a password on that Mac. Choose Check for updates in Sesori there.';
+      'Installing this update needs a password on that Mac. Choose Check for updates in Nexora there.';
 
   @override
   String get settingsHostUpdateDevelopmentBuild => 'This is a development build, so it doesn\'t update itself';
@@ -943,11 +943,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsHostUpdateCheckFailed => 'Couldn\'t reach that computer. Try again.';
 
   @override
-  String get settingsHostRestartSheetTitle => 'Restart Sesori Bridge';
+  String get settingsHostRestartSheetTitle => 'Restart Nexora Bridge';
 
   @override
   String settingsHostRestartSheetIntro(String version, String computerName) {
-    return 'Sesori Bridge $version is installed on $computerName. It starts the next time the bridge restarts. Sessions running on that computer stop when it restarts.';
+    return 'Nexora Bridge $version is installed on $computerName. It starts the next time the bridge restarts. Sessions running on that computer stop when it restarts.';
   }
 
   @override
@@ -961,12 +961,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String settingsHostUpdateInstalledRestartable(String version) {
-    return 'Sesori Bridge $version installed · Restart to update';
+    return 'Nexora Bridge $version installed · Restart to update';
   }
 
   @override
   String settingsHostRestartSheetRestartableIntro(String version, String computerName) {
-    return 'Sesori Bridge $version is installed on $computerName. Restarting stops the sessions running there, and systemd starts the bridge again on the new version.';
+    return 'Nexora Bridge $version is installed on $computerName. Restarting stops the sessions running there, and systemd starts the bridge again on the new version.';
   }
 
   @override
@@ -988,11 +988,11 @@ class AppLocalizationsEn extends AppLocalizations {
       'This bridge can\'t restart from here any more. Restart it on that computer.';
 
   @override
-  String get settingsHostRestartStopping => 'Restarting Sesori Bridge…';
+  String get settingsHostRestartStopping => 'Restarting Nexora Bridge…';
 
   @override
   String settingsHostRestartStarting(String version) {
-    return 'Starting Sesori Bridge $version…';
+    return 'Starting Nexora Bridge $version…';
   }
 
   @override
@@ -1007,7 +1007,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsDesktopRestartUpdateGone => 'This update is no longer ready to install.';
 
   @override
-  String get settingsUpdateReadySemantics => 'Settings, a Sesori Desktop update is ready';
+  String get settingsUpdateReadySemantics => 'Settings, a Nexora Desktop update is ready';
 
   @override
   String get settingsSectionAccount => 'Account';
@@ -1026,7 +1026,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get settingsYoloDescription =>
-      'Approves tool permissions in sessions started outside Sesori, unless a session is set to ask. Sesori and its agents automatically approve tool permissions regardless of this setting.';
+      'Approves tool permissions in sessions started outside Nexora, unless a session is set to ask. Nexora and its agents automatically approve tool permissions regardless of this setting.';
 
   @override
   String get settingsYoloUnsupported => 'Update the connected bridge to configure this setting.';
@@ -1132,11 +1132,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get harnessManagementIdleTimeout => 'Idle timeout';
 
   @override
-  String get harnessManagementExternalTitle => 'Managed outside Sesori';
+  String get harnessManagementExternalTitle => 'Managed outside Nexora';
 
   @override
   String get harnessManagementExternalDescription =>
-      'This harness process is controlled externally. Sesori will not start, stop, restart, or suspend it.';
+      'This harness process is controlled externally. Nexora will not start, stop, restart, or suspend it.';
 
   @override
   String get harnessManagementDefaultTimeoutDialogTitle => 'Set default idle timeout';
@@ -1214,7 +1214,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get harnessAuthenticationSecurityDescription =>
-      'Only continue if you started this login. Sesori will open the harness provider\'s secure website; verify the address before entering the code.';
+      'Only continue if you started this login. Nexora will open the harness provider\'s secure website; verify the address before entering the code.';
 
   @override
   String get harnessAuthenticationSecuritySemantics =>
@@ -1222,7 +1222,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get harnessAuthenticationBrowserInstructions =>
-      'Only continue if you started this login. Verify the provider\'s website address before signing in. Sesori will return automatically when authorization finishes.';
+      'Only continue if you started this login. Verify the provider\'s website address before signing in. Nexora will return automatically when authorization finishes.';
 
   @override
   String get harnessAuthenticationPreparing => 'Preparing sign-in…';
@@ -1236,7 +1236,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get harnessAuthenticationWaitingForBrowser =>
-      'Complete sign-in in the provider page. Sesori will return automatically.';
+      'Complete sign-in in the provider page. Nexora will return automatically.';
 
   @override
   String get harnessAuthenticationFinalizing => 'Finishing sign-in with the bridge…';
@@ -1302,7 +1302,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get harnessAuthenticationUnsupported => 'Update the connected bridge to log in from this device.';
 
   @override
-  String get harnessAuthenticationUpdateRequired => 'Update Sesori to continue this harness login.';
+  String get harnessAuthenticationUpdateRequired => 'Update Nexora to continue this harness login.';
 
   @override
   String get harnessAuthenticationConflict =>
@@ -1332,7 +1332,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String harnessAuthenticationPastedCodeInstructions(String harnessName) {
-    return 'Only continue if you started this login. Sesori will sign $harnessName on the connected computer into your account. Open the sign-in page, verify its address, approve access, then paste the code shown after approval.';
+    return 'Only continue if you started this login. Nexora will sign $harnessName on the connected computer into your account. Open the sign-in page, verify its address, approve access, then paste the code shown after approval.';
   }
 
   @override
@@ -1495,7 +1495,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsSectionPreferences => 'Preferences';
 
   @override
-  String get settingsDefaultInputDescription => 'Choose how you default talk to Sesori.';
+  String get settingsDefaultInputDescription => 'Choose how you default talk to Nexora.';
 
   @override
   String get settingsDefaultInputTitle => 'Default input';
@@ -1507,7 +1507,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsDefaultInputText => 'Text';
 
   @override
-  String get settingsDefaultInputTextPreview => 'Ask Sesori';
+  String get settingsDefaultInputTextPreview => 'Ask Nexora';
 
   @override
   String get settingsSectionSupport => 'Support';
@@ -1528,7 +1528,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get founderCallTitle => 'Talk to the CEO';
 
   @override
-  String get founderCallMessage => 'Got 15 minutes? Tell me what you need from Sesori.';
+  String get founderCallMessage => 'Got 15 minutes? Tell me what you need from Nexora.';
 
   @override
   String get founderCallBook => 'Book a call';
@@ -1543,13 +1543,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get founderCallClose => 'Close invitation';
 
   @override
-  String get settingsRateSesori => 'Rate Sesori';
+  String get settingsRateSesori => 'Rate Nexora';
 
   @override
-  String get settingsRateSesoriSubtitle => 'Tell us how Sesori feels';
+  String get settingsRateSesoriSubtitle => 'Tell us how Nexora feels';
 
   @override
-  String get feedbackRatingTitle => 'Are you enjoying Sesori?';
+  String get feedbackRatingTitle => 'Are you enjoying Nexora?';
 
   @override
   String get feedbackLove => 'Yes, love it!';
@@ -1564,7 +1564,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get feedbackReviewTitle => 'Thanks! Leave a review?';
 
   @override
-  String get feedbackReviewBody => 'It takes a minute and helps other developers find Sesori.';
+  String get feedbackReviewBody => 'It takes a minute and helps other developers find Nexora.';
 
   @override
   String get feedbackLeaveReview => 'Leave a review';
@@ -1591,7 +1591,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get feedbackMessageHint => 'Example: Hard to navigate';
 
   @override
-  String get feedbackRecipient => 'Sent privately to the Sesori team.';
+  String get feedbackRecipient => 'Sent privately to the Nexora team.';
 
   @override
   String get feedbackSend => 'Send feedback';
@@ -1630,13 +1630,13 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get settingsPrivacyNote =>
-      'Sesori doesn\'t collect or store your session histories. The AI providers you choose process what your agents send them.';
+      'Nexora doesn\'t collect or store your session histories. The AI providers you choose process what your agents send them.';
 
   @override
   String get legalDocumentRetry => 'Retry';
 
   @override
-  String get startupProblemMessage => 'Sesori couldn\'t finish starting.';
+  String get startupProblemMessage => 'Nexora couldn\'t finish starting.';
 
   @override
   String get startupProblemRetry => 'Retry';
@@ -1645,7 +1645,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsClose => 'Close settings';
 
   @override
-  String get settingsAppName => 'Sesori';
+  String get settingsAppName => 'Nexora';
 
   @override
   String settingsVersion(String version, String buildNumber) {
@@ -1693,7 +1693,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get notificationCategorySystemUpdate => 'System updates';
 
   @override
-  String get notificationSectionSesori => 'Sesori';
+  String get notificationSectionSesori => 'Nexora';
 
   @override
   String get notificationInboxThreshold => 'Questions and To-dos';
@@ -1732,7 +1732,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get notificationAgentUrgentDescription => 'When an agent sees something critical that can\'t wait';
 
   @override
-  String get notificationPermissionOffTitle => 'Notifications are off for Sesori';
+  String get notificationPermissionOffTitle => 'Notifications are off for Nexora';
 
   @override
   String get notificationPermissionOffDescription =>
@@ -1760,20 +1760,20 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sessionDetailAutomation => 'Automation';
 
   @override
-  String get sessionDetailSesoriAutomation => 'Sesori Automation';
+  String get sessionDetailSesoriAutomation => 'Nexora Automation';
 
   @override
   String sesoriTalkToSesori(String names) {
-    return '$names messaged Sesori';
+    return '$names messaged Nexora';
   }
 
   @override
   String sesoriTalkFromSesori(String names) {
-    return 'Sesori messaged $names';
+    return 'Nexora messaged $names';
   }
 
   @override
-  String get sesoriTalkFromSesoriToAgent => 'Sesori messaged an agent';
+  String get sesoriTalkFromSesoriToAgent => 'Nexora messaged an agent';
 
   @override
   String sesoriTalkNamesPair(String first, String second) {
@@ -1798,12 +1798,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String agentMessageFromSesori(String agentName) {
-    return 'Sesori → $agentName';
+    return 'Nexora → $agentName';
   }
 
   @override
   String agentMessageToSesori(String agentName) {
-    return '$agentName → Sesori';
+    return '$agentName → Nexora';
   }
 
   @override
@@ -1823,7 +1823,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get sesoriTalkSesori => 'Sesori';
+  String get sesoriTalkSesori => 'Nexora';
 
   @override
   String get sesoriTalkSending => 'Sending a message…';
@@ -1835,7 +1835,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sesoriTalkNotSent => 'Couldn\'t send a message';
 
   @override
-  String get sesoriNoticeCheckIn => 'Sesori checked in on its own';
+  String get sesoriNoticeCheckIn => 'Nexora checked in on its own';
 
   @override
   String sesoriNoticeDutyFired(String dutyName) {
@@ -1870,7 +1870,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get sesoriNoticePagesAnswered => 'Your answers went to Sesori';
+  String get sesoriNoticePagesAnswered => 'Your answers went to Nexora';
 
   @override
   String sesoriNoticeTodoQuestion(String title) {
@@ -1889,7 +1889,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sesoriNoticeDutyScriptFailing => 'A duty\'s script keeps failing';
 
   @override
-  String get sesoriSkillShared => 'Sesori shared a skill with everyone';
+  String get sesoriSkillShared => 'Nexora shared a skill with everyone';
 
   @override
   String sesoriSkillSharedBody(String skillName) {
@@ -1913,12 +1913,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String sesoriHarnessSet(String harnessName) {
-    return 'Sesori now runs on $harnessName';
+    return 'Nexora now runs on $harnessName';
   }
 
   @override
   String sesoriRestarted(String harnessName) {
-    return 'Sesori restarted on $harnessName';
+    return 'Nexora restarted on $harnessName';
   }
 
   @override
@@ -2089,11 +2089,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get sessionDetailStopNotAcceptedBackgroundMessage =>
-      'Sesori couldn’t verify whether background work finished, so it didn’t stop this session. Restart the harness, then try again.';
+      'Nexora couldn’t verify whether background work finished, so it didn’t stop this session. Restart the harness, then try again.';
 
   @override
   String get sessionDetailStopNotAcceptedGenericMessage =>
-      'Sesori couldn’t safely stop this session. Restart the harness, then try again.';
+      'Nexora couldn’t safely stop this session. Restart the harness, then try again.';
 
   @override
   String get sessionDetailStopNotAcceptedSubAgentMessage =>
@@ -2101,7 +2101,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String sessionDetailStopNotAcceptedUnconfirmedMessage(String harness) {
-    return '$harness is still working on a turn from before Sesori restarted, and it didn’t confirm the stop. Try again, or wait for it to finish.';
+    return '$harness is still working on a turn from before Nexora restarted, and it didn’t confirm the stop. Try again, or wait for it to finish.';
   }
 
   @override
@@ -2181,7 +2181,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sesoriToolMessagedAnAgent => 'Messaged an agent';
 
   @override
-  String get sesoriToolMessagedSesori => 'Messaged Sesori';
+  String get sesoriToolMessagedSesori => 'Messaged Nexora';
 
   @override
   String get sesoriToolSentPage => 'Sent a page';
@@ -2230,12 +2230,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String sesoriToolCalling(String tool) {
-    return 'Sesori › $tool';
+    return 'Nexora › $tool';
   }
 
   @override
   String sesoriToolUsed(String tool) {
-    return 'Used Sesori: $tool';
+    return 'Used Nexora: $tool';
   }
 
   @override
@@ -2791,11 +2791,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get sessionDetailSendFailedSessionOpenElsewhere =>
-      'This session is open in another app on your computer, so Sesori can’t write to it. Quit that app, then retry.';
+      'This session is open in another app on your computer, so Nexora can’t write to it. Quit that app, then retry.';
 
   @override
   String sessionDetailSendFailedSessionOpenInHarness(String harnessName) {
-    return 'This session is open in another $harnessName app on your computer, so Sesori can’t write to it. Quit that app, then retry.';
+    return 'This session is open in another $harnessName app on your computer, so Nexora can’t write to it. Quit that app, then retry.';
   }
 
   @override
@@ -2967,7 +2967,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sessionListDeleteConfirmCancel => 'Cancel';
 
   @override
-  String get loginLabel => 'Welcome to Sesori';
+  String get loginLabel => 'Welcome to Nexora';
 
   @override
   String get loginHeadlineLead => 'Your computer\'s AI,';
@@ -2977,7 +2977,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get loginBody =>
-      'Sesori runs AI agents on your Mac, Linux or Windows computer, using Claude Code, Codex or another AI tool you have. You\'ll connect it next.';
+      'Nexora runs AI agents on your Mac, Linux or Windows computer, using Claude Code, Codex or another AI tool you have. You\'ll connect it next.';
 
   @override
   String get loginAgreementText =>
@@ -3038,7 +3038,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get loginTooManyTries => 'Too many tries. Wait a minute and try again.';
 
   @override
-  String get loginServerUnreachable => 'Couldn\'t reach Sesori. Check your connection and try again.';
+  String get loginServerUnreachable => 'Couldn\'t reach Nexora. Check your connection and try again.';
 
   @override
   String get loginAuthenticating => 'Signing in...';
@@ -3362,11 +3362,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get diffPermissionAlwaysHint =>
-      'What counts as matching depends on the harness, and Sesori can\'t show its exact rule. You can change it in the harness\'s own settings.';
+      'What counts as matching depends on the harness, and Nexora can\'t show its exact rule. You can change it in the harness\'s own settings.';
 
   @override
   String diffPermissionAlwaysHintNamed(String harness) {
-    return 'What counts as matching depends on $harness, and Sesori can\'t show its exact rule. You can change it in $harness\'s settings.';
+    return 'What counts as matching depends on $harness, and Nexora can\'t show its exact rule. You can change it in $harness\'s settings.';
   }
 
   @override
@@ -3389,7 +3389,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get newSessionCreationDuplicateWarning =>
-      'Sesori couldn\'t confirm whether a session was created. It may still appear in the session list, and sending again may create a duplicate.';
+      'Nexora couldn\'t confirm whether a session was created. It may still appear in the session list, and sending again may create a duplicate.';
 
   @override
   String newSessionFailedAfterLeaving(int count, String projects) {
@@ -3520,7 +3520,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sessionDetailTurnInterrupted => 'Interrupted';
 
   @override
-  String get sessionDetailTurnInterruptedReason => 'Sesori\'s bridge stopped during this turn';
+  String get sessionDetailTurnInterruptedReason => 'Nexora\'s bridge stopped during this turn';
 
   @override
   String get sessionDetailContinueInterruptedTurn => 'Continue';
@@ -3669,7 +3669,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get projectsOnboardingWhyBody =>
-      'The Bridge securely connects them to Sesori on your phone. It comes with Sesori Desktop, or you can install it from the terminal.';
+      'The Bridge securely connects them to Nexora on your phone. It comes with Nexora Desktop, or you can install it from the terminal.';
 
   @override
   String get projectsOnboardingWhySecureTitle => 'Secure access';
@@ -3697,28 +3697,28 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get projectsOnboardingWhyFaqDirectAnswer =>
-      'Sesori and its agents run on your computer, not our servers. The Bridge is the secure link that lets your phone reach them from anywhere.';
+      'Nexora and its agents run on your computer, not our servers. The Bridge is the secure link that lets your phone reach them from anywhere.';
 
   @override
   String get projectsOnboardingWhyFaqPcOnQuestion => 'Does my computer stay on?';
 
   @override
   String get projectsOnboardingWhyFaqPcOnAnswer =>
-      'Your computer needs to be on and running Sesori for your agents to keep working. You can start or stop it whenever you like.';
+      'Your computer needs to be on and running Nexora for your agents to keep working. You can start or stop it whenever you like.';
 
   @override
-  String get projectsOnboardingWhyFaqReadQuestion => 'Can Sesori\'s servers read my chats?';
+  String get projectsOnboardingWhyFaqReadQuestion => 'Can Nexora\'s servers read my chats?';
 
   @override
   String get projectsOnboardingWhyFaqReadAnswer =>
       'Your chats between phone and computer are end-to-end encrypted: the relay only passes along sealed data it can\'t read. Notifications show a short preview, which passes through our push service and Apple or Google. The AI providers you choose process what your agents send them.';
 
   @override
-  String get projectsOnboardingWhyFaqHistoryQuestion => 'Does Sesori keep my session histories?';
+  String get projectsOnboardingWhyFaqHistoryQuestion => 'Does Nexora keep my session histories?';
 
   @override
   String get projectsOnboardingWhyFaqHistoryAnswer =>
-      'Sesori doesn\'t collect or store your session histories. The AI providers you choose process what your agents send them. Our privacy policy lists who processes what.';
+      'Nexora doesn\'t collect or store your session histories. The AI providers you choose process what your agents send them. Our privacy policy lists who processes what.';
 
   @override
   String get harnessManagementRefreshSetupDescription => 'Recheck installation, sign-in and runtime status.';
@@ -3767,7 +3767,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get harnessesInstallDescription => 'Install this harness on your connected computer to use it in Sesori.';
+  String get harnessesInstallDescription => 'Install this harness on your connected computer to use it in Nexora.';
 
   @override
   String get harnessesRestartInstallation => 'Restart installation';
@@ -3980,7 +3980,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get pullRequestWatchNeedNewReviewCommentsDetail =>
-      'Comments without a Sesori reply yet. The agent answers them on its next turn.';
+      'Comments without a Nexora reply yet. The agent answers them on its next turn.';
 
   @override
   String get pullRequestWatchAutoMergeFailed => 'Could not change auto-merge. Reconnect and try again.';
@@ -4011,7 +4011,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get bridgeUpdateHowTo => 'How to update';
 
   @override
-  String get bridgeUpdateTitle => 'Update Sesori Bridge';
+  String get bridgeUpdateTitle => 'Update Nexora Bridge';
 
   @override
   String get bridgeUpdateIntro => 'On the computer running the bridge:';
@@ -4047,14 +4047,14 @@ class AppLocalizationsEn extends AppLocalizations {
   String get bridgeUpdateCopyCommand => 'Copy command';
 
   @override
-  String get bridgeUpdateDesktopTitle => 'Update Sesori Desktop';
+  String get bridgeUpdateDesktopTitle => 'Update Nexora Desktop';
 
   @override
-  String get bridgeUpdateDesktopIntro => 'This bridge runs inside Sesori Desktop, which updates itself.';
+  String get bridgeUpdateDesktopIntro => 'This bridge runs inside Nexora Desktop, which updates itself.';
 
   @override
   String get bridgeUpdateDesktopRestart =>
-      'On that computer, choose Restart to update in Sesori\'s tray menu or Settings.';
+      'On that computer, choose Restart to update in Nexora\'s tray menu or Settings.';
 
   @override
   String get bridgeUpdateDesktopCheck =>
@@ -4581,11 +4581,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sideQuestionAsk => 'Ask a side question';
 
   @override
-  String get sideQuestionBridgeUpdateRequired => 'Update Sesori on this computer to ask side questions.';
+  String get sideQuestionBridgeUpdateRequired => 'Update Nexora on this computer to ask side questions.';
 
   @override
   String sideQuestionHarnessUnsupported(String harness) {
-    return '$harness can\'t answer side questions in Sesori yet.';
+    return '$harness can\'t answer side questions in Nexora yet.';
   }
 
   @override
@@ -4607,7 +4607,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sideChatMerged => 'Side chat merged into the main chat';
 
   @override
-  String get sideChatMergeBridgeUpdateRequired => 'Update Sesori on this computer to merge side chats.';
+  String get sideChatMergeBridgeUpdateRequired => 'Update Nexora on this computer to merge side chats.';
 
   @override
   String get sideChatMergeFailed => 'Couldn\'t merge this side chat. Try again.';
@@ -4692,7 +4692,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sideQuestionCommandDescription => 'Ask a side question';
 
   @override
-  String get sideQuestionCommandSource => 'Sesori';
+  String get sideQuestionCommandSource => 'Nexora';
 
   @override
   String sessionDetailArchivedSideChats(int count) {
@@ -4718,7 +4718,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get questionPageRejectTitle => 'Reject this page?';
 
   @override
-  String get questionPageRejectNoteLabel => 'Note for Sesori (optional)';
+  String get questionPageRejectNoteLabel => 'Note for Nexora (optional)';
 
   @override
   String get questionPageRejectNoteHint => 'Why not, or what to do instead';
@@ -4729,14 +4729,14 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get questionPageWithdrawnTitle => 'Withdrawn by Sesori';
+  String get questionPageWithdrawnTitle => 'Withdrawn by Nexora';
 
   @override
   String get questionPageOutcomeClose => 'Close';
 
   @override
   String questionPageWithdrawn(String reason) {
-    return 'Withdrawn by Sesori · $reason';
+    return 'Withdrawn by Nexora · $reason';
   }
 
   @override
@@ -4817,7 +4817,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get questionPageMissing => 'This page is no longer available.';
 
   @override
-  String get questionPageUnsupported => 'This page needs an updated Sesori app.';
+  String get questionPageUnsupported => 'This page needs an updated Nexora app.';
 
   @override
   String get questionPageLoadFailed => 'Couldn\'t load this page.';
@@ -4852,7 +4852,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get questionPageUnsupportedQuestion => 'This question needs an updated Sesori app. You can submit without it.';
+  String get questionPageUnsupportedQuestion => 'This question needs an updated Nexora app. You can submit without it.';
 
   @override
   String get questionPageSecretEphemeralTag => 'Deleted after a day';
@@ -4933,7 +4933,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get questionPageUnknownResult => 'Couldn\'t read the reply. Update the app and try again.';
 
   @override
-  String get questionPageSecretNotKept => 'Couldn\'t save the secret. Restart Sesori on your computer.';
+  String get questionPageSecretNotKept => 'Couldn\'t save the secret. Restart Nexora on your computer.';
 
   @override
   String get questionPageSecretTooLong => 'Too long to save on this computer.';
@@ -4950,22 +4950,22 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get questionPageNothingAnswered => 'Answer a question first, or use Refine to write to Sesori.';
+  String get questionPageNothingAnswered => 'Answer a question first, or use Refine to write to Nexora.';
 
   @override
   String get questionPageRefineTitle => 'Refine this page';
 
   @override
-  String get questionPageRefineLabel => 'What should Sesori know or change?';
+  String get questionPageRefineLabel => 'What should Nexora know or change?';
 
   @override
   String questionPageRefineHelper(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Sesori changes the page and gives it back. Your $count answers stay as they are and aren\'t sent yet.',
-      one: 'Sesori changes the page and gives it back. Your answer stays as it is and isn\'t sent yet.',
-      zero: 'Sesori changes the page and gives it back.',
+      other: 'Nexora changes the page and gives it back. Your $count answers stay as they are and aren\'t sent yet.',
+      one: 'Nexora changes the page and gives it back. Your answer stays as it is and isn\'t sent yet.',
+      zero: 'Nexora changes the page and gives it back.',
     );
     return '$_temp0';
   }
@@ -4974,7 +4974,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get questionPageRefineSecrets => 'Secrets you typed aren\'t kept. Enter them again when the page is back.';
 
   @override
-  String get questionPageRefineNeedsNote => 'Write what Sesori should know or change';
+  String get questionPageRefineNeedsNote => 'Write what Nexora should know or change';
 
   @override
   String get questionPageRefineFailed => 'Couldn\'t send your message. Try again.';
@@ -4984,7 +4984,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'Couldn\'t send your message, and the page was updated. Check it first.';
 
   @override
-  String get questionPageAlreadyWithSesori => 'Sesori is already working on this page. Nothing was sent.';
+  String get questionPageAlreadyWithSesori => 'Nexora is already working on this page. Nothing was sent.';
 
   @override
   String get questionPageDecisionOnly => 'This page only takes a decision. Pick one and submit.';
@@ -4993,7 +4993,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get questionPageChangedMarked => 'This page was updated. Check the questions marked Updated.';
 
   @override
-  String get questionPageUpdatedHeading => 'Sesori updated this page';
+  String get questionPageUpdatedHeading => 'Nexora updated this page';
 
   @override
   String questionPageSentEarlier(int count) {
@@ -5011,7 +5011,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String sesoriHomeTitle(String profile) {
-    return 'Sesori · $profile';
+    return 'Nexora · $profile';
   }
 
   @override
@@ -5031,9 +5031,9 @@ class AppLocalizationsEn extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       agents,
       locale: localeName,
-      other: 'Sesori + $agents agents',
-      one: 'Sesori + 1 agent',
-      zero: 'Sesori alone',
+      other: 'Nexora + $agents agents',
+      one: 'Nexora + 1 agent',
+      zero: 'Nexora alone',
     );
     String _temp1 = intl.Intl.pluralLogic(
       skills,
@@ -5053,7 +5053,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sesoriNewProfile => 'New profile';
 
   @override
-  String get sesoriNewProfileRowSubtitle => 'A fresh Sesori with no agents, skills or duties';
+  String get sesoriNewProfileRowSubtitle => 'A fresh Nexora with no agents, skills or duties';
 
   @override
   String get sesoriProfilesFooter =>
@@ -5061,7 +5061,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get sesoriNewProfileIntro =>
-      'It gets its own Sesori, agents, skills, duties, questions and To-dos. Nothing from your other profiles is shared, so their chats stay clean.';
+      'It gets its own Nexora, agents, skills, duties, questions and To-dos. Nothing from your other profiles is shared, so their chats stay clean.';
 
   @override
   String get sesoriNewProfileNameLabel => 'Name';
@@ -5073,14 +5073,14 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sesoriNewProfileNameRequired => 'Name the profile first.';
 
   @override
-  String get sesoriNewProfileHarnesses => 'Sesori here thinks with';
+  String get sesoriNewProfileHarnesses => 'Nexora here thinks with';
 
   @override
   String get sesoriNewProfileFooter => 'Sign-ins are shared by every profile. Everything else is separate.';
 
   @override
   String sesoriHarnessBusy(String harness) {
-    return 'Sesori is starting on $harness. Wait for it to finish first.';
+    return 'Nexora is starting on $harness. Wait for it to finish first.';
   }
 
   @override
@@ -5116,7 +5116,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sesoriHomeMore => 'More';
 
   @override
-  String get sesoriHomeMoreUpdateReady => 'More, a Sesori Desktop update is ready';
+  String get sesoriHomeMoreUpdateReady => 'More, a Nexora Desktop update is ready';
 
   @override
   String get sesoriAgents => 'Agents';
@@ -5128,31 +5128,31 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sesoriAgentsLoadFailed => 'Couldn\'t load the agents.';
 
   @override
-  String get sesoriAgentsFooter => 'Sesori creates, retires and assigns agents. Ask it in the chat.';
+  String get sesoriAgentsFooter => 'Nexora creates, retires and assigns agents. Ask it in the chat.';
 
   @override
   String get sesoriOrchestrator => 'Orchestrator';
 
   @override
-  String get sesoriWorkListTitle => 'Sesori\'s work list';
+  String get sesoriWorkListTitle => 'Nexora\'s work list';
 
   @override
-  String get sesoriWorkListRowSubtitle => 'What Sesori is doing and what\'s next';
+  String get sesoriWorkListRowSubtitle => 'What Nexora is doing and what\'s next';
 
   @override
-  String get sesoriWorkListEmpty => 'Sesori\'s list is empty.';
+  String get sesoriWorkListEmpty => 'Nexora\'s list is empty.';
 
   @override
-  String get sesoriWorkListFooter => 'Only Sesori changes this list. Your own To-dos are in the Inbox.';
+  String get sesoriWorkListFooter => 'Only Nexora changes this list. Your own To-dos are in the Inbox.';
 
   @override
-  String get sesoriWorkListLoadFailed => 'Couldn\'t load Sesori\'s work list.';
+  String get sesoriWorkListLoadFailed => 'Couldn\'t load Nexora\'s work list.';
 
   @override
-  String get sesoriWorkListRefreshFailed => 'Couldn\'t refresh Sesori\'s work list';
+  String get sesoriWorkListRefreshFailed => 'Couldn\'t refresh Nexora\'s work list';
 
   @override
-  String get sesoriWorkListRestarting => 'Sesori is restarting.';
+  String get sesoriWorkListRestarting => 'Nexora is restarting.';
 
   @override
   String get sesoriWorkListRestartingBody => 'Its work list shows once it\'s back.';
@@ -5209,7 +5209,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String sesoriAgentPausedBySesori(String reason) {
-    return 'paused by Sesori · $reason';
+    return 'paused by Nexora · $reason';
   }
 
   @override
@@ -5292,10 +5292,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sesoriAiAgentRetired => 'This agent is retired';
 
   @override
-  String get sesoriAiOlderBridge => 'Update Sesori on your computer to change this';
+  String get sesoriAiOlderBridge => 'Update Nexora on your computer to change this';
 
   @override
-  String get sesoriAiSwitchOlderBridge => 'Update Sesori on this computer to switch harnesses.';
+  String get sesoriAiSwitchOlderBridge => 'Update Nexora on this computer to switch harnesses.';
 
   @override
   String get sesoriAgentStopFailed => 'Could not stop the agent. Reconnect and try again.';
@@ -5378,7 +5378,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get sesoriWorktreeReasonOutsideRoot => 'outside Sesori\'s worktrees folder';
+  String get sesoriWorktreeReasonOutsideRoot => 'outside Nexora\'s worktrees folder';
 
   @override
   String get sesoriWorktreeReasonOtherAgentInside => 'in use by another agent';
@@ -5420,13 +5420,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sesoriWorktreeReasonRemovalFailed => 'git could not remove it';
 
   @override
-  String get sesoriWorktreeReasonUnknown => 'update Sesori to see why';
+  String get sesoriWorktreeReasonUnknown => 'update Nexora to see why';
 
   @override
   String get sesoriWorktreeRemoved => 'Removed the worktree. Its branch stays.';
 
   @override
-  String get sesoriWorktreeForgotten => 'Its folder was already gone, so Sesori stopped tracking it.';
+  String get sesoriWorktreeForgotten => 'Its folder was already gone, so Nexora stopped tracking it.';
 
   @override
   String get sesoriWorktreeKeptTitle => 'Kept the worktree';
@@ -5491,7 +5491,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get sesoriWorkSesoriDecides => 'Sesori decides';
+  String get sesoriWorkSesoriDecides => 'Nexora decides';
 
   @override
   String get sesoriWorkLineDone => 'Done';
@@ -5582,7 +5582,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sesoriCalendarOff => 'Off';
 
   @override
-  String get sesoriCalendarFooter => 'Agents create, move and tag these. Ask Sesori in the chat to change them.';
+  String get sesoriCalendarFooter => 'Agents create, move and tag these. Ask Nexora in the chat to change them.';
 
   @override
   String get sesoriCalendarLoadFailed => 'Couldn\'t load the calendar.';
@@ -5820,7 +5820,7 @@ class AppLocalizationsEn extends AppLocalizations {
       other: '$count items',
       one: '1 item',
     );
-    return 'Your filter hides $_temp0 with Sesori.';
+    return 'Your filter hides $_temp0 with Nexora.';
   }
 
   @override
@@ -5830,7 +5830,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sesoriInboxEmpty => 'Nothing waits for you.';
 
   @override
-  String get sesoriInboxWithSesoriEmpty => 'Nothing is with Sesori.';
+  String get sesoriInboxWithSesoriEmpty => 'Nothing is with Nexora.';
 
   @override
   String get sesoriInboxSnoozedEmpty => 'Nothing is snoozed.';
@@ -5963,7 +5963,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get mcpSignInBrowserLost =>
-      'The sign-in page lost its connection to Sesori. Close it, then open it again below.';
+      'The sign-in page lost its connection to Nexora. Close it, then open it again below.';
 
   @override
   String get mcpSignInStepFinish => 'Finish on your computer';
@@ -6056,10 +6056,10 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get mcpSignInProblemBridgeTooOld => 'Update Sesori on your computer to sign in from the app.';
+  String get mcpSignInProblemBridgeTooOld => 'Update Nexora on your computer to sign in from the app.';
 
   @override
-  String get mcpSignInProblemOffline => 'Your computer isn\'t connected. Check that it\'s on and Sesori is running.';
+  String get mcpSignInProblemOffline => 'Your computer isn\'t connected. Check that it\'s on and Nexora is running.';
 
   @override
   String mcpSignInProblemFailedOnComputer(String server) {
@@ -6070,10 +6070,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get mcpSignInProblemUnknown => 'Something went wrong while signing in.';
 
   @override
-  String get mcpSignInDetailsLabel => 'Details for Sesori';
+  String get mcpSignInDetailsLabel => 'Details for Nexora';
 
   @override
-  String get mcpSignInAskSesori => 'Ask Sesori for help';
+  String get mcpSignInAskSesori => 'Ask Nexora for help';
 
   @override
   String mcpSignInHelpNote(String server, String details) {
@@ -6104,23 +6104,23 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sesoriTodoNoteLabel => 'Note (optional)';
 
   @override
-  String get sesoriTodoNoteHint => 'Anything Sesori should know, or what should change';
+  String get sesoriTodoNoteHint => 'Anything Nexora should know, or what should change';
 
   @override
-  String get sesoriTodoNoteHelp => 'Each button sends your note. Refine sends the To-do back to Sesori to change it.';
+  String get sesoriTodoNoteHelp => 'Each button sends your note. Refine sends the To-do back to Nexora to change it.';
 
   @override
-  String get sesoriIssueReportSend => 'Send report to Sesori';
+  String get sesoriIssueReportSend => 'Send report to Nexora';
 
   @override
   String get sesoriIssueReportDontSend => 'Don\'t send';
 
   @override
   String get sesoriTodoIssueReportHelp =>
-      'Nothing reaches Sesori until you review and confirm the report. Don\'t send closes it and passes your note to the agent.';
+      'Nothing reaches Nexora until you review and confirm the report. Don\'t send closes it and passes your note to the agent.';
 
   @override
-  String get sesoriIssueReportTag => 'Agent bug report for Sesori';
+  String get sesoriIssueReportTag => 'Agent bug report for Nexora';
 
   @override
   String sesoriIssueReportFiledBy(String agent) {
@@ -6128,10 +6128,10 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get sesoriIssueReportFiledBySesori => 'Filed by Sesori';
+  String get sesoriIssueReportFiledBySesori => 'Filed by Nexora';
 
   @override
-  String get sesoriIssueReportOutcomeSent => 'Sent to Sesori';
+  String get sesoriIssueReportOutcomeSent => 'Sent to Nexora';
 
   @override
   String get sesoriIssueReportOutcomeNotSent => 'Not sent';
@@ -6143,13 +6143,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sesoriTodoAlreadyClosed => 'This To-do is already closed.';
 
   @override
-  String get sesoriInboxWithSesori => 'With Sesori';
+  String get sesoriInboxWithSesori => 'With Nexora';
 
   @override
-  String get sesoriInboxWithSesoriWorking => 'Sesori is working on it';
+  String get sesoriInboxWithSesoriWorking => 'Nexora is working on it';
 
   @override
-  String get sesoriInboxResultHeading => 'What Sesori did';
+  String get sesoriInboxResultHeading => 'What Nexora did';
 
   @override
   String get sesoriInboxMarkUnread => 'Mark as unread';
@@ -6188,7 +6188,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sesoriInboxItemChangeBusy => 'Still saving your last change to this. Try again in a moment.';
 
   @override
-  String get sesoriInboxItemWithSesori => 'Sesori is already working on this.';
+  String get sesoriInboxItemWithSesori => 'Nexora is already working on this.';
 
   @override
   String get sesoriPageAlreadyAnswered => 'This page is already answered.';
@@ -6286,7 +6286,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sesoriApprovalAlwaysAllow => 'Always allow';
 
   @override
-  String get sesoriApprovalUnsupported => 'Update the Sesori app to answer this.';
+  String get sesoriApprovalUnsupported => 'Update the Nexora app to answer this.';
 
   @override
   String get sesoriApprovalAlreadyAnswered => 'This approval is already answered.';
@@ -6317,7 +6317,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get sesoriApprovalFromSesori => 'Sesori';
+  String get sesoriApprovalFromSesori => 'Nexora';
 
   @override
   String get sesoriApprovalStopInSettings => 'You can stop it in Settings › Secrets.';
@@ -6341,7 +6341,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'Runs on your computer as you, outside the agent\'s own permission checks. The token it prints is used for the reply and never shown in the chat.';
 
   @override
-  String get sesoriApprovalReplyTokenEachReply => 'Sesori runs it each time it posts a PR reply, until you change it.';
+  String get sesoriApprovalReplyTokenEachReply => 'Nexora runs it each time it posts a PR reply, until you change it.';
 
   @override
   String get sesoriApprovalOutcomeApproved => 'Approved';
@@ -6365,7 +6365,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String sesoriSetupWhy(String why) {
-    return 'Sesori: “$why”';
+    return 'Nexora: “$why”';
   }
 
   @override
@@ -6400,7 +6400,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get sesoriSetupNote => 'Note to Sesori (optional)';
+  String get sesoriSetupNote => 'Note to Nexora (optional)';
 
   @override
   String get sesoriSetupAllow => 'Allow and add';
@@ -6416,31 +6416,31 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String sesoriSetupKeyNeeded(String server) {
-    return '$server asks for a key, but this request is for a server without one. Nothing was added. Decline it and tell Sesori that a key is needed.';
+    return '$server asks for a key, but this request is for a server without one. Nothing was added. Decline it and tell Nexora that a key is needed.';
   }
 
   @override
   String sesoriSetupKeyNeededChange(String server) {
-    return '$server asks for a key, but this request is for a server without one. Nothing was changed. Decline it and tell Sesori that a key is needed.';
+    return '$server asks for a key, but this request is for a server without one. Nothing was changed. Decline it and tell Nexora that a key is needed.';
   }
 
   @override
   String sesoriSetupBrowserUnavailable(String server) {
-    return 'Sesori can\'t sign in to $server in the browser. Nothing was added. Decline, and tell Sesori in the note if $server gives out keys.';
+    return 'Nexora can\'t sign in to $server in the browser. Nothing was added. Decline, and tell Nexora in the note if $server gives out keys.';
   }
 
   @override
   String sesoriSetupBrowserUnavailableChange(String server) {
-    return 'Sesori can\'t sign in to $server in the browser. Nothing was changed. Decline, and tell Sesori in the note if $server gives out keys.';
+    return 'Nexora can\'t sign in to $server in the browser. Nothing was changed. Decline, and tell Nexora in the note if $server gives out keys.';
   }
 
   @override
   String get sesoriSetupRedirect =>
-      'This address leads to a different one. Nothing was added. Decline it and ask Sesori for the final address.';
+      'This address leads to a different one. Nothing was added. Decline it and ask Nexora for the final address.';
 
   @override
   String get sesoriSetupRedirectChange =>
-      'This address leads to a different one. Nothing was changed. Decline it and ask Sesori for the final address.';
+      'This address leads to a different one. Nothing was changed. Decline it and ask Nexora for the final address.';
 
   @override
   String sesoriSetupOldAddressStays(String problem) {
@@ -6501,7 +6501,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sesoriTodoRefiningTag => 'Refining';
 
   @override
-  String get sesoriTodoRefineSent => 'You asked Sesori to refine this';
+  String get sesoriTodoRefineSent => 'You asked Nexora to refine this';
 
   @override
   String sesoriTodoRefineSentNote(String note) {
@@ -6515,7 +6515,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sesoriTodoUpdatedTag => 'Updated';
 
   @override
-  String get sesoriTodoAnsweredNoReply => 'Sesori updated the To-do.';
+  String get sesoriTodoAnsweredNoReply => 'Nexora updated the To-do.';
 
   @override
   String get sesoriTodoOutcomeDone => 'Done';
@@ -6527,39 +6527,39 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sesoriConnecting => 'Waiting for your computer…';
 
   @override
-  String get sesoriChatPlaceholderSemantics => 'Loading Sesori\'s chat';
+  String get sesoriChatPlaceholderSemantics => 'Loading Nexora\'s chat';
 
   @override
-  String get sesoriChatLoadingNote => 'Sesori\'s chat is still loading.';
+  String get sesoriChatLoadingNote => 'Nexora\'s chat is still loading.';
 
   @override
   String get sesoriComputerOfflineNote => 'Your computer is offline. This works again once it\'s back.';
 
   @override
-  String get sesoriComputerOfflineBody => 'Sesori\'s chat picks up here once it\'s back.';
+  String get sesoriComputerOfflineBody => 'Nexora\'s chat picks up here once it\'s back.';
 
   @override
   String get sesoriComputerOfflineHowToStart => 'How to start it';
 
   @override
-  String get sesoriUpdateTitle => 'Update Sesori on this computer';
+  String get sesoriUpdateTitle => 'Update Nexora on this computer';
 
   @override
   String sesoriUpdateBody(String version) {
-    return 'This computer runs Sesori $version. Sesori\'s chat needs version 2.0 or newer.';
+    return 'This computer runs Nexora $version. Nexora\'s chat needs version 2.0 or newer.';
   }
 
   @override
-  String get sesoriLoadFailed => 'Couldn\'t load Sesori from your computer.';
+  String get sesoriLoadFailed => 'Couldn\'t load Nexora from your computer.';
 
   @override
   String get sesoriRetry => 'Try again';
 
   @override
-  String get sesoriRestartingTitle => 'Sesori is restarting…';
+  String get sesoriRestartingTitle => 'Nexora is restarting…';
 
   @override
-  String get sesoriRestartingBody => 'Sesori\'s chat comes back when the bridge on your computer starts again.';
+  String get sesoriRestartingBody => 'Nexora\'s chat comes back when the bridge on your computer starts again.';
 
   @override
   String get sesoriFirstRunReady => 'Ready';
@@ -6605,21 +6605,21 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String sesoriFirstRunFailed(String harness) {
-    return 'Couldn\'t start Sesori on $harness. Try again or pick another.';
+    return 'Couldn\'t start Nexora on $harness. Try again or pick another.';
   }
 
   @override
-  String get sesoriFirstRunNone => 'No AI on this computer can run Sesori yet.';
+  String get sesoriFirstRunNone => 'No AI on this computer can run Nexora yet.';
 
   @override
   String get sesoriFirstRunSetUpAi => 'Set up an AI';
 
   @override
   String get sesoriFirstRunPrivacy =>
-      'Sesori doesn\'t collect or store your session histories. The AI providers you choose process what your agents send them.';
+      'Nexora doesn\'t collect or store your session histories. The AI providers you choose process what your agents send them.';
 
   @override
-  String get sesoriFirstRunGreeting => 'Hi, I\'m Sesori.';
+  String get sesoriFirstRunGreeting => 'Hi, I\'m Nexora.';
 
   @override
   String get sesoriFirstRunYourComputer => 'your computer';
@@ -6706,10 +6706,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sesoriOpeningCardOtherIdeas => 'Other ideas';
 
   @override
-  String get sesoriOpeningCardSendFailed => 'That didn\'t reach Sesori. Tap your answer again.';
+  String get sesoriOpeningCardSendFailed => 'That didn\'t reach Nexora. Tap your answer again.';
 
   @override
-  String get sesoriOpeningCardChanged => 'Sesori updated this question. Tap your answer.';
+  String get sesoriOpeningCardChanged => 'Nexora updated this question. Tap your answer.';
 
   @override
   String get sesoriOpeningCardLoadFailed => 'Couldn\'t open this question. Tap an answer to try again.';
@@ -6733,7 +6733,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String sesoriFirstRunOtherSubtitle(String computer) {
-    return 'Sesori sets up any of these on $computer.';
+    return 'Nexora sets up any of these on $computer.';
   }
 
   @override
@@ -6833,7 +6833,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String sesoriFirstSetupSignInNote(String maker) {
-    return 'Opens $maker\'s own sign-in page. Sesori never sees your password.';
+    return 'Opens $maker\'s own sign-in page. Nexora never sees your password.';
   }
 
   @override
@@ -6989,17 +6989,17 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String settingsSesoriSection(String profile) {
-    return 'Sesori · $profile';
+    return 'Nexora · $profile';
   }
 
   @override
-  String get settingsSesoriAi => 'Sesori\'s AI';
+  String get settingsSesoriAi => 'Nexora\'s AI';
 
   @override
-  String get settingsSesoriAiLoadFailed => 'Couldn\'t load Sesori\'s AI settings. Try again.';
+  String get settingsSesoriAiLoadFailed => 'Couldn\'t load Nexora\'s AI settings. Try again.';
 
   @override
-  String get settingsSesoriNoProfile => 'Open a Sesori profile to change its settings.';
+  String get settingsSesoriNoProfile => 'Open a Nexora profile to change its settings.';
 
   @override
   String get settingsSesoriRetry => 'Retry';
@@ -7032,7 +7032,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get settingsCheckInsSesoriSection => 'Sesori checks in by itself';
+  String get settingsCheckInsSesoriSection => 'Nexora checks in by itself';
 
   @override
   String get settingsCheckInsEvery => 'Every';
@@ -7101,7 +7101,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String settingsCheckInsAgentPausedBySesori(String reason) {
-    return 'Paused by Sesori · $reason';
+    return 'Paused by Nexora · $reason';
   }
 
   @override
@@ -7126,7 +7126,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsMcpServersTitle => 'MCP servers';
 
   @override
-  String get settingsMcpServersOlderBridge => 'Update Sesori on your computer to use this';
+  String get settingsMcpServersOlderBridge => 'Update Nexora on your computer to use this';
 
   @override
   String get settingsMcpServersIntro =>
@@ -7136,7 +7136,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsMcpServersAdd => 'Add server';
 
   @override
-  String get settingsMcpServersSection => 'Added in Sesori';
+  String get settingsMcpServersSection => 'Added in Nexora';
 
   @override
   String get settingsMcpServersFooter =>
@@ -7281,7 +7281,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get settingsMcpServersNoSecretStore =>
-      'Your computer has no safe place to keep a key right now, so it can only add servers without a sign-in. On a Mac or Windows computer, restart Sesori there and try again.';
+      'Your computer has no safe place to keep a key right now, so it can only add servers without a sign-in. On a Mac or Windows computer, restart Nexora there and try again.';
 
   @override
   String settingsMcpServersKeyNotAccepted(String server) {
@@ -7290,7 +7290,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String settingsMcpServersKeyNeeded(String server) {
-    return '$server needs a key. If it doesn\'t offer one, Sesori can\'t use it yet.';
+    return '$server needs a key. If it doesn\'t offer one, Nexora can\'t use it yet.';
   }
 
   @override
@@ -7314,14 +7314,14 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsMcpServersServerError => 'This server reported an error. Nothing was added. Try again later.';
 
   @override
-  String get settingsMcpServersTooLarge => 'This server sends more than Sesori can take, so it can\'t be added.';
+  String get settingsMcpServersTooLarge => 'This server sends more than Nexora can take, so it can\'t be added.';
 
   @override
   String get settingsMcpServersCompressed =>
-      'This server only sends compressed answers, which Sesori can\'t read. It can\'t be added.';
+      'This server only sends compressed answers, which Nexora can\'t read. It can\'t be added.';
 
   @override
-  String get settingsMcpServersStopped => 'Sesori stopped before the server was added. Try again.';
+  String get settingsMcpServersStopped => 'Nexora stopped before the server was added. Try again.';
 
   @override
   String get settingsMcpServersNotAdded => 'The server wasn\'t added. Try again.';
@@ -7539,23 +7539,23 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsSecretsLoadFailed => 'Couldn\'t load the secrets';
 
   @override
-  String get settingsSecretsNeedBridgeUpdate => 'Update Sesori on your computer to manage secrets.';
+  String get settingsSecretsNeedBridgeUpdate => 'Update Nexora on your computer to manage secrets.';
 
   @override
   String get settingsSecretsChangeFailed => 'Couldn\'t reach your computer. Try again.';
 
   @override
-  String get settingsSkillsEveryone => 'Everyone · Sesori and all agents';
+  String get settingsSkillsEveryone => 'Everyone · Nexora and all agents';
 
   @override
-  String get settingsSkillsSesoriOnly => 'Sesori only';
+  String get settingsSkillsSesoriOnly => 'Nexora only';
 
   @override
   String get settingsSkillsAgents => 'Agents';
 
   @override
   String settingsSkillsLearnedBySesori(String day) {
-    return 'Learned by Sesori · $day';
+    return 'Learned by Nexora · $day';
   }
 
   @override
@@ -7585,7 +7585,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get settingsSkillsEmpty => 'What Sesori and its agents learn shows here.';
+  String get settingsSkillsEmpty => 'What Nexora and its agents learn shows here.';
 
   @override
   String get settingsSupportReportIssue => 'Report an issue';
@@ -7651,7 +7651,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'Your account has no email address, so we can only answer if you add one here.';
 
   @override
-  String get issueReportAccountNote => 'Your report goes to the Sesori team with your account.';
+  String get issueReportAccountNote => 'Your report goes to the Nexora team with your account.';
 
   @override
   String get issueReportSend => 'Send';
@@ -7661,7 +7661,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get issueReportConfirmIntro =>
-      'This is exactly what the Sesori team gets. Known paths, names and secrets are replaced with placeholders.';
+      'This is exactly what the Nexora team gets. Known paths, names and secrets are replaced with placeholders.';
 
   @override
   String get issueReportConfirmPlatform => 'Platform';
@@ -7703,7 +7703,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get issueReportSentTitle => 'Report sent';
 
   @override
-  String get issueReportSentBody => 'Thank you. The Sesori team reads every report.';
+  String get issueReportSentBody => 'Thank you. The Nexora team reads every report.';
 
   @override
   String get issueReportDone => 'Done';
@@ -7902,7 +7902,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsVoiceOmnioTitle => 'Omnio voice test';
 
   @override
-  String get settingsVoiceOmnioSubtitle => 'Talk to Sesori by voice through Soniox Omnio';
+  String get settingsVoiceOmnioSubtitle => 'Talk to Nexora by voice through Soniox Omnio';
 
   @override
   String get omnioVoiceTitle => 'Voice';
@@ -7945,7 +7945,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get omnioVoiceConnectionLost => 'The connection to Omnio dropped.';
 
   @override
-  String get omnioVoiceEndedBackgrounded => 'The call ended when Sesori left the screen.';
+  String get omnioVoiceEndedBackgrounded => 'The call ended when Nexora left the screen.';
 
   @override
   String get omnioVoiceReadyTimeout => 'Omnio didn\'t get ready in time.';

@@ -13,7 +13,7 @@ import "../../widgets/sesori_logo.dart";
 import "duty_schedule_formatter.dart";
 
 /// The orchestrator's name wherever it stands beside its agents.
-const sesoriName = "Sesori";
+const sesoriName = "Nexora";
 
 /// Where an agent, or Sesori, stands, as its dot shows it.
 enum SesoriAgentState() {

@@ -4449,7 +4449,7 @@ class SessionDetailCubit(
 
   /// What Continue sends to pick up a turn a bridge stop cut off.
   static const String continueInterruptedTurnPrompt =
-      "Your previous turn was interrupted because Sesori's bridge stopped. Any sub-agents, background tasks or "
+      "Your previous turn was interrupted because Nexora's bridge stopped. Any sub-agents, background tasks or "
       "processes you had running were stopped too, so restart any you still need. Then continue where you left off.";
 
   /// What Continue sends to pick up a turn that failed.

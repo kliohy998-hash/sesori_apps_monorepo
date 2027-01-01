@@ -88,7 +88,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.sesori.app"
+        applicationId = "ai.nexora.sesori"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
@@ -100,7 +100,7 @@ android {
     buildTypes {
         release {
             signingConfig = signingConfigs.getByName("release")
-            resValue("string", "app_name", "Sesori")
+            resValue("string", "app_name", "Nexora")
 
             proguardFiles.add(getDefaultProguardFile("proguard-android-optimize.txt"))
             proguardFiles.add(file("proguard-rules.pro"))
@@ -110,7 +110,7 @@ android {
         debug {
             signingConfig = signingConfigs.getByName("debugTeam")
             applicationIdSuffix = ".debug"
-            resValue("string", "app_name", "Sesori DEBUG")
+            resValue("string", "app_name", "Nexora DEBUG")
 
             isMinifyEnabled = false
         }
@@ -133,7 +133,7 @@ androidComponents {
         variant.applicationId.set(variant.applicationId.get() + ".profile")
         variant.resValues.put(
             variant.makeResValueKey("string", "app_name"),
-            com.android.build.api.variant.ResValue("Sesori PROFILE"),
+            com.android.build.api.variant.ResValue("Nexora PROFILE"),
         )
     }
 }

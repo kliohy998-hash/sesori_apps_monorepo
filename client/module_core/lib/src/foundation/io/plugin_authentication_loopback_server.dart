@@ -144,7 +144,7 @@ class PluginAuthenticationLoopbackSession._({
         ..headers.contentType = ContentType.html
         ..write(
           "<!doctype html><html><body><h1>Sign-in received</h1> "
-          "<p>Return to Sesori to finish signing in.</p></body></html>",
+          "<p>Return to Nexora to finish signing in.</p></body></html>",
         );
     }
     await request.response.close();

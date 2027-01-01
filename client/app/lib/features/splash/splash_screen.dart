@@ -11,7 +11,7 @@ import "../../core/routing/app_router.dart";
 import "startup_problem_panel.dart";
 
 /// The product name is a brand, not copy, so it is not localized.
-const String _productName = "Sesori";
+const String _productName = "Nexora";
 
 class const SplashScreen({super.key}) extends StatelessWidget {
   @override
