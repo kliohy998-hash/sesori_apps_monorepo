@@ -137,11 +137,14 @@ typedef SessionFamilyScope = ({String rootSessionId, String pluginId});
 
 /// What a restart does to a running plugin's work: [impact] is null where the
 /// plugin can't tell. [sessions] are its sessions with anything going on.
+/// [activityReadFailed] is true when this plugin's activity read failed, so
+/// [sessions] may be missing running work and the restart must keep waiting.
 typedef PluginRestartWork = ({
   String pluginId,
   PluginRestartImpact? impact,
   bool subAgentsResumable,
   List<ActiveSession> sessions,
+  bool activityReadFailed,
 });
 
 /// A sub-agent's session a restart stopped, and how its agent resumes it; see
@@ -1123,8 +1126,9 @@ class SessionRepository({
   /// What a restart does to the work of each running plugin. A plugin that
   /// isn't running has none.
   Future<List<PluginRestartWork>> restartImpacts() async {
+    final activity = await _projectActivity();
     final active = [
-      for (final summary in await getProjectActivitySummaries()) ...summary.activeSessions,
+      for (final summary in activity.summaries) ...summary.activeSessions,
     ];
     final pluginOf = {
       for (final session in active) session.id: (await _sessionDao.getSession(sessionId: session.id))?.pluginId,
@@ -1137,11 +1141,16 @@ class SessionRepository({
             for (final session in active)
               if (pluginOf[session.id] == pluginId) session,
           ],
+          activityReadFailed: activity.failedPluginIds.contains(pluginId),
         ),
     ]);
   }
 
-  Future<PluginRestartWork> _restartWork({required String pluginId, required List<ActiveSession> sessions}) async {
+  Future<PluginRestartWork> _restartWork({
+    required String pluginId,
+    required List<ActiveSession> sessions,
+    required bool activityReadFailed,
+  }) async {
     ({PluginRestartImpact? impact, bool subAgentsResumable})? answer;
     try {
       answer = await _runtime.useIfActive(
@@ -1163,6 +1172,7 @@ class SessionRepository({
       impact: answer?.impact,
       subAgentsResumable: answer?.subAgentsResumable ?? false,
       sessions: sessions,
+      activityReadFailed: activityReadFailed,
     );
   }
 
@@ -1903,7 +1913,15 @@ class SessionRepository({
   /// Archived sessions are left out unless [includeArchived]: no client shows
   /// their activity, but an archived root's row can still carry an active
   /// sub-agent's pending input.
-  Future<List<ProjectActivitySummary>> getProjectActivitySummaries({bool includeArchived = false}) async {
+  Future<List<ProjectActivitySummary>> getProjectActivitySummaries({bool includeArchived = false}) async =>
+      (await _projectActivity(includeArchived: includeArchived)).summaries;
+
+  /// The active sessions per project, and the plugins whose activity read
+  /// failed so a caller that must not miss running work can keep waiting.
+  Future<({List<ProjectActivitySummary> summaries, Set<String> failedPluginIds})> _projectActivity({
+    bool includeArchived = false,
+  }) async {
+    final failedPluginIds = <String>{};
     final results = await Future.wait(
       _runtime.activePluginIds.map((pluginId) async {
         try {
@@ -1940,6 +1958,7 @@ class SessionRepository({
           );
         } on Object catch (error, stackTrace) {
           Log.w("Could not read activity summaries from plugin $pluginId", error, stackTrace);
+          failedPluginIds.add(pluginId);
           return const <ProjectActivitySummary>[];
         }
       }),
@@ -1950,9 +1969,12 @@ class SessionRepository({
         (byProject[summary.id] ??= <ActiveSession>[]).addAll(summary.activeSessions);
       }
     }
-    return [
-      for (final entry in byProject.entries) ProjectActivitySummary(id: entry.key, activeSessions: entry.value),
-    ];
+    return (
+      summaries: [
+        for (final entry in byProject.entries) ProjectActivitySummary(id: entry.key, activeSessions: entry.value),
+      ],
+      failedPluginIds: failedPluginIds,
+    );
   }
 
   /// [projects] with each of [rootSessionIds] awaiting input: a listed active
