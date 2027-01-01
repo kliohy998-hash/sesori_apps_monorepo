@@ -287,11 +287,23 @@ reaches the backend so the turn continues.
   where the bridge knows it replied reject for that exact step id. The text shows on
   every kind of refused step, commands included, next to the command. When the refusal
   request named no step id, or for a different step that fails in the same turn, the
-  card keeps the harness's own words. Claude Code and Codex are not covered here: they
-  route a refused step through their own result mappers, so they still show today's
-  wording; folding them in is separate work. Failure signal: a refused ACP step shows
-  the harness's raw denial instead of "You didn't allow this step", or an unrelated
-  failed step is mislabelled as refused.
+  card keeps the harness's own words. Codex is covered live: when the user rejects a
+  command or file-change approval, the bridge records that step's own app-server item
+  id and, when Codex reports the step declined, shows "You didn't allow this step" there
+  — keyed on the bridge's own reject, never on Codex's words. On history reload the
+  bridge has no record of the reject (the card was answered in a past session), so a
+  reloaded Codex chat keeps Codex's own stored reason verbatim with no user-attributing
+  wording: a genuine user rejection reads "rejected by user", and a policy or reviewer
+  decline the user never saw keeps its own risk reason, never blamed on the user. So a
+  real user rejection reads "You didn't allow this step" live and "rejected by user" on
+  reload — an accepted difference, because reload has no certain signal and the bridge
+  never matches Codex's text. A Codex refusal that fails to correlate to its tool call
+  falls to the native mapper and keeps Codex's output. Claude Code is not covered here:
+  it routes a refused step through its own result mapper, so it still shows today's
+  wording; folding it in is separate work. Failure signal: a refused ACP or live Codex
+  step shows the harness's raw denial instead of "You didn't allow this step", an
+  unrelated failed step is mislabelled as refused, or a reloaded Codex chat shows the
+  user wording over a policy/reviewer decline.
 - ACP and Codex teardown attempts every pending backend resolution independently,
   logs responder or request-subscription failures, and still clears each stale
   client prompt. One failed resolution never skips later pending entries.
