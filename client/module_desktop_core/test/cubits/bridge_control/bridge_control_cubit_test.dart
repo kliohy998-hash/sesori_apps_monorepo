@@ -1004,7 +1004,7 @@ void main() {
     });
 
     group("asking before a restart", () {
-      late List<RestartImpact?> questions;
+      late List<DesktopRestartQuestion> questions;
 
       setUp(() async {
         processService.emit(
@@ -1030,7 +1030,7 @@ void main() {
           systemTray.emit(command: SystemTrayCommand.restartToUpdate);
           await pumpEventQueue();
 
-          expect(questions, [impact]);
+          expect(questions, [(impact: impact, unsentFileCount: 0)]);
           expect(windowHost.showCalls, shown + 1);
           expect(relaunchApi.relaunches, 0);
           expect(cubit.state.activity, BridgeControlActivity.idle);
@@ -1046,6 +1046,19 @@ void main() {
         expect(relaunchApi.relaunches, 1);
       });
 
+      for (final state in [const BridgeProcessRunning(pid: 42), const BridgeProcessStopped()]) {
+        test("files in an unsent message are asked about when the bridge is $state", () async {
+          processService.emit(state: state, desiredState: BridgeProcessDesiredState.on);
+          restartImpact.unsentFileCount = 2;
+
+          await cubit.askToRestartToUpdate();
+          await pumpEventQueue();
+          expect(questions.map((question) => question.unsentFileCount), [2]);
+          expect(questions.single.impact?.stopsNothing, isTrue);
+          expect(relaunchApi.relaunches, 0);
+        });
+      }
+
       test("a waiting restart is asked about even when nothing is lost", () async {
         const offer = DesktopUpdateOffer.restartWhenIdle(
           update: DesktopUpdateVersion(version: "2.1.0", internalBuildNumber: null),
@@ -1059,7 +1072,7 @@ void main() {
 
         await cubit.askToRestartToUpdate();
         await pumpEventQueue();
-        expect(questions, [_nothingLost]);
+        expect(questions, [(impact: _nothingLost, unsentFileCount: 0)]);
         expect(relaunchApi.relaunches, 0);
 
         statusTracker.markHelperDisconnected();
@@ -1619,6 +1632,9 @@ const _nothingLost = RestartImpact(
 class _FakeRestartImpactService() implements DesktopRestartImpactService {
   Future<RestartImpact?> impact = Future.value(_nothingLost);
   int reads = 0;
+
+  @override
+  int unsentFileCount = 0;
 
   @override
   Future<RestartImpact?> read() {
